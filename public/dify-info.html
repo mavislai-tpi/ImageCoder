@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dify Configuration Guide | ImageCoder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --primary-light: #eff6ff;
+            --accent: #f59e0b;
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --prof-blue-gradient: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            --blue-shadow: 0 4px 20px rgba(37, 99, 235, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Layout */
+        .page-wrapper {
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 0 20px;
+        }
+
+        /* Floating Nav */
+        .floating-nav {
+            position: fixed;
+            right: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 16px;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #cbd5e1;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .nav-dot:hover {
+            background: var(--primary);
+            transform: scale(1.2);
+        }
+
+        .nav-dot.active {
+            background: var(--primary);
+            box-shadow: 0 0 10px rgba(37, 99, 235, 0.4);
+            transform: scale(1.3);
+        }
+
+        .nav-dot::after {
+            content: attr(data-title);
+            position: absolute;
+            right: 24px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #1e293b;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s, transform 0.2s;
+        }
+
+        .nav-dot:hover::after {
+            opacity: 1;
+            transform: translateY(-50%) translateX(-5px);
+        }
+
+        /* Content */
+        .content-main {
+            width: 100%;
+            max-width: 800px;
+            padding: 40px 0;
+        }
+
+        header {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3.5rem;
+            color: #0f172a;
+            margin-bottom: 16px;
+            background: var(--prof-blue-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lead {
+            font-size: 1.4rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* ... remaining styles (card, img-box, badges, etc.) ... */
+        section {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #0f172a;
+            scroll-margin-top: 40px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            margin: 24px 0 12px;
+            color: #1e293b;
+        }
+
+        h4 {
+            font-size: 1.1rem;
+            margin: 24px 0 12px;
+            color: #334155;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: #475569;
+            font-size: 1.05rem;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .dl-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            padding: 16px 24px;
+            border-radius: 16px;
+            margin-bottom: 24px;
+        }
+
+        .file-name {
+            font-weight: 600;
+            color: #1e293b;
+            font-family: monospace;
+            font-size: 1.1rem;
+        }
+
+        .btn-ai {
+            background: var(--prof-blue-gradient);
+            color: white;
+            border: none;
+            border-radius: 9999px;
+            padding: 12px 28px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: var(--blue-shadow);
+            font-size: 1rem;
+        }
+
+        .btn-ai:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+            filter: brightness(1.05);
+        }
+
+        .breadcrumb-path {
+            display: inline-flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            padding: 10px 16px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            gap: 12px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+            flex-wrap: wrap;
+        }
+
+        .breadcrumb-step {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .breadcrumb-step:not(:last-child)::after {
+            content: "→";
+            color: var(--text-muted);
+            font-weight: 400;
+            font-size: 1.1rem;
+        }
+
+        .breadcrumb-step strong {
+            background: var(--primary-light);
+            color: var(--primary);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .code-snippet {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 20px 24px;
+            border-radius: 12px;
+            font-family: 'JetBrains Mono', 'Fira Code', monospace;
+            margin-bottom: 32px;
+            font-size: 1rem;
+            line-height: 1.6;
+            overflow-x: auto;
+            border: 1px solid #334155;
+        }
+
+        .img-box {
+            background: #f1f5f9;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            margin: 20px 0 40px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+
+        .img-box img {
+            max-width: 100%;
+            height: auto;
+            width: auto;
+            display: block;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 12px;
+        }
+
+        .badge-blue {
+            background: #eff6ff;
+            color: #1e40af;
+            border: 1px solid #dbeafe;
+        }
+
+        .badge-amber {
+            background: #fffbeb;
+            color: #92400e;
+            border: 1px solid #fef3c7;
+        }
+
+        .settings-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .settings-table td {
+            padding: 16px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .settings-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .settings-table .label {
+            color: var(--text-muted);
+            width: 40%;
+            font-weight: 500;
+        }
+
+        .settings-table .value {
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .alert-tip {
+            background: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            padding: 24px;
+            border-radius: 0 16px 16px 0;
+            margin: 32px 0;
+        }
+
+        .alert-tip h5 {
+            color: #92400e;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 1200px) {
+            .floating-nav {
+                right: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .floating-nav {
+                display: none;
+            }
+
+            .content-main {
+                padding: 40px 0;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Floating Navigation -->
+        <div class="floating-nav">
+            <a href="#local-deployment" class="nav-dot" data-title="Local Deployment"></a>
+            <a href="#knowledge-base" class="nav-dot" data-title="Knowledge Base"></a>
+            <a href="#chatflow-dsl" class="nav-dot" data-title="Chatflow DSL"></a>
+            <a href="#ai-settings" class="nav-dot" data-title="AI Provider Settings"></a>
+            <a href="#api-key" class="nav-dot" data-title="Obtain Dify API Key"></a>
+        </div>
+
+        <!-- Main Content -->
+        <main class="content-main">
+            <header>
+                <div class="badge badge-blue">Configuration Guide</div>
+                <h1>Dify Setup</h1>
+                <p class="lead">Complete step-by-step instructions to initialize your ImageCoder AI system.</p>
+            </header>
+
+            <!-- 1. Local Deployment Section -->
+            <section id="local-deployment">
+                <h2>Local Dify Deployment</h2>
+                <p>Deploy the Dify stack locally to manage your AI analysis workflows.</p>
+                <div class="card">
+                    <p>Clone the Dify repository and use Docker Compose for a consistent self-hosted environment.</p>
+                    <a href="https://docs.dify.ai/en/self-host/quick-start/docker-compose" target="_blank"
+                        class="btn-ai">View Deployment Guide ↗</a>
+                </div>
+            </section>
+
+            <!-- 2. Knowledge Base Section -->
+            <section id="knowledge-base">
+                <h2>Knowledge Base</h2>
+                <p>Import essential knowledge to populate the AI's expertise.</p>
+
+                <h4>Data Source:</h4>
+                <div class="dl-card">
+                    <span class="file-name">dify-knowledge.csv</span>
+                    <a href="./dify-knowledge.csv" download class="btn-ai">Download Source</a>
+                </div>
+
+                <h3>Import Workflow</h3>
+                <p>Navigate to the Knowledge tab and create a new repository.</p>
+                <div class="breadcrumb-path">
+                    <div class="breadcrumb-step">Knowledge</div>
+                    <div class="breadcrumb-step">Create Knowledge</div>
+                    <div class="breadcrumb-step"><strong>Import from file</strong></div>
+                </div>
+                <div class="img-box">
+                    <img src="./assets/dify/ryvRKSU7-x.png" alt="Knowledge Interface">
+                </div>
+
+                <p>Upload the dify-knowledge.csv file to begin segmenting.</p>
+                <div class="img-box">
+                    <img src="./assets/dify/BkU2YSU7-e.png" alt="File Upload">
+                </div>
+
+                <h3>Optimization Settings</h3>
+                <div class="card">
+                    <table class="settings-table">
+                        <tr>
+                            <td class="label">Maximum chunk length</td>
+                            <td class="value">256</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Chunk Settings</td>
+                            <td class="value">General</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Index Method</td>
+                            <td class="value">High Quality</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Retrieval Setting</td>
+                            <td class="value">Hybrid Search</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="img-box">
+                    <img src="./assets/dify/HJZOYrI7bg.png" alt="Index Method Config">
+                </div>
+            </section>
+
+            <!-- 3. Chatflow DSL Section -->
+            <section id="chatflow-dsl">
+                <h2>Chatflow DSL</h2>
+                <p>Import the predefined workflow automation to enable complex medical inquiry handling.</p>
+
+                <div class="dl-card">
+                    <span class="file-name">dify-workflow.yml</span>
+                    <a href="./dify-workflow.yml" download class="btn-ai">Download Workflow DSL</a>
+                </div>
+
+                <p>Access the Studio and initialize the workflow from the provided DSL.</p>
+                <div class="breadcrumb-path">
+                    <div class="breadcrumb-step">Studio</div>
+                    <div class="breadcrumb-step">Chatflow</div>
+                    <div class="breadcrumb-step"><strong>Import DSL file</strong></div>
+                </div>
+                <div class="img-box">
+                    <img src="./assets/dify/Skbr5SI7-g.png" alt="DSL Menu">
+                </div>
+
+                <div class="img-box">
+                    <img src="./assets/dify/r1bFcHLX-e.png" alt="Import Process">
+                </div>
+
+                <div class="alert-tip">
+                    <h5>💡 Connection Required</h5>
+                    <p>Newly imported flows require manual re-linking to your specific Knowledge Base instances.</p>
+                </div>
+                <div class="img-box">
+                    <img src="./assets/dify/HyXa9BUQ-l.png" alt="Broken Link Alert">
+                </div>
+
+                <p>Update the Knowledge Retrieval node to point to the "Image Report" data source.</p>
+                <div class="img-box">
+                    <img src="./assets/dify/B1rWsHIQWl.png" alt="Link Knowledge">
+                </div>
+
+                <div class="img-box">
+                    <img src="./assets/dify/rJISsHUX-e.png" alt="Final Selection">
+                </div>
+            </section>
+
+            <!-- 4. AI Provider Section -->
+            <section id="ai-settings">
+                <h2>AI Provider Settings</h2>
+                <p>Configure model access to power the reasoning and analysis engines.</p>
+
+                <h3>OpenAI Configuration</h3>
+                <div class="breadcrumb-path">
+                    <div class="breadcrumb-step">User Menu</div>
+                    <div class="breadcrumb-step">Settings</div>
+                    <div class="breadcrumb-step">Model Provider</div>
+                    <div class="breadcrumb-step"><strong>Setup OpenAI</strong></div>
+                </div>
+                <div class="img-box">
+                    <img src="./assets/dify/BkyoVDUXZg.png" alt="API Config">
+                </div>
+
+                <p>Provide your institutional API credentials and select the following models:</p>
+                <div class="img-box">
+                    <img src="./assets/dify/SJcEPwUXWg.png" alt="Model Defaults">
+                </div>
+            </section>
+
+            <!-- 5. Obtain Dify API Key Section -->
+            <section id="api-key">
+                <h2>Obtain Dify API Key</h2>
+                <p>Generate a secure key for seamless application-to-Dify communication.</p>
+
+                <div class="breadcrumb-path">
+                    <div class="breadcrumb-step">Studio</div>
+                    <div class="breadcrumb-step">[App Name]</div>
+                    <div class="breadcrumb-step">Access API</div>
+                    <div class="breadcrumb-step">API Key</div>
+                    <div class="breadcrumb-step"><strong>Create</strong></div>
+                </div>
+
+                <div class="img-box">
+                    <img src="./assets/dify/rJjGvYI7-g.png" alt="API Key Creation">
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Active Section Tracking -->
+    <script>
+        const sections = document.querySelectorAll("section");
+        const navDots = document.querySelectorAll(".nav-dot");
+
+        window.addEventListener("scroll", () => {
+            let current = "";
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navDots.forEach((dot) => {
+                dot.classList.remove("active");
+                if (dot.getAttribute("href").includes(current)) {
+                    dot.classList.add("active");
+                }
+            });
+        });
+
+        // Small smooth scroll offset fix
+        navDots.forEach(dot => {
+            dot.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = dot.getAttribute('href');
+                const element = document.querySelector(targetId);
+                window.scrollTo({
+                    top: element.offsetTop - 40,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

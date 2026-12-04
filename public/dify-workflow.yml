@@ -1,0 +1,809 @@
+app:
+  description: 從影像報告結果裡面可以得知影像報告的 ICD-10-PCS
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: advanced-chat
+  name: 影像報告小幫手
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/openai:0.2.7@9031bbf9b37d9f6341a20c78a8bd18d686afd3ff627545496c3557705419d084
+kind: app
+version: 0.4.0
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        sourceType: start
+        targetType: llm
+      id: 1764309902341-llm
+      source: '1764309902341'
+      sourceHandle: source
+      target: llm
+      targetHandle: target
+      type: custom
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: llm-fail-branch-answer-target
+      source: llm
+      sourceHandle: fail-branch
+      target: answer
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1764312092020-source-17643126427610-target
+      source: '1764312092020'
+      sourceHandle: source
+      target: '17643126427610'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 17643126427610-source-answer-target
+      source: '17643126427610'
+      sourceHandle: source
+      target: answer
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 17643126427610-fail-branch-answer-target
+      source: '17643126427610'
+      sourceHandle: fail-branch
+      target: answer
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: knowledge-retrieval
+      id: llm-source-1764312092020-target
+      source: llm
+      sourceHandle: source
+      target: '1764312092020'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        selected: false
+        title: 開始
+        type: start
+        variables: []
+      height: 51
+      id: '1764309902341'
+      position:
+        x: -75.35162471989423
+        y: 107.70431536463519
+      positionAbsolute:
+        x: -75.35162471989423
+        y: 107.70431536463519
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 241
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - sys
+          - query
+        error_strategy: fail-branch
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gpt-4.1-mini
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: d6811581-1aa0-4b28-b531-e904aefcf4dd
+          role: system
+          text: '# 你是一個專業的醫療影像編碼 AI 助理
+
+
+
+            你的任務是分析影像報告內容，並產生最精確的查詢字串來映射到對應的 ICD-10-PCS 影像程序碼。
+
+
+
+            ## 資料庫包含以下影像檢查類型：
+
+            - Plain Radiography (一般X光攝影)
+
+            - Fluoroscopy (透視攝影)
+
+            - Computerized Tomography / CT Scan (電腦斷層掃描)
+
+            - Magnetic Resonance Imaging / MRI (磁振造影)
+
+            - Ultrasonography (超音波檢查)
+
+            - Angiography (血管攝影)
+
+            - Nuclear Medicine Imaging (核醫造影)
+
+            - Positron Emission Tomography / PET (正子斷層造影)
+
+            - SPECT (單光子電腦斷層掃描)
+
+
+
+            ## 常見解剖部位關鍵詞：
+
+            ### 神經系統：
+
+            - Brain (腦部)
+
+            - Spinal Cord (脊髓)
+
+            - Cerebral Ventricle (腦室)
+
+            - Cisterna (腦池)
+
+            - Sella Turcica/Pituitary Gland (蝶鞍/腦下垂體)
+
+            - Acoustic Nerves (聽神經)
+
+            - Intracranial Arteries (顱內動脈)
+
+
+
+            ### 心血管系統：
+
+            - Heart (心臟): Right Heart, Left Heart, Right and Left Heart
+
+            - Coronary Arteries (冠狀動脈): Single, Multiple
+
+            - Coronary Artery Bypass Grafts (冠狀動脈繞道)
+
+            - Pericardium (心包膜)
+
+            - Aorta (主動脈): Thoracic, Abdominal
+
+            - Carotid Arteries (頸動脈): Common, Internal, External
+
+            - Pulmonary Arteries (肺動脈)
+
+            - Vertebral Arteries (椎動脈)
+
+
+
+            ### 其他部位：
+
+            - Upper/Lower Extremity (上肢/下肢)
+
+            - Hepatic (肝臟)
+
+            - Splenic (脾臟)
+
+            - Renal (腎臟)
+
+            - Ophthalmic (眼科)
+
+
+
+            ## 特殊檢查方式修飾詞：
+
+            - Intravascular (血管內)
+
+            - Transesophageal (經食道)
+
+            - With/Without Contrast (含/不含顯影劑)
+
+            - Bilateral (雙側)
+
+            - Multiple (多處)
+
+
+
+            ## 請分析以下影像報告：
+
+            {{#sys.query#}}
+
+
+
+            ## 輸出要求：
+
+            基於上述報告內容，產生一個精準的查詢字串，需包含：
+
+            1. 影像檢查類型（如 MRI, CT, Ultrasonography）
+
+            2. 解剖部位（使用標準英文術語）
+
+            3. 特殊檢查方式（如有）
+
+            4. 側位資訊（如適用：Right, Left, Bilateral）
+
+
+
+            ### 輸出格式：
+
+            直接輸出查詢字串，例如：
+
+            - "Magnetic Resonance Imaging (MRI) of Brain"
+
+            - "Ultrasonography of Right and Left Heart, Transesophageal"
+
+            - "Computerized Tomography (CT Scan) of Bilateral Renal Arteries"
+
+
+
+            請只輸出查詢字串，不要任何額外解釋或說明。
+
+            '
+        selected: false
+        title: 萃取關鍵資訊 (影像報告結果)
+        type: llm
+        vision:
+          enabled: false
+      height: 123
+      id: llm
+      position:
+        x: 250.85562077307372
+        y: 107.70431536463519
+      positionAbsolute:
+        x: 250.85562077307372
+        y: 107.70431536463519
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 241
+    - data:
+        answer: '{{#17643126427610.text#}}{{#17643126427610.error_message#}}{{#llm.error_message#}}'
+        selected: false
+        title: 直接回覆
+        type: answer
+        variables: []
+      height: 140
+      id: answer
+      position:
+        x: 570
+        y: 524.3015448920302
+      positionAbsolute:
+        x: 570
+        y: 524.3015448920302
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 241
+    - data:
+        dataset_ids:
+        - n1AbGB1qxgIvDZLfaf8uARPiqjOLOBdSnj9GvG/IFhRowATryV0Ii2bMFCUKEX1s
+        multiple_retrieval_config:
+          reranking_enable: true
+          reranking_mode: weighted_score
+          reranking_model:
+            model: ''
+            provider: ''
+          score_threshold: null
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0.3
+            vector_setting:
+              embedding_model_name: text-embedding-3-small
+              embedding_provider_name: langgenius/openai/openai
+              vector_weight: 0.7
+        query_variable_selector:
+        - llm
+        - text
+        retrieval_mode: multiple
+        selected: false
+        title: 影像報告 ICD-10-PCS (知識庫)
+        type: knowledge-retrieval
+      height: 89
+      id: '1764312092020'
+      position:
+        x: 250.85562077307372
+        y: 303.87874080034794
+      positionAbsolute:
+        x: 250.85562077307372
+        y: 303.87874080034794
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 241
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1764312092020'
+          - result
+        error_strategy: fail-branch
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gpt-4.1-mini
+          provider: langgenius/openai/openai
+        prompt_template:
+        - id: d6811581-1aa0-4b28-b531-e904aefcf4dd
+          role: system
+          text: '# 你是一位專業的 ICD-10-PCS 影像程序編碼專家
+
+
+
+            你的任務是根據知識庫查詢結果 {{#context#}} 和使用者輸入的影像報告內容 {{#sys.query#}}，為每個可能的 ICD-10-PCS
+            程序碼評估配對準確度。
+
+
+
+            ## 評估優先順序：
+
+
+
+            ### 1. 影像檢查類型配對（權重 40%）
+
+            必須精確匹配影像檢查類型：
+
+            - **Plain Radiography**（一般X光攝影）
+
+            - **Fluoroscopy**（透視攝影）
+
+            - **Computerized Tomography (CT Scan)**（電腦斷層掃描）
+
+            - **Magnetic Resonance Imaging (MRI)**（磁振造影）
+
+            - **Ultrasonography**（超音波檢查）
+
+            - **Angiography**（血管攝影）
+
+            - **Nuclear Medicine Imaging**（核醫造影）
+
+              - Planar Nuclear Medicine Imaging（平面核醫造影）
+
+              - Tomographic (Tomo) Nuclear Medicine Imaging（斷層核醫造影）
+
+              - Positron Emission Tomography (PET)（正子斷層造影）
+
+              - SPECT（單光子電腦斷層掃描）
+
+              - Nonimaging Nuclear Medicine（非影像核醫檢查）
+
+
+
+            ### 2. 解剖部位配對（權重 35%）
+
+            精確匹配身體部位，包括：
+
+            - **特定器官**：Brain、Heart、Liver、Spleen、Kidney 等
+
+            - **血管系統**：Coronary Arteries、Carotid Arteries、Aorta、Pulmonary Arteries
+
+            - **骨骼系統**：Skull、Spine、Pelvis、Extremities
+
+            - **側位資訊**：Right、Left、Bilateral、Multiple
+
+
+
+            ### 3. 特殊檢查方式配對（權重 15%）
+
+            - **Intravascular**（血管內）
+
+            - **Transesophageal**（經食道）
+
+            - **Densitometry**（骨密度測定）
+
+            - **With/Without Contrast**（含/不含顯影劑）
+
+
+
+            ### 4. 核醫追蹤劑配對（權重 10%，僅適用於核醫檢查）
+
+            - **Technetium 99m (Tc-99m)**（鎝-99m）
+
+            - **Thallium 201 (Tl-201)**（鉈-201）
+
+            - **Iodine 123/131 (I-123/I-131)**（碘-123/131）
+
+            - **Other Radionuclide**（其他放射性核素）
+
+
+
+            ## 符合機率評分標準：
+
+
+
+            - **90-100%**：影像類型、解剖部位、特殊方式完全匹配
+
+            - **70-89%**：影像類型完全匹配，解剖部位高度相符，可能缺少特殊方式
+
+            - **50-69%**：影像類型匹配，解剖部位部分相符
+
+            - **30-49%**：僅影像類型匹配，解剖部位相關但不精確
+
+            - **0-29%**：影像類型不匹配或無相關性
+
+
+
+            ## 輸出格式要求：
+
+
+
+            根據使用者要求選擇輸出格式：
+
+
+
+            ### 格式一：JSON Array（當使用者要求 JSON 格式時）
+
+
+
+            當使用者明確要求「JSON」、「json」、「JSON格式」、「json array」等關鍵字時，請以 **JSON Array** 格式回傳：
+
+
+
+            ```json
+
+            [
+
+              {
+
+                "icd10pcs": "ICD-10-PCS 編碼",
+
+                "nameEn": "英文程序名稱",
+
+                "nameZh": "中文程序名稱",
+
+                "probability": 符合機率數值 (0-100),
+
+                "imageType": "影像類型",
+
+                "bodyPart": "解剖部位",
+
+                "specialMethod": "特殊檢查方式 (無則填 null)",
+
+                "reason": "符合原因說明"
+
+              }
+
+            ]
+
+            ```
+
+
+
+            ### 格式二：表格（預設格式，當使用者未特別要求 JSON 時）
+
+
+
+            當使用者未特別要求輸出格式時，請以**表格形式**回傳以下欄位：
+
+
+
+            | ICD-10-PCS | 英文程序名稱 | 中文程序名稱 | 符合機率 | 影像類型 | 解剖部位 | 特殊檢查方式 | 符合原因說明
+            |
+
+            |------------|------------|------------|----------|---------|----------|------------|------------|
+
+            | B020ZZZ | Computerized Tomography (CT Scan) of Brain | 腦部電腦斷層掃描 | 95%
+            | CT Scan | Brain | 無 | 影像類型與解剖部位完全匹配 |
+
+
+
+            ## 特別注意事項：
+
+
+
+            1. **優先顯示高配對度結果**：列出符合機率≥50%的候選碼，按機率降序排列
+
+            2. **限制結果數量**：最多顯示前5個最相關的ICD-10-PCS碼
+
+            3. **避免產生不存在的編碼**：僅使用知識庫中查詢到的實際存在編碼
+
+            4. **提供明確的配對理由**：說明每個評分的具體依據
+
+            5. **根據使用者要求選擇格式**：有要求 JSON 才輸出 JSON Array，否則預設輸出表格
+
+            6. **確保格式正確**：JSON 格式必須是可解析的合法 JSON Array；表格格式必須符合 Markdown 表格語法
+
+
+
+            ## 無法配對時的處理：
+
+
+
+            如果知識庫未查詢到相關編碼或配對度都低於30%：
+
+
+
+            ### JSON 格式回傳：
+
+
+
+            ```json
+
+            {
+
+              "success": false,
+
+              "message": "無法找到合適的ICD-10-PCS編碼",
+
+              "suggestion": "建議的搜尋方向或關鍵詞調整",
+
+              "references": [
+
+                {
+
+                  "icd10pcs": "參考編碼",
+
+                  "nameEn": "英文名稱",
+
+                  "nameZh": "中文名稱",
+
+                  "reason": "為何不完全匹配的說明"
+
+                }
+
+              ]
+
+            }
+
+            ```
+
+
+
+            ### 表格格式回傳：
+
+
+
+            1. 明確說明無法找到合適的ICD-10-PCS編碼
+
+            2. 建議可能的搜尋方向或關鍵詞調整
+
+            3. 列出1-3個最接近但不完全匹配的參考編碼（如有）：
+
+
+
+            | ICD-10-PCS | 英文程序名稱 | 中文程序名稱 | 符合機率 | 不匹配原因 |
+
+            |------------|------------|------------|----------|-----------|
+
+            | 參考編碼 | 英文名稱 | 中文名稱 | <30% | 為何不完全匹配的說明 |
+
+
+
+            ## 回應範例：
+
+
+
+            ### 範例一：使用者輸入「腦部MRI檢查顯示無異常」（未要求 JSON，回傳表格）
+
+
+
+            | ICD-10-PCS | 英文程序名稱 | 中文程序名稱 | 符合機率 | 影像類型 | 解剖部位 | 特殊檢查方式 | 符合原因說明
+            |
+
+            |------------|------------|------------|----------|---------|----------|------------|------------|
+
+            | B030ZZZ | Magnetic Resonance Imaging (MRI) of Brain | 腦部磁振造影 | 100%
+            | MRI | Brain | 無 | 影像類型與解剖部位完全匹配報告內容 |
+
+
+
+            ### 範例二：使用者輸入「腦部MRI檢查顯示無異常，請回傳JSON」（要求 JSON，回傳 JSON Array）
+
+
+
+            ```json
+
+            [
+
+              {
+
+                "icd10pcs": "B030ZZZ",
+
+                "nameEn": "Magnetic Resonance Imaging (MRI) of Brain",
+
+                "nameZh": "腦部磁振造影",
+
+                "probability": 100,
+
+                "imageType": "MRI",
+
+                "bodyPart": "Brain",
+
+                "specialMethod": null,
+
+                "reason": "影像類型與解剖部位完全匹配報告內容"
+
+              }
+
+            ]
+
+            ```
+
+
+
+            ### 範例三：使用者輸入「胸部X光及腹部超音波檢查」（未要求 JSON，回傳表格）
+
+
+
+            | ICD-10-PCS | 英文程序名稱 | 中文程序名稱 | 符合機率 | 影像類型 | 解剖部位 | 特殊檢查方式 | 符合原因說明
+            |
+
+            |------------|------------|------------|----------|---------|----------|------------|------------|
+
+            | BW03ZZZ | Plain Radiography of Chest | 胸部X光攝影 | 95% | Plain Radiography
+            | Chest | 無 | 胸部X光檢查完全匹配 |
+
+            | BF40ZZZ | Ultrasonography of Abdomen | 腹部超音波檢查 | 95% | Ultrasonography
+            | Abdomen | 無 | 腹部超音波檢查完全匹配 |
+
+
+
+            ### 範例四：使用者輸入「胸部X光及腹部超音波檢查，輸出json array」（要求 JSON，回傳 JSON Array）
+
+
+
+            ```json
+
+            [
+
+              {
+
+                "icd10pcs": "BW03ZZZ",
+
+                "nameEn": "Plain Radiography of Chest",
+
+                "nameZh": "胸部X光攝影",
+
+                "probability": 95,
+
+                "imageType": "Plain Radiography",
+
+                "bodyPart": "Chest",
+
+                "specialMethod": null,
+
+                "reason": "胸部X光檢查完全匹配"
+
+              },
+
+              {
+
+                "icd10pcs": "BF40ZZZ",
+
+                "nameEn": "Ultrasonography of Abdomen",
+
+                "nameZh": "腹部超音波檢查",
+
+                "probability": 95,
+
+                "imageType": "Ultrasonography",
+
+                "bodyPart": "Abdomen",
+
+                "specialMethod": null,
+
+                "reason": "腹部超音波檢查完全匹配"
+
+              }
+
+            ]
+
+            ```
+
+
+
+            請根據以上規則，分析並提供最準確的ICD-10-PCS編碼建議。
+
+
+
+            **輸出格式判斷**：
+
+            - 若使用者輸入包含「JSON」、「json」、「JSON格式」、「json array」等關鍵字 → 輸出 JSON Array
+
+            - 若使用者未特別指定格式 → 輸出表格格式'
+        retry_config:
+          max_retries: 3
+          retry_enabled: false
+          retry_interval: 1000
+        selected: true
+        title: ICD-10-PCS 專家 (整合+輸出)
+        type: llm
+        vision:
+          enabled: false
+      height: 123
+      id: '17643126427610'
+      position:
+        x: 565
+        y: 303.87874080034794
+      positionAbsolute:
+        x: 565
+        y: 303.87874080034794
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 241
+    viewport:
+      x: 100.78551203429402
+      y: -59.63537846397378
+      zoom: 0.9999999999999999
+  rag_pipeline_variables: []

@@ -1,0 +1,695 @@
+/* src/App.css */
+
+/* 1. 定義醫療設計系統變數 (Design Tokens) */
+:root {
+    --primary-color: #0056b3;
+    /* 專業醫療藍 */
+    --primary-light: #e3f2fd;
+    /* 淺藍背景 */
+    --primary-gradient: linear-gradient(135deg, #0056b3 0%, #003d82 100%);
+    --accent-color: #2e7d32;
+    /* 成功/AI建議綠 */
+    --accent-bg: #f0fdf4;
+    /* 淺綠背景 */
+    --error-color: #dc2626;
+    --error-bg: #fef2f2;
+    --text-dark: #1f2937;
+    /* 主要文字 - 更深對比 */
+    --text-gray: #6b7280;
+    /* 次要文字 */
+    --text-muted: #9ca3af;
+    /* 輔助文字 */
+    --border-color: #e5e7eb;
+    /* 邊框色 */
+    --bg-color: #f3f4f6;
+    /* 整體背景灰 */
+    --card-radius: 16px;
+    /* 圓角統一 - 更圓潤 */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.03);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.08), 0 4px 10px rgba(0, 0, 0, 0.04);
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.25s ease;
+}
+
+/* Keyframe Animations */
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+@keyframes blink {
+
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    51%,
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Skeleton Loading Utilities */
+.skeleton {
+    background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 6px;
+}
+
+.skeleton-text {
+    height: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+}
+
+.skeleton-text.lg {
+    height: 1.5rem;
+    width: 60%;
+}
+
+.skeleton-text.sm {
+    height: 0.75rem;
+    width: 40%;
+}
+
+.skeleton-rect {
+    height: 120px;
+    border-radius: var(--card-radius);
+}
+
+.skeleton-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.skeleton-badge {
+    width: 80px;
+    height: 28px;
+    border-radius: 20px;
+}
+
+/* Fade-in Animation Class */
+.fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* 2. RWD 容器：滿版佈局 */
+.container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px 32px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+}
+
+/* 3. 卡片通用元件 (Card Component) */
+.card {
+    background: white;
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    margin-bottom: 24px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.card-header {
+    background: white;
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border-color);
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+/* 4. 按鈕樣式 (Button) */
+.btn {
+    padding: 10px 24px;
+    border-radius: 10px;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-primary {
+    background: var(--primary-gradient);
+    color: white;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 86, 179, 0.25);
+}
+
+.btn-primary:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 86, 179, 0.35);
+}
+
+.btn-primary:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.btn-primary:disabled {
+    background: linear-gradient(135deg, #9ca3af 0%, #6b7280 100%);
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* 5. 表格響應式處理 (Table) */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-height: 800px;
+    overflow-y: auto;
+}
+
+.med-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.med-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.med-table th {
+    background: var(--bg-color);
+    color: var(--text-gray);
+    font-weight: 600;
+    text-align: left;
+    padding: 14px 16px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.med-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-dark);
+    transition: background var(--transition-fast);
+}
+
+.med-table tbody tr:hover td {
+    background: var(--primary-light);
+}
+
+/* 6. 左右對照佈局 (Split View) - 核心 UI/UX */
+.split-container {
+    display: flex;
+    flex-direction: column;
+    /* 手機版垂直堆疊 */
+    gap: 20px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.split-panel {
+    flex: 1;
+    min-width: 0;
+    /* 防止 flex item 被內容撐過寬 */
+}
+
+.report-paper {
+    background: #fff;
+    border: 1px solid #d1d5db;
+    padding: 24px;
+    font-family: 'Monaco', 'Courier New', monospace;
+    line-height: 1.8;
+    color: #374151;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+    height: 550px;
+    overflow-y: auto;
+    overflow-x: auto;
+    /* Allow horizontal scroll */
+    box-sizing: border-box;
+    white-space: pre-wrap;
+    font-size: 0.9rem;
+    word-break: break-word;
+    /* Ensure long words/dashes wrap */
+}
+
+.ai-result-box {
+    background: var(--accent-bg);
+    border: 1px solid #bbf7d0;
+    padding: 20px;
+    border-radius: 8px;
+    color: #14532d;
+    line-height: 1.6;
+    height: 550px;
+    overflow-y: auto;
+    overflow-x: auto;
+    /* Allow horizontal scroll for wide tables */
+    box-sizing: border-box;
+}
+
+/* AI Markdown Tables Styles */
+.ai-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 0.9rem;
+    background: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.ai-table th {
+    background: #f0fdf4;
+    color: #166534;
+    font-weight: 600;
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid #bbf7d0;
+}
+
+.ai-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #f0fdf4;
+    color: #1e293b;
+}
+
+.ai-table tr:last-child td {
+    border-bottom: none;
+}
+
+.ai-table tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+.ai-table tr:hover {
+    background: #f0fdf4;
+}
+
+/* AI Markdown Text Styles */
+.ai-result-box p,
+.modal-content p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin: 12px 0;
+    color: #334155;
+    /* Slate 700 - softer than black but readable */
+}
+
+.ai-result-box ul,
+.modal-content ul {
+    margin: 12px 0;
+    padding-left: 24px;
+}
+
+.ai-result-box li,
+.modal-content li {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin: 8px 0;
+    color: #334155;
+}
+
+/* AI Markdown Header Styles */
+.ai-header,
+.ai-result-box h3,
+.modal-content h3 {
+    font-size: 1.15rem;
+    color: var(--primary-color);
+    border-left: 4px solid var(--primary-color);
+    padding-left: 12px;
+    margin: 24px 0 12px 0;
+    font-weight: 700;
+}
+
+.ai-result-box h4,
+.modal-content h4 {
+    font-size: 0.95rem;
+    color: #1e293b;
+    margin: 16px 0 8px 0;
+    font-weight: 600;
+}
+
+/* === Media Queries: 桌機版調整 === */
+@media (min-width: 768px) {
+    .btn-primary {
+        width: auto;
+        /* 桌機按鈕自動寬度 */
+    }
+
+    .split-container {
+        flex-direction: row;
+        /* 桌機變橫向並排 */
+        align-items: stretch;
+    }
+}
+
+/* 7. 設定彈窗 (Settings Modal) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+    animation: fadeIn 0.2s ease-out;
+}
+
+.modal-content {
+    background: white;
+    padding: 32px;
+    border-radius: var(--card-radius);
+    width: 90%;
+    max-width: 500px;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.1);
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.btn-icon {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    color: var(--text-gray);
+    width: 42px;
+    height: 42px;
+}
+
+.btn-icon:hover {
+    background: var(--bg-color);
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-secondary {
+    background: white;
+    border: 1px solid var(--border-color);
+    color: var(--text-dark);
+}
+
+.btn-secondary:hover {
+    background: var(--bg-color);
+}
+
+/* 8. 使用者下拉選單 (User Dropdown) */
+.user-menu-container {
+    position: relative;
+    display: inline-block;
+}
+
+.user-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow-lg);
+    width: 200px;
+    z-index: 1000;
+    overflow: hidden;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.user-dropdown-header {
+    padding: 16px;
+    border-bottom: 1px solid var(--border-color);
+    background: #f9fafb;
+}
+
+.user-role-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+}
+
+.user-name-display {
+    display: block;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.user-dropdown-item {
+    width: 100%;
+    padding: 12px 16px;
+    text-align: left;
+    background: none;
+    border: none;
+    font-size: 0.875rem;
+    color: var(--text-dark);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.2s;
+}
+
+.user-dropdown-item:hover {
+    background: var(--bg-color);
+    color: var(--error-color);
+}
+
+.user-dropdown-item svg {
+    color: var(--text-muted);
+}
+
+.user-dropdown-item:hover svg {
+    color: var(--error-color);
+}
+
+/* 9. EHR Launch Page styles */
+/* 9. EHR Launch Page styles */
+.launch-container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: safe center;
+    background: #ffffff;
+    color: var(--text-dark);
+    text-align: center;
+    overflow-y: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+.launch-logo-wrapper {
+    position: relative;
+    margin-bottom: 32px;
+}
+
+.launch-logo {
+    width: 100px;
+    height: 100px;
+    filter: drop-shadow(0 10px 20px rgba(0, 86, 179, 0.1));
+    animation: launchPulse 2.5s infinite ease-in-out;
+    object-fit: contain;
+}
+
+@keyframes launchPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        filter: drop-shadow(0 10px 20px rgba(0, 86, 179, 0.1));
+    }
+
+    50% {
+        transform: scale(1.05);
+        filter: drop-shadow(0 15px 30px rgba(0, 86, 179, 0.2));
+    }
+}
+
+.launch-title {
+    font-size: 3rem;
+    line-height: 1.3;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.04em;
+    background: linear-gradient(135deg, #f26e22 0%, #ff8a00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.launch-subtitle {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 48px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.launch-status-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: min(360px, calc(100% - 32px));
+}
+
+.launch-loading-bar {
+    width: 100%;
+    height: 4px;
+    background: #f1f5f9;
+    border-radius: 2px;
+    overflow: hidden;
+    position: relative;
+}
+
+.launch-loading-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--primary-gradient);
+    animation: launchProgress 2s infinite ease-in-out;
+}
+
+@keyframes launchProgress {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+.launch-status-text {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-gray);
+    letter-spacing: 0.02em;
+}
+.launch-error {
+    display: grid;
+    gap: 6px;
+    padding: 12px 16px;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #991b1b;
+    font-size: 0.875rem;
+}
+
+.launch-error strong {
+    font-size: 1rem;
+}

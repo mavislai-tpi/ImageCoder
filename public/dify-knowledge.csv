@@ -1,0 +1,1323 @@
+ICD-10-PCS	英文名稱	中文名稱
+B00BZZZ	Plain Radiography of Spinal Cord	脊髓一般放射線攝影
+B01BZZZ	Fluoroscopy of Spinal Cord	脊髓透視攝影
+B020ZZZ	Computerized Tomography (CT Scan) of Brain	腦部電腦斷層掃描
+B027ZZZ	Computerized Tomography (CT Scan) of Cisterna	腦池電腦斷層掃描
+B028ZZZ	Computerized Tomography (CT Scan) of Cerebral Ventricle(s)	腦室電腦斷層掃描
+B029ZZZ	Computerized Tomography (CT Scan) of Sella Turcica/Pituitary Gland	蝶鞍/腦下垂體腺電腦斷層掃描
+B02BZZZ	Computerized Tomography (CT Scan) of Spinal Cord	脊髓電腦斷層掃描
+B030ZZZ	Magnetic Resonance Imaging (MRI) of Brain	腦部磁振造影
+B039ZZZ	Magnetic Resonance Imaging (MRI) of Sella Turcica/Pituitary Gland	蝶鞍/腦下垂體腺磁振造影
+B03BZZZ	Magnetic Resonance Imaging (MRI) of Spinal Cord	脊髓磁振造影
+B03CZZZ	Magnetic Resonance Imaging (MRI) of Acoustic Nerves	聽神經磁振造影
+B040ZZZ	Ultrasonography of Brain	腦部超音波
+B04BZZZ	Ultrasonography of Spinal Cord	脊髓超音波
+B221ZZZ	Computerized Tomography (CT Scan) of Multiple Coronary Arteries	多條冠狀動脈電腦斷層掃描
+B223ZZZ	Computerized Tomography (CT Scan) of Multiple Coronary Artery Bypass Grafts	多條繞道移植冠狀動脈電腦斷層掃描
+B226ZZZ	Computerized Tomography (CT Scan) of Right and Left Heart	左心及右心電腦斷層掃描
+B231ZZZ	Magnetic Resonance Imaging (MRI) of Multiple Coronary Arteries	多條冠狀動脈磁振造影
+B233ZZZ	Magnetic Resonance Imaging (MRI) of Multiple Coronary Artery Bypass Grafts	多條繞道移植冠狀動脈磁振造影
+B236ZZZ	Magnetic Resonance Imaging (MRI) of Right and Left Heart	左心及右心磁振造影
+B240ZZ3	"Ultrasonography of Single Coronary Artery, Intravascular"	單條冠狀動脈血管內超音波
+B240ZZ4	"Ultrasonography of Single Coronary Artery, Transesophageal"	單條冠狀動脈經食道超音波
+B240ZZZ	Ultrasonography of Single Coronary Artery	單條冠狀動脈超音波
+B241ZZ3	"Ultrasonography of Multiple Coronary Arteries, Intravascular"	多條冠狀動脈血管內超音波
+B241ZZ4	"Ultrasonography of Multiple Coronary Arteries, Transesophageal"	多條冠狀動脈經食道超音波
+B241ZZZ	Ultrasonography of Multiple Coronary Arteries	多條冠狀動脈超音波
+B244ZZ3	"Ultrasonography of Right Heart, Intravascular"	右心血管內超音波
+B244ZZ4	"Ultrasonography of Right Heart, Transesophageal"	右心經食道超音波
+B244ZZZ	Ultrasonography of Right Heart	右心超音波
+B245ZZ3	"Ultrasonography of Left Heart, Intravascular"	左心血管內超音波
+B245ZZ4	"Ultrasonography of Left Heart, Transesophageal"	左心經食道超音波
+B245ZZZ	Ultrasonography of Left Heart	左心超音波
+B246ZZ3	"Ultrasonography of Right and Left Heart, Intravascular"	左心及右心血管內超音波
+B246ZZ4	"Ultrasonography of Right and Left Heart, Transesophageal"	左心及右心經食道超音波
+B246ZZZ	Ultrasonography of Right and Left Heart	左心及右心超音波
+B24BZZ3	"Ultrasonography of Heart with Aorta, Intravascular"	心臟併主動脈血管內超音波
+B24BZZ4	"Ultrasonography of Heart with Aorta, Transesophageal"	心臟併主動脈經食道超音波
+B24BZZZ	Ultrasonography of Heart with Aorta	心臟併主動脈超音波
+B24CZZ3	"Ultrasonography of Pericardium, Intravascular"	心包膜血管內超音波
+B24CZZ4	"Ultrasonography of Pericardium, Transesophageal"	心包膜經食道超音波
+B24CZZZ	Ultrasonography of Pericardium	心包膜超音波
+B24DZZ3	"Ultrasonography of Pediatric Heart, Intravascular"	小兒心臟血管內超音波
+B24DZZ4	"Ultrasonography of Pediatric Heart, Transesophageal"	小兒心臟經食道超音波
+B24DZZZ	Ultrasonography of Pediatric Heart	小兒心臟超音波
+B300ZZZ	Plain Radiography of Thoracic Aorta	胸主動脈一般放射線攝影
+B301ZZZ	Plain Radiography of Right Brachiocephalic-Subclavian Artery	右側頭臂鎖骨下動脈一般放射線攝影
+B302ZZZ	Plain Radiography of Left Subclavian Artery	左鎖骨下動脈一般放射線攝影
+B303ZZZ	Plain Radiography of Right Common Carotid Artery	右總頸動脈一般放射線攝影
+B304ZZZ	Plain Radiography of Left Common Carotid Artery	左總頸動脈一般放射線攝影
+B305ZZZ	Plain Radiography of Bilateral Common Carotid Arteries	雙側總頸動脈一般放射線攝影
+B306ZZZ	Plain Radiography of Right Internal Carotid Artery	右內頸動脈一般放射線攝影
+B307ZZZ	Plain Radiography of Left Internal Carotid Artery	左內頸動脈一般放射線攝影
+B308ZZZ	Plain Radiography of Bilateral Internal Carotid Arteries	雙側內頸動脈一般放射線攝影
+B309ZZZ	Plain Radiography of Right External Carotid Artery	右外頸動脈一般放射線攝影
+B30BZZZ	Plain Radiography of Left External Carotid Artery	左外頸動脈一般放射線攝影
+B30CZZZ	Plain Radiography of Bilateral External Carotid Arteries	雙側外頸動脈一般放射線攝影
+B30DZZZ	Plain Radiography of Right Vertebral Artery	右椎動脈一般放射線攝影
+B30FZZZ	Plain Radiography of Left Vertebral Artery	左椎動脈一般放射線攝影
+B30GZZZ	Plain Radiography of Bilateral Vertebral Arteries	雙側椎動脈一般放射線攝影
+B30HZZZ	Plain Radiography of Right Upper Extremity Arteries	右上肢動脈一般放射線攝影
+B30JZZZ	Plain Radiography of Left Upper Extremity Arteries	左上肢動脈一般放射線攝影
+B30KZZZ	Plain Radiography of Bilateral Upper Extremity Arteries	雙側上肢動脈一般放射線攝影
+B30LZZZ	Plain Radiography of Intercostal and Bronchial Arteries	肋間及支氣管動脈一般放射線攝影
+B30MZZZ	Plain Radiography of Spinal Arteries	脊髓動脈一般放射線攝影
+B30NZZZ	Plain Radiography of Other Upper Arteries	其他上部動脈一般放射線攝影
+B30PZZZ	Plain Radiography of Thoraco-Abdominal Aorta	胸腹主動脈一般放射線攝影
+B30QZZZ	Plain Radiography of Cervico-Cerebral Arch	頸腦弓一般放射線攝影
+B30RZZZ	Plain Radiography of Intracranial Arteries	顱內動脈一般放射線攝影
+B30SZZZ	Plain Radiography of Right Pulmonary Artery	右肺動脈一般放射線攝影
+B30TZZZ	Plain Radiography of Left Pulmonary Artery	左肺動脈一般放射線攝影
+B310ZZZ	Fluoroscopy of Thoracic Aorta	胸主動脈透視攝影
+B311ZZZ	Fluoroscopy of Right Brachiocephalic-Subclavian Artery	右側頭臂鎖骨下動脈透視攝影
+B312ZZZ	Fluoroscopy of Left Subclavian Artery	左鎖骨下動脈透視攝影
+B313ZZZ	Fluoroscopy of Right Common Carotid Artery	右總頸動脈透視攝影
+B314ZZZ	Fluoroscopy of Left Common Carotid Artery	左總頸動脈透視攝影
+B315ZZZ	Fluoroscopy of Bilateral Common Carotid Arteries	雙側總頸動脈透視攝影
+B316ZZZ	Fluoroscopy of Right Internal Carotid Artery	右內頸動脈透視攝影
+B317ZZZ	Fluoroscopy of Left Internal Carotid Artery	左內頸動脈透視攝影
+B318ZZZ	Fluoroscopy of Bilateral Internal Carotid Arteries	雙側內頸動脈透視攝影
+B319ZZZ	Fluoroscopy of Right External Carotid Artery	右外頸動脈透視攝影
+B31BZZZ	Fluoroscopy of Left External Carotid Artery	左外頸動脈透視攝影
+B31CZZZ	Fluoroscopy of Bilateral External Carotid Arteries	雙側外頸動脈透視攝影
+B31DZZZ	Fluoroscopy of Right Vertebral Artery	右椎動脈透視攝影
+B31FZZZ	Fluoroscopy of Left Vertebral Artery	左椎動脈透視攝影
+B31GZZZ	Fluoroscopy of Bilateral Vertebral Arteries	雙側椎動脈透視攝影
+B31HZZZ	Fluoroscopy of Right Upper Extremity Arteries	右上肢動脈透視攝影
+B31JZZZ	Fluoroscopy of Left Upper Extremity Arteries	左上肢動脈透視攝影
+B31KZZZ	Fluoroscopy of Bilateral Upper Extremity Arteries	雙側上肢動脈透視攝影
+B31LZZZ	Fluoroscopy of Intercostal and Bronchial Arteries	肋間及支氣管動脈透視攝影
+B31MZZZ	Fluoroscopy of Spinal Arteries	脊髓動脈透視攝影
+B31NZZZ	Fluoroscopy of Other Upper Arteries	其他上部動脈透視攝影
+B31PZZZ	Fluoroscopy of Thoraco-Abdominal Aorta	胸腹主動脈透視攝影
+B31QZZZ	Fluoroscopy of Cervico-Cerebral Arch	頸腦弓透視攝影
+B31RZZZ	Fluoroscopy of Intracranial Arteries	顱內動脈透視攝影
+B31SZZZ	Fluoroscopy of Right Pulmonary Artery	右肺動脈透視攝影
+B31TZZZ	Fluoroscopy of Left Pulmonary Artery	左肺動脈透視攝影
+B31UZZZ	Fluoroscopy of Pulmonary Trunk	肺動脈幹透視攝影
+B320ZZZ	Computerized Tomography (CT Scan) of Thoracic Aorta	胸主動脈電腦斷層掃描
+B325ZZZ	Computerized Tomography (CT Scan) of Bilateral Common Carotid Arteries	雙側總頸動脈電腦斷層掃描
+B328ZZZ	Computerized Tomography (CT Scan) of Bilateral Internal Carotid Arteries	雙側內頸動脈電腦斷層掃描
+B32GZZZ	Computerized Tomography (CT Scan) of Bilateral Vertebral Arteries	雙側椎動脈電腦斷層掃描
+B32RZZZ	Computerized Tomography (CT Scan) of Intracranial Arteries	顱內動脈電腦斷層掃描
+B32SZZZ	Computerized Tomography (CT Scan) of Right Pulmonary Artery	右肺動脈電腦斷層掃描
+B32TZZZ	Computerized Tomography (CT Scan) of Left Pulmonary Artery	左肺動脈電腦斷層掃描
+B330ZZZ	Magnetic Resonance Imaging (MRI) of Thoracic Aorta	胸主動脈磁振造影
+B335ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Common Carotid Arteries	雙側總頸動脈磁振造影
+B338ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Internal Carotid Arteries	雙側內頸動脈磁振造影
+B33GZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Vertebral Arteries	雙側椎動脈磁振造影
+B33HZZZ	Magnetic Resonance Imaging (MRI) of Right Upper Extremity Arteries	右上肢動脈磁振造影
+B33JZZZ	Magnetic Resonance Imaging (MRI) of Left Upper Extremity Arteries	左上肢動脈磁振造影
+B33KZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Upper Extremity Arteries	雙側上肢動脈磁振造影
+B33MZZZ	Magnetic Resonance Imaging (MRI) of Spinal Arteries	脊髓動脈磁振造影
+B33QZZZ	Magnetic Resonance Imaging (MRI) of Cervico-Cerebral Arch	頸腦弓磁振造影
+B33RZZZ	Magnetic Resonance Imaging (MRI) of Intracranial Arteries	顱內動脈磁振造影
+B340ZZ3	"Ultrasonography of Thoracic Aorta, Intravascular"	胸主動脈血管內超音波
+B340ZZZ	Ultrasonography of Thoracic Aorta	胸主動脈超音波
+B341ZZ3	"Ultrasonography of Right Brachiocephalic-Subclavian Artery, Intravascular"	右側頭臂鎖骨下動脈血管內超音波
+B341ZZZ	Ultrasonography of Right Brachiocephalic-Subclavian Artery	右側頭臂鎖骨下動脈超音波
+B342ZZ3	"Ultrasonography of Left Subclavian Artery, Intravascular"	左鎖骨下動脈血管內超音波
+B342ZZZ	Ultrasonography of Left Subclavian Artery	左鎖骨下動脈超音波
+B343ZZ3	"Ultrasonography of Right Common Carotid Artery, Intravascular"	右總頸動脈血管內超音波
+B343ZZZ	Ultrasonography of Right Common Carotid Artery	右總頸動脈超音波
+B344ZZ3	"Ultrasonography of Left Common Carotid Artery, Intravascular"	左總頸動脈血管內超音波
+B344ZZZ	Ultrasonography of Left Common Carotid Artery	左總頸動脈超音波
+B345ZZ3	"Ultrasonography of Bilateral Common Carotid Arteries, Intravascular"	雙側總頸動脈血管內超音波
+B345ZZZ	Ultrasonography of Bilateral Common Carotid Arteries	雙側總頸動脈超音波
+B346ZZ3	"Ultrasonography of Right Internal Carotid Artery, Intravascular"	右內頸動脈血管內超音波
+B346ZZZ	Ultrasonography of Right Internal Carotid Artery	右內頸動脈超音波
+B347ZZ3	"Ultrasonography of Left Internal Carotid Artery, Intravascular"	左內頸動脈血管內超音波
+B347ZZZ	Ultrasonography of Left Internal Carotid Artery	左內頸動脈超音波
+B348ZZ3	"Ultrasonography of Bilateral Internal Carotid Arteries, Intravascular"	雙側內頸動脈血管內超音波
+B348ZZZ	Ultrasonography of Bilateral Internal Carotid Arteries	雙側內頸動脈超音波
+B34HZZ3	"Ultrasonography of Right Upper Extremity Arteries, Intravascular"	右上肢動脈血管內超音波
+B34HZZZ	Ultrasonography of Right Upper Extremity Arteries	右上肢動脈超音波
+B34JZZ3	"Ultrasonography of Left Upper Extremity Arteries, Intravascular"	左上肢動脈血管內超音波
+B34JZZZ	Ultrasonography of Left Upper Extremity Arteries	左上肢動脈超音波
+B34KZZ3	"Ultrasonography of Bilateral Upper Extremity Arteries, Intravascular"	雙側上肢動脈血管內超音波
+B34KZZZ	Ultrasonography of Bilateral Upper Extremity Arteries	雙側上肢動脈超音波
+B34RZZ3	"Ultrasonography of Intracranial Arteries, Intravascular"	顱內動脈血管內超音波
+B34RZZZ	Ultrasonography of Intracranial Arteries	顱內動脈超音波
+B34SZZ3	"Ultrasonography of Right Pulmonary Artery, Intravascular"	右肺動脈血管內超音波
+B34SZZZ	Ultrasonography of Right Pulmonary Artery	右肺動脈超音波
+B34TZZ3	"Ultrasonography of Left Pulmonary Artery, Intravascular"	左肺動脈血管內超音波
+B34TZZZ	Ultrasonography of Left Pulmonary Artery	左肺動脈超音波
+B34VZZ3	"Ultrasonography of Ophthalmic Arteries, Intravascular"	眼動脈血管內超音波
+B34VZZZ	Ultrasonography of Ophthalmic Arteries	眼動脈超音波
+B410ZZZ	Fluoroscopy of Abdominal Aorta	腹主動脈透視攝影
+B412ZZZ	Fluoroscopy of Hepatic Artery	肝動脈透視攝影
+B413ZZZ	Fluoroscopy of Splenic Arteries	脾動脈透視攝影
+B414ZZZ	Fluoroscopy of Superior Mesenteric Artery	腸系膜上動脈透視攝影
+B415ZZZ	Fluoroscopy of Inferior Mesenteric Artery	腸系膜下動脈透視攝影
+B416ZZZ	Fluoroscopy of Right Renal Artery	右腎動脈透視攝影
+B417ZZZ	Fluoroscopy of Left Renal Artery	左腎動脈透視攝影
+B418ZZZ	Fluoroscopy of Bilateral Renal Arteries	雙側腎動脈透視攝影
+B419ZZZ	Fluoroscopy of Lumbar Arteries	腰動脈透視攝影
+B41BZZZ	Fluoroscopy of Other Intra-Abdominal Arteries	其他腹腔內動脈透視攝影
+B41CZZZ	Fluoroscopy of Pelvic Arteries	盆腔動脈透視攝影
+B41DZZZ	Fluoroscopy of Aorta and Bilateral Lower Extremity Arteries	主動脈及雙側下肢動脈透視攝影
+B41FZZZ	Fluoroscopy of Right Lower Extremity Arteries	右下肢動脈透視攝影
+B41GZZZ	Fluoroscopy of Left Lower Extremity Arteries	左下肢動脈透視攝影
+B41JZZZ	Fluoroscopy of Other Lower Arteries	其他下部動脈透視攝影
+B420ZZZ	Computerized Tomography (CT Scan) of Abdominal Aorta	腹主動脈電腦斷層掃描
+B421ZZZ	Computerized Tomography (CT Scan) of Celiac Artery	腹腔動脈電腦斷層掃描
+B424ZZZ	Computerized Tomography (CT Scan) of Superior Mesenteric Artery	腸系膜上動脈電腦斷層掃描
+B428ZZZ	Computerized Tomography (CT Scan) of Bilateral Renal Arteries	雙側腎動脈電腦斷層掃描
+B42CZZZ	Computerized Tomography (CT Scan) of Pelvic Arteries	盆腔動脈電腦斷層掃描
+B42FZZZ	Computerized Tomography (CT Scan) of Right Lower Extremity Arteries	右下肢動脈電腦斷層掃描
+B42GZZZ	Computerized Tomography (CT Scan) of Left Lower Extremity Arteries	左下肢動脈電腦斷層掃描
+B42HZZZ	Computerized Tomography (CT Scan) of Bilateral Lower Extremity Arteries	雙側下肢動脈電腦斷層掃描
+B42MZZZ	Computerized Tomography (CT Scan) of Renal Artery Transplant	腎動脈移植電腦斷層掃描
+B430ZZZ	Magnetic Resonance Imaging (MRI) of Abdominal Aorta	腹主動脈磁振造影
+B431ZZZ	Magnetic Resonance Imaging (MRI) of Celiac Artery	腹腔動脈磁振造影
+B434ZZZ	Magnetic Resonance Imaging (MRI) of Superior Mesenteric Artery	腸系膜上動脈磁振造影
+B438ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Renal Arteries	雙側腎動脈磁振造影
+B43CZZZ	Magnetic Resonance Imaging (MRI) of Pelvic Arteries	盆腔動脈磁振造影
+B43FZZZ	Magnetic Resonance Imaging (MRI) of Right Lower Extremity Arteries	右下肢動脈磁振造影
+B43GZZZ	Magnetic Resonance Imaging (MRI) of Left Lower Extremity Arteries	左下肢動脈磁振造影
+B43HZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Lower Extremity Arteries	雙側下肢動脈磁振造影
+B440ZZ3	"Ultrasonography of Abdominal Aorta, Intravascular"	腹主動脈血管內超音波
+B440ZZZ	Ultrasonography of Abdominal Aorta	腹主動脈超音波
+B444ZZ3	"Ultrasonography of Superior Mesenteric Artery, Intravascular"	腸系膜上動脈血管內超音波
+B444ZZZ	Ultrasonography of Superior Mesenteric Artery	腸系膜上動脈超音波
+B445ZZ3	"Ultrasonography of Inferior Mesenteric Artery, Intravascular"	腸系膜下動脈血管內超音波
+B445ZZZ	Ultrasonography of Inferior Mesenteric Artery	腸系膜下動脈超音波
+B446ZZ3	"Ultrasonography of Right Renal Artery, Intravascular"	右腎動脈血管內超音波
+B446ZZZ	Ultrasonography of Right Renal Artery	右腎動脈超音波
+B447ZZ3	"Ultrasonography of Left Renal Artery, Intravascular"	左腎動脈血管內超音波
+B447ZZZ	Ultrasonography of Left Renal Artery	左腎動脈超音波
+B448ZZ3	"Ultrasonography of Bilateral Renal Arteries, Intravascular"	雙側腎動脈血管內超音波
+B448ZZZ	Ultrasonography of Bilateral Renal Arteries	雙側腎動脈超音波
+B44BZZ3	"Ultrasonography of Other Intra-Abdominal Arteries, Intravascular"	其他腹腔內動脈血管內超音波
+B44BZZZ	Ultrasonography of Other Intra-Abdominal Arteries	其他腹腔內動脈超音波
+B44FZZ3	"Ultrasonography of Right Lower Extremity Arteries, Intravascular"	右下肢動脈血管內超音波
+B44FZZZ	Ultrasonography of Right Lower Extremity Arteries	右下肢動脈超音波
+B44GZZ3	"Ultrasonography of Left Lower Extremity Arteries, Intravascular"	左下肢動脈血管內超音波
+B44GZZZ	Ultrasonography of Left Lower Extremity Arteries	左下肢動脈超音波
+B44HZZ3	"Ultrasonography of Bilateral Lower Extremity Arteries, Intravascular"	雙側下肢動脈血管內超音波
+B44HZZZ	Ultrasonography of Bilateral Lower Extremity Arteries	雙側下肢動脈超音波
+B44KZZ3	"Ultrasonography of Celiac and Mesenteric Arteries, Intravascular"	腹腔動脈及腸系膜動脈血管內超音波
+B44KZZZ	Ultrasonography of Celiac and Mesenteric Arteries	腹腔動脈及腸系膜動脈超音波
+B44LZZ3	"Ultrasonography of Femoral Artery, Intravascular"	股動脈血管內超音波
+B44LZZZ	Ultrasonography of Femoral Artery	股動脈超音波
+B44NZZ3	"Ultrasonography of Penile Arteries, Intravascular"	陰莖動脈血管內超音波
+B44NZZZ	Ultrasonography of Penile Arteries	陰莖動脈超音波
+B510ZZA	"Fluoroscopy of Epidural Veins, Guidance"	硬膜外靜脈導引透視攝影
+B510ZZZ	Fluoroscopy of Epidural Veins	硬膜外靜脈透視攝影
+B511ZZA	"Fluoroscopy of Cerebral and Cerebellar Veins, Guidance"	腦及小腦靜脈導引透視攝影
+B511ZZZ	Fluoroscopy of Cerebral and Cerebellar Veins	腦及小腦靜脈透視攝影
+B512ZZA	"Fluoroscopy of Intracranial Sinuses, Guidance"	顱內竇導引透視攝影
+B512ZZZ	Fluoroscopy of Intracranial Sinuses	顱內竇透視攝影
+B513ZZA	"Fluoroscopy of Right Jugular Veins, Guidance"	右頸靜脈導引透視攝影
+B513ZZZ	Fluoroscopy of Right Jugular Veins	右頸靜脈透視攝影
+B514ZZA	"Fluoroscopy of Left Jugular Veins, Guidance"	左頸靜脈導引透視攝影
+B514ZZZ	Fluoroscopy of Left Jugular Veins	左頸靜脈透視攝影
+B515ZZA	"Fluoroscopy of Bilateral Jugular Veins, Guidance"	雙側頸靜脈導引透視攝影
+B515ZZZ	Fluoroscopy of Bilateral Jugular Veins	雙側頸靜脈透視攝影
+B516ZZA	"Fluoroscopy of Right Subclavian Vein, Guidance"	右鎖骨下靜脈導引透視攝影
+B516ZZZ	Fluoroscopy of Right Subclavian Vein	右鎖骨下靜脈透視攝影
+B517ZZA	"Fluoroscopy of Left Subclavian Vein, Guidance"	左鎖骨下靜脈導引透視攝影
+B517ZZZ	Fluoroscopy of Left Subclavian Vein	左鎖骨下靜脈透視攝影
+B518ZZA	"Fluoroscopy of Superior Vena Cava, Guidance"	上腔靜脈導引透視攝影
+B518ZZZ	Fluoroscopy of Superior Vena Cava	上腔靜脈透視攝影
+B519ZZA	"Fluoroscopy of Inferior Vena Cava, Guidance"	下腔靜脈導引透視攝影
+B519ZZZ	Fluoroscopy of Inferior Vena Cava	下腔靜脈透視攝影
+B51BZZA	"Fluoroscopy of Right Lower Extremity Veins, Guidance"	右下肢靜脈導引透視攝影
+B51BZZZ	Fluoroscopy of Right Lower Extremity Veins	右下肢靜脈透視攝影
+B51CZZA	"Fluoroscopy of Left Lower Extremity Veins, Guidance"	左下肢靜脈導引透視攝影
+B51CZZZ	Fluoroscopy of Left Lower Extremity Veins	左下肢靜脈透視攝影
+B51DZZA	"Fluoroscopy of Bilateral Lower Extremity Veins, Guidance"	雙側下肢靜脈導引透視攝影
+B51DZZZ	Fluoroscopy of Bilateral Lower Extremity Veins	雙側下肢靜脈透視攝影
+B51FZZA	"Fluoroscopy of Right Pelvic (Iliac) Veins, Guidance"	右骨盆（髂）靜脈導引透視攝影
+B51FZZZ	Fluoroscopy of Right Pelvic (Iliac) Veins	右骨盆（髂）靜脈透視攝影
+B51GZZA	"Fluoroscopy of Left Pelvic (Iliac) Veins, Guidance"	左骨盆（髂）靜脈導引透視攝影
+B51GZZZ	Fluoroscopy of Left Pelvic (Iliac) Veins	左骨盆（髂）靜脈透視攝影
+B51HZZA	"Fluoroscopy of Bilateral Pelvic (Iliac) Veins, Guidance"	雙側骨盆（髂）靜脈導引透視攝影
+B51HZZZ	Fluoroscopy of Bilateral Pelvic (Iliac) Veins	雙側骨盆（髂）靜脈透視攝影
+B51JZZA	"Fluoroscopy of Right Renal Vein, Guidance"	右腎靜脈導引透視攝影
+B51JZZZ	Fluoroscopy of Right Renal Vein	右腎靜脈透視攝影
+B51KZZA	"Fluoroscopy of Left Renal Vein, Guidance"	左腎靜脈導引透視攝影
+B51KZZZ	Fluoroscopy of Left Renal Vein	左腎靜脈透視攝影
+B51LZZA	"Fluoroscopy of Bilateral Renal Veins, Guidance"	雙側腎靜脈導引透視攝影
+B51LZZZ	Fluoroscopy of Bilateral Renal Veins	雙側腎靜脈透視攝影
+B51MZZA	"Fluoroscopy of Right Upper Extremity Veins, Guidance"	右上肢靜脈導引透視攝影
+B51MZZZ	Fluoroscopy of Right Upper Extremity Veins	右上肢靜脈透視攝影
+B51NZZA	"Fluoroscopy of Left Upper Extremity Veins, Guidance"	左上肢靜脈導引透視攝影
+B51NZZZ	Fluoroscopy of Left Upper Extremity Veins	左上肢靜脈透視攝影
+B51PZZA	"Fluoroscopy of Bilateral Upper Extremity Veins, Guidance"	雙側上肢靜脈導引透視攝影
+B51PZZZ	Fluoroscopy of Bilateral Upper Extremity Veins	雙側上肢靜脈透視攝影
+B51QZZA	"Fluoroscopy of Right Pulmonary Vein, Guidance"	右肺靜脈導引透視攝影
+B51QZZZ	Fluoroscopy of Right Pulmonary Vein	右肺靜脈透視攝影
+B51RZZA	"Fluoroscopy of Left Pulmonary Vein, Guidance"	左肺靜脈導引透視攝影
+B51RZZZ	Fluoroscopy of Left Pulmonary Vein	左肺靜脈透視攝影
+B51SZZA	"Fluoroscopy of Bilateral Pulmonary Veins, Guidance"	雙側肺靜脈導引透視攝影
+B51SZZZ	Fluoroscopy of Bilateral Pulmonary Veins	雙側肺靜脈透視攝影
+B51TZZA	"Fluoroscopy of Portal and Splanchnic Veins, Guidance"	門靜脈及內臟靜脈導引透視攝影
+B51TZZZ	Fluoroscopy of Portal and Splanchnic Veins	門靜脈及內臟靜脈透視攝影
+B51VZZA	"Fluoroscopy of Other Veins, Guidance"	其他靜脈導引透視攝影
+B51VZZZ	Fluoroscopy of Other Veins	其他靜脈透視攝影
+B51WZZA	"Fluoroscopy of Dialysis Shunt/Fistula, Guidance"	透析分流/廔管導引透視攝影
+B51WZZZ	Fluoroscopy of Dialysis Shunt/Fistula	透析分流/廔管透視攝影
+B522ZZZ	Computerized Tomography (CT Scan) of Intracranial Sinuses	顱內竇電腦斷層掃描
+B528ZZZ	Computerized Tomography (CT Scan) of Superior Vena Cava	上腔靜脈電腦斷層掃描
+B529ZZZ	Computerized Tomography (CT Scan) of Inferior Vena Cava	下腔靜脈電腦斷層掃描
+B52FZZZ	Computerized Tomography (CT Scan) of Right Pelvic (Iliac) Veins	右骨盆（髂）靜脈電腦斷層掃描
+B52GZZZ	Computerized Tomography (CT Scan) of Left Pelvic (Iliac) Veins	左骨盆（髂）靜脈電腦斷層掃描
+B52HZZZ	Computerized Tomography (CT Scan) of Bilateral Pelvic (Iliac) Veins	雙側骨盆（髂）靜脈電腦斷層掃描
+B52JZZZ	Computerized Tomography (CT Scan) of Right Renal Vein	右腎靜脈電腦斷層掃描
+B52KZZZ	Computerized Tomography (CT Scan) of Left Renal Vein	左腎靜脈電腦斷層掃描
+B52LZZZ	Computerized Tomography (CT Scan) of Bilateral Renal Veins	雙側腎靜脈電腦斷層掃描
+B52QZZZ	Computerized Tomography (CT Scan) of Right Pulmonary Vein	右肺靜脈電腦斷層掃描
+B52RZZZ	Computerized Tomography (CT Scan) of Left Pulmonary Vein	左肺靜脈電腦斷層掃描
+B52SZZZ	Computerized Tomography (CT Scan) of Bilateral Pulmonary Veins	雙側肺靜脈電腦斷層掃描
+B52TZZZ	Computerized Tomography (CT Scan) of Portal and Splanchnic Veins	門靜脈及內臟靜脈電腦斷層掃描
+B531ZZZ	Magnetic Resonance Imaging (MRI) of Cerebral and Cerebellar Veins	腦及小腦靜脈磁振造影
+B532ZZZ	Magnetic Resonance Imaging (MRI) of Intracranial Sinuses	顱內竇磁振造影
+B535ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Jugular Veins	雙側頸靜脈磁振造影
+B538ZZZ	Magnetic Resonance Imaging (MRI) of Superior Vena Cava	上腔靜脈磁振造影
+B539ZZZ	Magnetic Resonance Imaging (MRI) of Inferior Vena Cava	下腔靜脈磁振造影
+B53BZZZ	Magnetic Resonance Imaging (MRI) of Right Lower Extremity Veins	右下肢靜脈磁振造影
+B53CZZZ	Magnetic Resonance Imaging (MRI) of Left Lower Extremity Veins	左下肢靜脈磁振造影
+B53DZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Lower Extremity Veins	雙側下肢靜脈磁振造影
+B53HZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Pelvic (Iliac) Veins	雙側骨盆（髂）靜脈磁振造影
+B53LZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Renal Veins	雙側腎靜脈磁振造影
+B53MZZZ	Magnetic Resonance Imaging (MRI) of Right Upper Extremity Veins	右上肢靜脈磁振造影
+B53NZZZ	Magnetic Resonance Imaging (MRI) of Left Upper Extremity Veins	左上肢靜脈磁振造影
+B53PZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Upper Extremity Veins	雙側上肢靜脈磁振造影
+B53SZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Pulmonary Veins	雙側肺靜脈磁振造影
+B53TZZZ	Magnetic Resonance Imaging (MRI) of Portal and Splanchnic Veins	門靜脈及內臟靜脈磁振造影
+B53VZZZ	Magnetic Resonance Imaging (MRI) of Other Veins	其他靜脈磁振造影
+B543ZZ3	"Ultrasonography of Right Jugular Veins, Intravascular"	右頸靜脈血管內超音波
+B543ZZA	"Ultrasonography of Right Jugular Veins, Guidance"	右頸靜脈導引超音波
+B543ZZZ	Ultrasonography of Right Jugular Veins	右頸靜脈超音波
+B544ZZ3	"Ultrasonography of Left Jugular Veins, Intravascular"	左頸靜脈血管內超音波
+B544ZZA	"Ultrasonography of Left Jugular Veins, Guidance"	左頸靜脈導引超音波
+B544ZZZ	Ultrasonography of Left Jugular Veins	左頸靜脈超音波
+B546ZZ3	"Ultrasonography of Right Subclavian Vein, Intravascular"	右鎖骨下靜脈血管內超音波
+B546ZZA	"Ultrasonography of Right Subclavian Vein, Guidance"	右鎖骨下靜脈導引超音波
+B546ZZZ	Ultrasonography of Right Subclavian Vein	右鎖骨下靜脈超音波
+B547ZZ3	"Ultrasonography of Left Subclavian Vein, Intravascular"	左鎖骨下靜脈血管內超音波
+B547ZZA	"Ultrasonography of Left Subclavian Vein, Guidance"	左鎖骨下靜脈導引超音波
+B547ZZZ	Ultrasonography of Left Subclavian Vein	左鎖骨下靜脈超音波
+B548ZZ3	"Ultrasonography of Superior Vena Cava, Intravascular"	上腔靜脈血管內超音波
+B548ZZA	"Ultrasonography of Superior Vena Cava, Guidance"	上腔靜脈導引超音波
+B548ZZZ	Ultrasonography of Superior Vena Cava	上腔靜脈超音波
+B549ZZ3	"Ultrasonography of Inferior Vena Cava, Intravascular"	下腔靜脈血管內超音波
+B549ZZA	"Ultrasonography of Inferior Vena Cava, Guidance"	下腔靜脈導引超音波
+B549ZZZ	Ultrasonography of Inferior Vena Cava	下腔靜脈超音波
+B54BZZ3	"Ultrasonography of Right Lower Extremity Veins, Intravascular"	右下肢靜脈血管內超音波
+B54BZZA	"Ultrasonography of Right Lower Extremity Veins, Guidance"	右下肢靜脈導引超音波
+B54BZZZ	Ultrasonography of Right Lower Extremity Veins	右下肢靜脈超音波
+B54CZZ3	"Ultrasonography of Left Lower Extremity Veins, Intravascular"	左下肢靜脈血管內超音波
+B54CZZA	"Ultrasonography of Left Lower Extremity Veins, Guidance"	左下肢靜脈導引超音波
+B54CZZZ	Ultrasonography of Left Lower Extremity Veins	左下肢靜脈超音波
+B54DZZ3	"Ultrasonography of Bilateral Lower Extremity Veins, Intravascular"	雙側下肢靜脈血管內超音波
+B54DZZA	"Ultrasonography of Bilateral Lower Extremity Veins, Guidance"	雙側下肢靜脈導引超音波
+B54DZZZ	Ultrasonography of Bilateral Lower Extremity Veins	雙側下肢靜脈超音波
+B54JZZ3	"Ultrasonography of Right Renal Vein, Intravascular"	右腎靜脈血管內超音波
+B54JZZA	"Ultrasonography of Right Renal Vein, Guidance"	右腎靜脈導引超音波
+B54JZZZ	Ultrasonography of Right Renal Vein	右腎靜脈超音波
+B54KZZ3	"Ultrasonography of Left Renal Vein, Intravascular"	左腎靜脈血管內超音波
+B54KZZA	"Ultrasonography of Left Renal Vein, Guidance"	左腎靜脈導引超音波
+B54KZZZ	Ultrasonography of Left Renal Vein	左腎靜脈超音波
+B54LZZ3	"Ultrasonography of Bilateral Renal Veins, Intravascular"	雙側腎靜脈血管內超音波
+B54LZZA	"Ultrasonography of Bilateral Renal Veins, Guidance"	雙側腎靜脈導引超音波
+B54LZZZ	Ultrasonography of Bilateral Renal Veins	雙側腎靜脈超音波
+B54MZZ3	"Ultrasonography of Right Upper Extremity Veins, Intravascular"	右上肢靜脈血管內超音波
+B54MZZA	"Ultrasonography of Right Upper Extremity Veins, Guidance"	右上肢靜脈導引超音波
+B54MZZZ	Ultrasonography of Right Upper Extremity Veins	右上肢靜脈超音波
+B54NZZ3	"Ultrasonography of Left Upper Extremity Veins, Intravascular"	左上肢靜脈血管內超音波
+B54NZZA	"Ultrasonography of Left Upper Extremity Veins, Guidance"	左上肢靜脈導引超音波
+B54NZZZ	Ultrasonography of Left Upper Extremity Veins	左上肢靜脈超音波
+B54PZZ3	"Ultrasonography of Bilateral Upper Extremity Veins, Intravascular"	雙側上肢靜脈血管內超音波
+B54PZZA	"Ultrasonography of Bilateral Upper Extremity Veins, Guidance"	雙側上肢靜脈導引超音波
+B54PZZZ	Ultrasonography of Bilateral Upper Extremity Veins	雙側上肢靜脈超音波
+B54TZZ3	"Ultrasonography of Portal and Splanchnic Veins, Intravascular"	門靜脈及內臟靜脈血管內超音波
+B54TZZA	"Ultrasonography of Portal and Splanchnic Veins, Guidance"	門靜脈及內臟靜脈導引超音波
+B54TZZZ	Ultrasonography of Portal and Splanchnic Veins	門靜脈及內臟靜脈超音波
+B803ZZZ	Plain Radiography of Right Optic Foramina	右側視神經孔一般放射線攝影
+B804ZZZ	Plain Radiography of Left Optic Foramina	左側視神經孔一般放射線攝影
+B805ZZZ	Plain Radiography of Right Eye	右眼一般放射線攝影
+B806ZZZ	Plain Radiography of Left Eye	左眼一般放射線攝影
+B807ZZZ	Plain Radiography of Bilateral Eyes	雙眼一般放射線攝影
+B825ZZZ	Computerized Tomography (CT Scan) of Right Eye	右眼電腦斷層掃描
+B826ZZZ	Computerized Tomography (CT Scan) of Left Eye	左眼電腦斷層掃描
+B827ZZZ	Computerized Tomography (CT Scan) of Bilateral Eyes	雙眼電腦斷層掃描
+B835ZZZ	Magnetic Resonance Imaging (MRI) of Right Eye	右眼磁振造影
+B836ZZZ	Magnetic Resonance Imaging (MRI) of Left Eye	左眼磁振造影
+B837ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Eyes	雙眼磁振造影
+B845ZZZ	Ultrasonography of Right Eye	右眼超音波
+B846ZZZ	Ultrasonography of Left Eye	左眼超音波
+B847ZZZ	Ultrasonography of Bilateral Eyes	雙眼超音波
+B902ZZZ	Plain Radiography of Paranasal Sinuses	副鼻竇一般放射線攝影
+B90FZZZ	Plain Radiography of Nasopharynx/Oropharynx	鼻咽/口咽一般放射線攝影
+B90HZZZ	Plain Radiography of Mastoids	乳突一般放射線攝影
+B91GZZZ	Fluoroscopy of Pharynx and Epiglottis	咽及會厭透視攝影
+B91JZZZ	Fluoroscopy of Larynx	喉透視攝影
+B920ZZZ	Computerized Tomography (CT Scan) of Ear	耳朵電腦斷層掃描
+B922ZZZ	Computerized Tomography (CT Scan) of Paranasal Sinuses	副鼻竇電腦斷層掃描
+B926ZZZ	Computerized Tomography (CT Scan) of Bilateral Parotid Glands	雙側腮腺電腦斷層掃描
+B929ZZZ	Computerized Tomography (CT Scan) of Bilateral Submandibular Glands	雙側頜下腺電腦斷層掃描
+B92DZZZ	Computerized Tomography (CT Scan) of Bilateral Salivary Glands	雙側唾液腺電腦斷層掃描
+B92FZZZ	Computerized Tomography (CT Scan) of Nasopharynx/Oropharynx	鼻咽/口咽電腦斷層掃描
+B92JZZZ	Computerized Tomography (CT Scan) of Larynx	喉電腦斷層掃描
+B930ZZZ	Magnetic Resonance Imaging (MRI) of Ear	耳朵磁振造影
+B932ZZZ	Magnetic Resonance Imaging (MRI) of Paranasal Sinuses	副鼻竇磁振造影
+B936ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Parotid Glands	雙側腮腺磁振造影
+B939ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Submandibular Glands	雙側頜下腺磁振造影
+B93DZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Salivary Glands	雙側唾液腺磁振造影
+B93FZZZ	Magnetic Resonance Imaging (MRI) of Nasopharynx/Oropharynx	鼻咽/口咽磁振造影
+B93JZZZ	Magnetic Resonance Imaging (MRI) of Larynx	喉磁振造影
+BB0DZZZ	Plain Radiography of Upper Airways	上呼吸道一般放射線攝影
+BB12ZZZ	Fluoroscopy of Right Lung	右肺透視攝影
+BB13ZZZ	Fluoroscopy of Left Lung	左肺透視攝影
+BB14ZZZ	Fluoroscopy of Bilateral Lungs	雙側肺臟透視攝影
+BB16ZZZ	Fluoroscopy of Diaphragm	橫膈膜透視攝影
+BB1CZZZ	Fluoroscopy of Mediastinum	縱隔透視攝影
+BB1DZZZ	Fluoroscopy of Upper Airways	上呼吸道透視攝影
+BB24ZZZ	Computerized Tomography (CT Scan) of Bilateral Lungs	雙側肺臟電腦斷層掃描
+BB27ZZZ	Computerized Tomography (CT Scan) of Right Tracheobronchial Tree	右側氣管支氣管樹電腦斷層掃描
+BB28ZZZ	Computerized Tomography (CT Scan) of Left Tracheobronchial Tree	左側氣管支氣管樹電腦斷層掃描
+BB29ZZZ	Computerized Tomography (CT Scan) of Bilateral Tracheobronchial Trees	雙側氣管支氣管樹電腦斷層掃描
+BB2FZZZ	Computerized Tomography (CT Scan) of Trachea/Airways	氣管/氣道電腦斷層掃描
+BB3GZZZ	Magnetic Resonance Imaging (MRI) of Lung Apices	肺尖磁振造影
+BB4BZZZ	Ultrasonography of Pleura	肋膜超音波
+BB4CZZZ	Ultrasonography of Mediastinum	縱隔超音波
+BD11ZZZ	Fluoroscopy of Esophagus	食道透視攝影
+BD12ZZZ	Fluoroscopy of Stomach	胃透視攝影
+BD13ZZZ	Fluoroscopy of Small Bowel	小腸透視攝影
+BD14ZZZ	Fluoroscopy of Colon	結腸透視攝影
+BD15ZZZ	Fluoroscopy of Upper GI	上消化道透視攝影
+BD16ZZZ	Fluoroscopy of Upper GI and Small Bowel	上消化道及小腸透視攝影
+BD19ZZZ	Fluoroscopy of Duodenum	十二指腸透視攝影
+BD1BZZZ	Fluoroscopy of Mouth/Oropharynx	口/口咽部透視攝影
+BD24ZZZ	Computerized Tomography (CT Scan) of Colon	結腸電腦斷層掃描
+BD41ZZZ	Ultrasonography of Esophagus	食道超音波
+BD42ZZZ	Ultrasonography of Stomach	胃超音波
+BD47ZZZ	Ultrasonography of Gastrointestinal Tract	胃腸道超音波
+BD48ZZZ	Ultrasonography of Appendix	闌尾超音波
+BD49ZZZ	Ultrasonography of Duodenum	十二指腸超音波
+BD4CZZZ	Ultrasonography of Rectum	直腸超音波
+BF15ZZA	"Fluoroscopy of Liver, Guidance"	肝臟導引透視攝影
+BF25ZZZ	Computerized Tomography (CT Scan) of Liver	肝臟電腦斷層掃描
+BF26ZZZ	Computerized Tomography (CT Scan) of Liver and Spleen	肝臟及脾臟電腦斷層掃描
+BF27ZZZ	Computerized Tomography (CT Scan) of Pancreas	胰臟電腦斷層掃描
+BF2CZZZ	"Computerized Tomography (CT Scan) of Hepatobiliary System, All"	所有肝膽系統電腦斷層掃描
+BF35ZZZ	Magnetic Resonance Imaging (MRI) of Liver	肝臟磁振造影
+BF36ZZZ	Magnetic Resonance Imaging (MRI) of Liver and Spleen	肝臟及脾臟磁振造影
+BF37ZZZ	Magnetic Resonance Imaging (MRI) of Pancreas	胰臟磁振造影
+BF40ZZZ	Ultrasonography of Bile Ducts	膽管超音波
+BF42ZZZ	Ultrasonography of Gallbladder	膽囊超音波
+BF43ZZZ	Ultrasonography of Gallbladder and Bile Ducts	膽囊及膽管超音波
+BF45ZZZ	Ultrasonography of Liver	肝臟超音波
+BF46ZZZ	Ultrasonography of Liver and Spleen	肝臟及脾臟超音波
+BF47ZZZ	Ultrasonography of Pancreas	胰臟超音波
+BF4CZZZ	"Ultrasonography of Hepatobiliary System, All"	所有肝膽系統超音波
+BG22ZZZ	Computerized Tomography (CT Scan) of Bilateral Adrenal Glands	雙側腎上腺電腦斷層掃描
+BG23ZZZ	Computerized Tomography (CT Scan) of Parathyroid Glands	副甲狀腺電腦斷層掃描
+BG24ZZZ	Computerized Tomography (CT Scan) of Thyroid Gland	甲狀腺電腦斷層掃描
+BG32ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Adrenal Glands	雙側腎上腺磁振造影
+BG33ZZZ	Magnetic Resonance Imaging (MRI) of Parathyroid Glands	副甲狀腺磁振造影
+BG34ZZZ	Magnetic Resonance Imaging (MRI) of Thyroid Gland	甲狀腺磁振造影
+BG40ZZZ	Ultrasonography of Right Adrenal Gland	右腎上腺超音波
+BG41ZZZ	Ultrasonography of Left Adrenal Gland	左腎上腺超音波
+BG42ZZZ	Ultrasonography of Bilateral Adrenal Glands	雙側腎上腺超音波
+BG43ZZZ	Ultrasonography of Parathyroid Glands	副甲狀腺超音波
+BG44ZZZ	Ultrasonography of Thyroid Gland	甲狀腺超音波
+BH00ZZZ	Plain Radiography of Right Breast	右側乳房一般放射線攝影
+BH01ZZZ	Plain Radiography of Left Breast	左側乳房一般放射線攝影
+BH02ZZZ	Plain Radiography of Bilateral Breasts	雙側乳房一般放射線攝影
+BH03ZZZ	Plain Radiography of Right Single Mammary Duct	右側單乳腺導管一般放射線攝影
+BH04ZZZ	Plain Radiography of Left Single Mammary Duct	左側單乳腺導管一般放射線攝影
+BH05ZZZ	Plain Radiography of Right Multiple Mammary Ducts	右側多條乳腺導管一般放射線攝影
+BH06ZZZ	Plain Radiography of Left Multiple Mammary Ducts	左側多條乳腺導管一般放射線攝影
+BH30ZZZ	Magnetic Resonance Imaging (MRI) of Right Breast	右側乳房磁振造影
+BH31ZZZ	Magnetic Resonance Imaging (MRI) of Left Breast	左側乳房磁振造影
+BH32ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Breasts	雙側乳房磁振造影
+BH3DZZZ	Magnetic Resonance Imaging (MRI) of Head/Neck Subcutaneous Tissue	頭/頸部皮下組織磁振造影
+BH3FZZZ	Magnetic Resonance Imaging (MRI) of Upper Extremity Subcutaneous Tissue	上肢皮下組織磁振造影
+BH3GZZZ	Magnetic Resonance Imaging (MRI) of Thorax Subcutaneous Tissue	胸部皮下組織磁振造影
+BH3HZZZ	Magnetic Resonance Imaging (MRI) of Abdomen and Pelvis Subcutaneous Tissue	皮下組織、腹部及骨盆磁振造影
+BH3JZZZ	Magnetic Resonance Imaging (MRI) of Lower Extremity Subcutaneous Tissue	下肢皮下組織磁振造影
+BH40ZZZ	Ultrasonography of Right Breast	右側乳房超音波
+BH41ZZZ	Ultrasonography of Left Breast	左側乳房超音波
+BH42ZZZ	Ultrasonography of Bilateral Breasts	雙側乳房超音波
+BH47ZZZ	Ultrasonography of Upper Extremity	上肢超音波
+BH48ZZZ	Ultrasonography of Lower Extremity	下肢超音波
+BH49ZZZ	Ultrasonography of Abdominal Wall	腹壁超音波
+BH4BZZZ	Ultrasonography of Chest Wall	胸壁超音波
+BH4CZZZ	Ultrasonography of Head and Neck	頭及頸部超音波
+BL30ZZZ	Magnetic Resonance Imaging (MRI) of Upper Extremity Connective Tissue	上肢結締組織磁振造影
+BL31ZZZ	Magnetic Resonance Imaging (MRI) of Lower Extremity Connective Tissue	下肢結締組織磁振造影
+BL32ZZZ	Magnetic Resonance Imaging (MRI) of Upper Extremity Tendons	上肢肌腱磁振造影
+BL33ZZZ	Magnetic Resonance Imaging (MRI) of Lower Extremity Tendons	下肢肌腱磁振造影
+BL40ZZZ	Ultrasonography of Upper Extremity Connective Tissue	上肢結締組織超音波
+BL41ZZZ	Ultrasonography of Lower Extremity Connective Tissue	下肢結締組織超音波
+BL42ZZZ	Ultrasonography of Upper Extremity Tendons	上肢肌腱超音波
+BL43ZZZ	Ultrasonography of Lower Extremity Tendons	下肢肌腱超音波
+BN00ZZZ	Plain Radiography of Skull	顱骨一般放射線攝影
+BN01ZZZ	Plain Radiography of Right Orbit	右眼眶一般放射線攝影
+BN02ZZZ	Plain Radiography of Left Orbit	左眼眶一般放射線攝影
+BN03ZZZ	Plain Radiography of Bilateral Orbits	雙側眼眶一般放射線攝影
+BN04ZZZ	Plain Radiography of Nasal Bones	鼻骨一般放射線攝影
+BN05ZZZ	Plain Radiography of Facial Bones	顏面骨一般放射線攝影
+BN06ZZZ	Plain Radiography of Mandible	下頜骨一般放射線攝影
+BN07ZZZ	Plain Radiography of Right Temporomandibular Joint	右顳顎關節一般放射線攝影
+BN08ZZZ	Plain Radiography of Left Temporomandibular Joint	左顳顎關節一般放射線攝影
+BN09ZZZ	Plain Radiography of Bilateral Temporomandibular Joints	雙側顳顎關節一般放射線攝影
+BN0BZZZ	Plain Radiography of Right Zygomatic Arch	右顴弓一般放射線攝影
+BN0CZZZ	Plain Radiography of Left Zygomatic Arch	左顴弓一般放射線攝影
+BN0DZZZ	Plain Radiography of Bilateral Zygomatic Arches	雙側顴弓一般放射線攝影
+BN0GZZZ	Plain Radiography of Single Tooth	單顆牙齒一般放射線攝影
+BN0HZZZ	Plain Radiography of Multiple Teeth	多顆牙齒一般放射線攝影
+BN0JZZZ	Plain Radiography of All Teeth	全部牙齒一般放射線攝影
+BN17ZZZ	Fluoroscopy of Right Temporomandibular Joint	右顳顎關節透視攝影
+BN18ZZZ	Fluoroscopy of Left Temporomandibular Joint	左顳顎關節透視攝影
+BN19ZZZ	Fluoroscopy of Bilateral Temporomandibular Joints	雙側顳顎關節透視攝影
+BN20ZZZ	Computerized Tomography (CT Scan) of Skull	顱骨電腦斷層掃描
+BN23ZZZ	Computerized Tomography (CT Scan) of Bilateral Orbits	雙側眼眶電腦斷層掃描
+BN25ZZZ	Computerized Tomography (CT Scan) of Facial Bones	顏面骨電腦斷層掃描
+BN26ZZZ	Computerized Tomography (CT Scan) of Mandible	下頜骨電腦斷層掃描
+BN29ZZZ	Computerized Tomography (CT Scan) of Bilateral Temporomandibular Joints	雙側顳顎關節電腦斷層掃描
+BN2FZZZ	Computerized Tomography (CT Scan) of Temporal Bones	顳骨電腦斷層掃描
+BN39ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Temporomandibular Joints	雙側顳顎關節磁振造影
+BP00ZZZ	Plain Radiography of Right Sternoclavicular Joint	右胸鎖關節一般放射線攝影
+BP01ZZZ	Plain Radiography of Left Sternoclavicular Joint	左胸鎖關節一般放射線攝影
+BP02ZZZ	Plain Radiography of Bilateral Sternoclavicular Joints	雙側胸鎖關節一般放射線攝影
+BP03ZZZ	Plain Radiography of Bilateral Acromioclavicular Joints	雙側肩鎖關節一般放射線攝影
+BP04ZZZ	Plain Radiography of Right Clavicle	右側鎖骨一般放射線攝影
+BP05ZZZ	Plain Radiography of Left Clavicle	左側鎖骨一般放射線攝影
+BP06ZZZ	Plain Radiography of Right Scapula	右側肩胛骨一般放射線攝影
+BP07ZZZ	Plain Radiography of Left Scapula	左側肩胛骨一般放射線攝影
+BP08ZZZ	Plain Radiography of Right Shoulder	右肩一般放射線攝影
+BP09ZZZ	Plain Radiography of Left Shoulder	左肩一般放射線攝影
+BP0AZZZ	Plain Radiography of Right Humerus	右側肱骨一般放射線攝影
+BP0BZZZ	Plain Radiography of Left Humerus	左側肱骨一般放射線攝影
+BP0CZZZ	Plain Radiography of Right Hand/Finger Joint	右手/手指關節一般放射線攝影
+BP0DZZZ	Plain Radiography of Left Hand/Finger Joint	左手/手指關節一般放射線攝影
+BP0EZZZ	Plain Radiography of Right Upper Arm	右上臂一般放射線攝影
+BP0FZZZ	Plain Radiography of Left Upper Arm	左上臂一般放射線攝影
+BP0GZZZ	Plain Radiography of Right Elbow	右肘一般放射線攝影
+BP0HZZZ	Plain Radiography of Left Elbow	左肘一般放射線攝影
+BP0JZZZ	Plain Radiography of Right Forearm	右前臂一般放射線攝影
+BP0KZZZ	Plain Radiography of Left Forearm	左前臂一般放射線攝影
+BP0LZZZ	Plain Radiography of Right Wrist	右手腕一般放射線攝影
+BP0MZZZ	Plain Radiography of Left Wrist	左手腕一般放射線攝影
+BP0NZZZ	Plain Radiography of Right Hand	右手一般放射線攝影
+BP0PZZZ	Plain Radiography of Left Hand	左手一般放射線攝影
+BP0RZZZ	Plain Radiography of Right Finger(s)	右手指一般放射線攝影
+BP0SZZZ	Plain Radiography of Left Finger(s)	左手指一般放射線攝影
+BP0XZZZ	Plain Radiography of Right Ribs	右側肋骨一般放射線攝影
+BP0YZZZ	Plain Radiography of Left Ribs	左側肋骨一般放射線攝影
+BP10ZZZ	Fluoroscopy of Right Sternoclavicular Joint	右胸鎖關節透視攝影
+BP11ZZZ	Fluoroscopy of Left Sternoclavicular Joint	左胸鎖關節透視攝影
+BP12ZZZ	Fluoroscopy of Bilateral Sternoclavicular Joints	雙側胸鎖關節透視攝影
+BP13ZZZ	Fluoroscopy of Bilateral Acromioclavicular Joints	雙側肩鎖關節透視攝影
+BP14ZZZ	Fluoroscopy of Right Clavicle	右側鎖骨透視攝影
+BP15ZZZ	Fluoroscopy of Left Clavicle	左側鎖骨透視攝影
+BP16ZZZ	Fluoroscopy of Right Scapula	右側肩胛骨透視攝影
+BP17ZZZ	Fluoroscopy of Left Scapula	左側肩胛骨透視攝影
+BP18ZZZ	Fluoroscopy of Right Shoulder	右肩透視攝影
+BP19ZZZ	Fluoroscopy of Left Shoulder	左肩透視攝影
+BP1AZZZ	Fluoroscopy of Right Humerus	右側肱骨透視攝影
+BP1BZZZ	Fluoroscopy of Left Humerus	左側肱骨透視攝影
+BP1EZZZ	Fluoroscopy of Right Upper Arm	右上臂透視攝影
+BP1FZZZ	Fluoroscopy of Left Upper Arm	左上臂透視攝影
+BP1JZZZ	Fluoroscopy of Right Forearm	右前臂透視攝影
+BP1KZZZ	Fluoroscopy of Left Forearm	左前臂透視攝影
+BP1LZZZ	Fluoroscopy of Right Wrist	右手腕透視攝影
+BP1MZZZ	Fluoroscopy of Left Wrist	左手腕透視攝影
+BP1NZZZ	Fluoroscopy of Right Hand	右手透視攝影
+BP1PZZZ	Fluoroscopy of Left Hand	左手透視攝影
+BP1RZZZ	Fluoroscopy of Right Finger(s)	右手指透視攝影
+BP1SZZZ	Fluoroscopy of Left Finger(s)	左手指透視攝影
+BP1XZZZ	Fluoroscopy of Right Ribs	右側肋骨透視攝影
+BP1YZZZ	Fluoroscopy of Left Ribs	左側肋骨透視攝影
+BP22ZZZ	Computerized Tomography (CT Scan) of Bilateral Sternoclavicular Joints	雙側胸鎖關節電腦斷層掃描
+BP23ZZZ	Computerized Tomography (CT Scan) of Bilateral Acromioclavicular Joints	雙側肩鎖關節電腦斷層掃描
+BP24ZZZ	Computerized Tomography (CT Scan) of Right Clavicle	右側鎖骨電腦斷層掃描
+BP25ZZZ	Computerized Tomography (CT Scan) of Left Clavicle	左側鎖骨電腦斷層掃描
+BP26ZZZ	Computerized Tomography (CT Scan) of Right Scapula	右側肩胛骨電腦斷層掃描
+BP27ZZZ	Computerized Tomography (CT Scan) of Left Scapula	左側肩胛骨電腦斷層掃描
+BP28ZZZ	Computerized Tomography (CT Scan) of Right Shoulder	右肩電腦斷層掃描
+BP29ZZZ	Computerized Tomography (CT Scan) of Left Shoulder	左肩電腦斷層掃描
+BP2AZZZ	Computerized Tomography (CT Scan) of Right Humerus	右側肱骨電腦斷層掃描
+BP2BZZZ	Computerized Tomography (CT Scan) of Left Humerus	左側肱骨電腦斷層掃描
+BP2CZZZ	Computerized Tomography (CT Scan) of Right Hand/Finger Joint	右手/手指關節電腦斷層掃描
+BP2DZZZ	Computerized Tomography (CT Scan) of Left Hand/Finger Joint	左手/手指關節電腦斷層掃描
+BP2EZZZ	Computerized Tomography (CT Scan) of Right Upper Arm	右上臂電腦斷層掃描
+BP2FZZZ	Computerized Tomography (CT Scan) of Left Upper Arm	左上臂電腦斷層掃描
+BP2GZZZ	Computerized Tomography (CT Scan) of Right Elbow	右肘電腦斷層掃描
+BP2HZZZ	Computerized Tomography (CT Scan) of Left Elbow	左肘電腦斷層掃描
+BP2JZZZ	Computerized Tomography (CT Scan) of Right Forearm	右前臂電腦斷層掃描
+BP2KZZZ	Computerized Tomography (CT Scan) of Left Forearm	左前臂電腦斷層掃描
+BP2LZZZ	Computerized Tomography (CT Scan) of Right Wrist	右手腕電腦斷層掃描
+BP2MZZZ	Computerized Tomography (CT Scan) of Left Wrist	左手腕電腦斷層掃描
+BP2NZZZ	Computerized Tomography (CT Scan) of Right Hand	右手電腦斷層掃描
+BP2PZZZ	Computerized Tomography (CT Scan) of Left Hand	左手電腦斷層掃描
+BP2QZZZ	Computerized Tomography (CT Scan) of Bilateral Hands and Wrists	雙側手及手腕電腦斷層掃描
+BP2RZZZ	Computerized Tomography (CT Scan) of Right Finger(s)	右手指電腦斷層掃描
+BP2SZZZ	Computerized Tomography (CT Scan) of Left Finger(s)	左手指電腦斷層掃描
+BP2TZZZ	Computerized Tomography (CT Scan) of Right Upper Extremity	右上肢電腦斷層掃描
+BP2UZZZ	Computerized Tomography (CT Scan) of Left Upper Extremity	左上肢電腦斷層掃描
+BP2VZZZ	Computerized Tomography (CT Scan) of Bilateral Upper Extremities	雙側上肢電腦斷層掃描
+BP2XZZZ	Computerized Tomography (CT Scan) of Right Ribs	右側肋骨電腦斷層掃描
+BP2YZZZ	Computerized Tomography (CT Scan) of Left Ribs	左側肋骨電腦斷層掃描
+BP38ZZZ	Magnetic Resonance Imaging (MRI) of Right Shoulder	右肩磁振造影
+BP39ZZZ	Magnetic Resonance Imaging (MRI) of Left Shoulder	左肩磁振造影
+BP3CZZZ	Magnetic Resonance Imaging (MRI) of Right Hand/Finger Joint	右手/手指關節磁振造影
+BP3DZZZ	Magnetic Resonance Imaging (MRI) of Left Hand/Finger Joint	左手/手指關節磁振造影
+BP3EZZZ	Magnetic Resonance Imaging (MRI) of Right Upper Arm	右上臂磁振造影
+BP3FZZZ	Magnetic Resonance Imaging (MRI) of Left Upper Arm	左上臂磁振造影
+BP3GZZZ	Magnetic Resonance Imaging (MRI) of Right Elbow	右肘磁振造影
+BP3HZZZ	Magnetic Resonance Imaging (MRI) of Left Elbow	左肘磁振造影
+BP3JZZZ	Magnetic Resonance Imaging (MRI) of Right Forearm	右前臂磁振造影
+BP3KZZZ	Magnetic Resonance Imaging (MRI) of Left Forearm	左前臂磁振造影
+BP3LZZZ	Magnetic Resonance Imaging (MRI) of Right Wrist	右手腕磁振造影
+BP3MZZZ	Magnetic Resonance Imaging (MRI) of Left Wrist	左手腕磁振造影
+BP48ZZ1	"Ultrasonography of Right Shoulder, Densitometry"	右肩骨質密度超音波
+BP48ZZZ	Ultrasonography of Right Shoulder	右肩超音波
+BP49ZZ1	"Ultrasonography of Left Shoulder, Densitometry"	左肩骨質密度超音波
+BP49ZZZ	Ultrasonography of Left Shoulder	左肩超音波
+BP4GZZ1	"Ultrasonography of Right Elbow, Densitometry"	右肘骨質密度超音波
+BP4GZZZ	Ultrasonography of Right Elbow	右肘超音波
+BP4HZZ1	"Ultrasonography of Left Elbow, Densitometry"	左肘骨質密度超音波
+BP4HZZZ	Ultrasonography of Left Elbow	左肘超音波
+BP4LZZ1	"Ultrasonography of Right Wrist, Densitometry"	右手腕骨質密度超音波
+BP4LZZZ	Ultrasonography of Right Wrist	右手腕超音波
+BP4MZZ1	"Ultrasonography of Left Wrist, Densitometry"	左手腕骨質密度超音波
+BP4MZZZ	Ultrasonography of Left Wrist	左手腕超音波
+BP4NZZ1	"Ultrasonography of Right Hand, Densitometry"	右手骨質密度超音波
+BP4NZZZ	Ultrasonography of Right Hand	右手超音波
+BP4PZZ1	"Ultrasonography of Left Hand, Densitometry"	左手骨質密度超音波
+BP4PZZZ	Ultrasonography of Left Hand	左手超音波
+BQ00ZZ1	"Plain Radiography of Right Hip, Densitometry"	右髖關節骨質密度一般放射線攝影
+BQ00ZZZ	Plain Radiography of Right Hip	右髖關節一般放射線攝影
+BQ01ZZ1	"Plain Radiography of Left Hip, Densitometry"	左髖關節骨質密度一般放射線攝影
+BQ01ZZZ	Plain Radiography of Left Hip	左髖關節一般放射線攝影
+BQ03ZZ1	"Plain Radiography of Right Femur, Densitometry"	右側股骨骨質密度一般放射線攝影
+BQ03ZZZ	Plain Radiography of Right Femur	右側股骨一般放射線攝影
+BQ04ZZ1	"Plain Radiography of Left Femur, Densitometry"	左側股骨骨質密度一般放射線攝影
+BQ04ZZZ	Plain Radiography of Left Femur	左側股骨一般放射線攝影
+BQ07ZZZ	Plain Radiography of Right Knee	右膝一般放射線攝影
+BQ08ZZZ	Plain Radiography of Left Knee	左膝一般放射線攝影
+BQ0DZZZ	Plain Radiography of Right Lower Leg	右小腿一般放射線攝影
+BQ0FZZZ	Plain Radiography of Left Lower Leg	左小腿一般放射線攝影
+BQ0GZZZ	Plain Radiography of Right Ankle	右踝一般放射線攝影
+BQ0HZZZ	Plain Radiography of Left Ankle	左踝一般放射線攝影
+BQ0JZZZ	Plain Radiography of Right Calcaneus	右側跟骨一般放射線攝影
+BQ0KZZZ	Plain Radiography of Left Calcaneus	左側跟骨一般放射線攝影
+BQ0LZZZ	Plain Radiography of Right Foot	右足一般放射線攝影
+BQ0MZZZ	Plain Radiography of Left Foot	左足一般放射線攝影
+BQ0PZZZ	Plain Radiography of Right Toe(s)	右趾一般放射線攝影
+BQ0QZZZ	Plain Radiography of Left Toe(s)	左趾一般放射線攝影
+BQ0VZZZ	Plain Radiography of Right Patella	右側髕骨一般放射線攝影
+BQ0WZZZ	Plain Radiography of Left Patella	左側髕骨一般放射線攝影
+BQ10ZZZ	Fluoroscopy of Right Hip	右髖關節透視攝影
+BQ11ZZZ	Fluoroscopy of Left Hip	左髖關節透視攝影
+BQ13ZZZ	Fluoroscopy of Right Femur	右側股骨透視攝影
+BQ14ZZZ	Fluoroscopy of Left Femur	左側股骨透視攝影
+BQ17ZZZ	Fluoroscopy of Right Knee	右膝透視攝影
+BQ18ZZZ	Fluoroscopy of Left Knee	左膝透視攝影
+BQ1DZZZ	Fluoroscopy of Right Lower Leg	右小腿透視攝影
+BQ1FZZZ	Fluoroscopy of Left Lower Leg	左小腿透視攝影
+BQ1GZZZ	Fluoroscopy of Right Ankle	右踝透視攝影
+BQ1HZZZ	Fluoroscopy of Left Ankle	左踝透視攝影
+BQ1JZZZ	Fluoroscopy of Right Calcaneus	右側跟骨透視攝影
+BQ1KZZZ	Fluoroscopy of Left Calcaneus	左側跟骨透視攝影
+BQ1LZZZ	Fluoroscopy of Right Foot	右足透視攝影
+BQ1MZZZ	Fluoroscopy of Left Foot	左足透視攝影
+BQ1PZZZ	Fluoroscopy of Right Toe(s)	右趾透視攝影
+BQ1QZZZ	Fluoroscopy of Left Toe(s)	左趾透視攝影
+BQ1VZZZ	Fluoroscopy of Right Patella	右側髕骨透視攝影
+BQ1WZZZ	Fluoroscopy of Left Patella	左側髕骨透視攝影
+BQ1XZZZ	Fluoroscopy of Right Foot/Toe Joint	右足/腳趾關節透視攝影
+BQ1YZZZ	Fluoroscopy of Left Foot/Toe Joint	左足/腳趾關節透視攝影
+BQ20ZZZ	Computerized Tomography (CT Scan) of Right Hip	右髖關節電腦斷層掃描
+BQ21ZZZ	Computerized Tomography (CT Scan) of Left Hip	左髖關節電腦斷層掃描
+BQ23ZZZ	Computerized Tomography (CT Scan) of Right Femur	右側股骨電腦斷層掃描
+BQ24ZZZ	Computerized Tomography (CT Scan) of Left Femur	左側股骨電腦斷層掃描
+BQ27ZZZ	Computerized Tomography (CT Scan) of Right Knee	右膝電腦斷層掃描
+BQ28ZZZ	Computerized Tomography (CT Scan) of Left Knee	左膝電腦斷層掃描
+BQ2DZZZ	Computerized Tomography (CT Scan) of Right Lower Leg	右小腿電腦斷層掃描
+BQ2FZZZ	Computerized Tomography (CT Scan) of Left Lower Leg	左小腿電腦斷層掃描
+BQ2GZZZ	Computerized Tomography (CT Scan) of Right Ankle	右踝電腦斷層掃描
+BQ2HZZZ	Computerized Tomography (CT Scan) of Left Ankle	左踝電腦斷層掃描
+BQ2JZZZ	Computerized Tomography (CT Scan) of Right Calcaneus	右側跟骨電腦斷層掃描
+BQ2KZZZ	Computerized Tomography (CT Scan) of Left Calcaneus	左側跟骨電腦斷層掃描
+BQ2LZZZ	Computerized Tomography (CT Scan) of Right Foot	右足電腦斷層掃描
+BQ2MZZZ	Computerized Tomography (CT Scan) of Left Foot	左足電腦斷層掃描
+BQ2PZZZ	Computerized Tomography (CT Scan) of Right Toe(s)	右趾電腦斷層掃描
+BQ2QZZZ	Computerized Tomography (CT Scan) of Left Toe(s)	左趾電腦斷層掃描
+BQ2RZZZ	Computerized Tomography (CT Scan) of Right Lower Extremity	右下肢電腦斷層掃描
+BQ2SZZZ	Computerized Tomography (CT Scan) of Left Lower Extremity	左下肢電腦斷層掃描
+BQ2VZZZ	Computerized Tomography (CT Scan) of Right Patella	右側髕骨電腦斷層掃描
+BQ2WZZZ	Computerized Tomography (CT Scan) of Left Patella	左側髕骨電腦斷層掃描
+BQ2XZZZ	Computerized Tomography (CT Scan) of Right Foot/Toe Joint	右足/腳趾關節電腦斷層掃描
+BQ2YZZZ	Computerized Tomography (CT Scan) of Left Foot/Toe Joint	左足/腳趾關節電腦斷層掃描
+BQ30ZZZ	Magnetic Resonance Imaging (MRI) of Right Hip	右髖關節磁振造影
+BQ31ZZZ	Magnetic Resonance Imaging (MRI) of Left Hip	左髖關節磁振造影
+BQ33ZZZ	Magnetic Resonance Imaging (MRI) of Right Femur	右側股骨磁振造影
+BQ34ZZZ	Magnetic Resonance Imaging (MRI) of Left Femur	左側股骨磁振造影
+BQ37ZZZ	Magnetic Resonance Imaging (MRI) of Right Knee	右膝磁振造影
+BQ38ZZZ	Magnetic Resonance Imaging (MRI) of Left Knee	左膝磁振造影
+BQ3DZZZ	Magnetic Resonance Imaging (MRI) of Right Lower Leg	右小腿磁振造影
+BQ3FZZZ	Magnetic Resonance Imaging (MRI) of Left Lower Leg	左小腿磁振造影
+BQ3GZZZ	Magnetic Resonance Imaging (MRI) of Right Ankle	右踝磁振造影
+BQ3HZZZ	Magnetic Resonance Imaging (MRI) of Left Ankle	左踝磁振造影
+BQ3JZZZ	Magnetic Resonance Imaging (MRI) of Right Calcaneus	右側跟骨磁振造影
+BQ3KZZZ	Magnetic Resonance Imaging (MRI) of Left Calcaneus	左側跟骨磁振造影
+BQ3LZZZ	Magnetic Resonance Imaging (MRI) of Right Foot	右足磁振造影
+BQ3MZZZ	Magnetic Resonance Imaging (MRI) of Left Foot	左足磁振造影
+BQ3PZZZ	Magnetic Resonance Imaging (MRI) of Right Toe(s)	右趾磁振造影
+BQ3QZZZ	Magnetic Resonance Imaging (MRI) of Left Toe(s)	左趾磁振造影
+BQ3VZZZ	Magnetic Resonance Imaging (MRI) of Right Patella	右側髕骨磁振造影
+BQ3WZZZ	Magnetic Resonance Imaging (MRI) of Left Patella	左側髕骨磁振造影
+BQ40ZZZ	Ultrasonography of Right Hip	右髖關節超音波
+BQ41ZZZ	Ultrasonography of Left Hip	左髖關節超音波
+BQ42ZZZ	Ultrasonography of Bilateral Hips	雙髖關節超音波
+BQ47ZZZ	Ultrasonography of Right Knee	右膝超音波
+BQ48ZZZ	Ultrasonography of Left Knee	左膝超音波
+BQ49ZZZ	Ultrasonography of Bilateral Knees	雙膝超音波
+BR00ZZ1	"Plain Radiography of Cervical Spine, Densitometry"	頸椎骨質密度一般放射線攝影
+BR00ZZZ	Plain Radiography of Cervical Spine	頸椎一般放射線攝影
+BR01ZZZ	Plain Radiography of Cervical Disc(s)	頸椎間盤一般放射線攝影
+BR02ZZZ	Plain Radiography of Thoracic Disc(s)	胸椎間盤一般放射線攝影
+BR03ZZZ	Plain Radiography of Lumbar Disc(s)	腰椎間盤一般放射線攝影
+BR04ZZZ	Plain Radiography of Cervical Facet Joint(s)	頸椎小面關節一般放射線攝影
+BR05ZZZ	Plain Radiography of Thoracic Facet Joint(s)	胸椎小面關節一般放射線攝影
+BR06ZZZ	Plain Radiography of Lumbar Facet Joint(s)	腰椎小面關節一般放射線攝影
+BR07ZZ1	"Plain Radiography of Thoracic Spine, Densitometry"	胸椎骨質密度一般放射線攝影
+BR07ZZZ	Plain Radiography of Thoracic Spine	胸椎一般放射線攝影
+BR08ZZZ	Plain Radiography of Thoracolumbar Joint	胸腰椎關節一般放射線攝影
+BR09ZZ1	"Plain Radiography of Lumbar Spine, Densitometry"	腰椎骨質密度一般放射線攝影
+BR09ZZZ	Plain Radiography of Lumbar Spine	腰椎一般放射線攝影
+BR0BZZZ	Plain Radiography of Lumbosacral Joint	腰薦關節一般放射線攝影
+BR0CZZZ	Plain Radiography of Pelvis	骨盆一般放射線攝影
+BR0DZZZ	Plain Radiography of Sacroiliac Joints	薦髂關節一般放射線攝影
+BR0FZZZ	Plain Radiography of Sacrum and Coccyx	薦骨和尾骨一般放射線攝影
+BR0GZZ1	"Plain Radiography of Whole Spine, Densitometry"	全脊骨骨質密度一般放射線攝影
+BR0GZZZ	Plain Radiography of Whole Spine	全脊骨一般放射線攝影
+BR0HZZZ	Plain Radiography of Sternum	胸骨一般放射線攝影
+BR10ZZZ	Fluoroscopy of Cervical Spine	頸椎透視攝影
+BR11ZZZ	Fluoroscopy of Cervical Disc(s)	頸椎間盤透視攝影
+BR12ZZZ	Fluoroscopy of Thoracic Disc(s)	胸椎間盤透視攝影
+BR13ZZZ	Fluoroscopy of Lumbar Disc(s)	腰椎間盤透視攝影
+BR14ZZZ	Fluoroscopy of Cervical Facet Joint(s)	頸椎小面關節透視攝影
+BR15ZZZ	Fluoroscopy of Thoracic Facet Joint(s)	胸椎小面關節透視攝影
+BR16ZZZ	Fluoroscopy of Lumbar Facet Joint(s)	腰椎小面關節透視攝影
+BR17ZZZ	Fluoroscopy of Thoracic Spine	胸椎透視攝影
+BR18ZZZ	Fluoroscopy of Thoracolumbar Joint	胸腰椎關節透視攝影
+BR19ZZZ	Fluoroscopy of Lumbar Spine	腰椎透視攝影
+BR1BZZZ	Fluoroscopy of Lumbosacral Joint	腰薦關節透視攝影
+BR1CZZZ	Fluoroscopy of Pelvis	骨盆透視攝影
+BR1DZZZ	Fluoroscopy of Sacroiliac Joints	薦髂關節透視攝影
+BR1FZZZ	Fluoroscopy of Sacrum and Coccyx	薦骨和尾骨透視攝影
+BR1GZZZ	Fluoroscopy of Whole Spine	全脊骨透視攝影
+BR1HZZZ	Fluoroscopy of Sternum	胸骨透視攝影
+BR20ZZZ	Computerized Tomography (CT Scan) of Cervical Spine	頸椎電腦斷層掃描
+BR27ZZZ	Computerized Tomography (CT Scan) of Thoracic Spine	胸椎電腦斷層掃描
+BR29ZZZ	Computerized Tomography (CT Scan) of Lumbar Spine	腰椎電腦斷層掃描
+BR2CZZZ	Computerized Tomography (CT Scan) of Pelvis	骨盆電腦斷層掃描
+BR2DZZZ	Computerized Tomography (CT Scan) of Sacroiliac Joints	薦髂關節電腦斷層掃描
+BR2FZZZ	Computerized Tomography (CT Scan) of Sacrum and Coccyx	薦骨和尾骨電腦斷層掃描
+BR30ZZZ	Magnetic Resonance Imaging (MRI) of Cervical Spine	頸椎磁振造影
+BR31ZZZ	Magnetic Resonance Imaging (MRI) of Cervical Disc(s)	頸椎間盤磁振造影
+BR32ZZZ	Magnetic Resonance Imaging (MRI) of Thoracic Disc(s)	胸椎間盤磁振造影
+BR33ZZZ	Magnetic Resonance Imaging (MRI) of Lumbar Disc(s)	腰椎間盤磁振造影
+BR37ZZZ	Magnetic Resonance Imaging (MRI) of Thoracic Spine	胸椎磁振造影
+BR39ZZZ	Magnetic Resonance Imaging (MRI) of Lumbar Spine	腰椎磁振造影
+BR3CZZZ	Magnetic Resonance Imaging (MRI) of Pelvis	骨盆磁振造影
+BR3FZZZ	Magnetic Resonance Imaging (MRI) of Sacrum and Coccyx	薦骨和尾骨磁振造影
+BR40ZZZ	Ultrasonography of Cervical Spine	頸椎超音波
+BR47ZZZ	Ultrasonography of Thoracic Spine	胸椎超音波
+BR49ZZZ	Ultrasonography of Lumbar Spine	腰椎超音波
+BR4FZZZ	Ultrasonography of Sacrum and Coccyx	薦骨和尾骨超音波
+BT00ZZZ	Plain Radiography of Bladder	膀胱一般放射線攝影
+BT01ZZZ	Plain Radiography of Right Kidney	右腎一般放射線攝影
+BT02ZZZ	Plain Radiography of Left Kidney	左腎一般放射線攝影
+BT03ZZZ	Plain Radiography of Bilateral Kidneys	雙側腎臟一般放射線攝影
+BT04ZZZ	"Plain Radiography of Kidneys, Ureters and Bladder"	腎臟、輸尿管及膀胱一般放射線攝影
+BT05ZZZ	Plain Radiography of Urethra	尿道一般放射線攝影
+BT06ZZZ	Plain Radiography of Right Ureter	右輸尿管一般放射線攝影
+BT07ZZZ	Plain Radiography of Left Ureter	左輸尿管一般放射線攝影
+BT08ZZZ	Plain Radiography of Bilateral Ureters	雙側輸尿管一般放射線攝影
+BT0BZZZ	Plain Radiography of Bladder and Urethra	膀胱及尿道一般放射線攝影
+BT0CZZZ	Plain Radiography of Ileal Diversion Loop	迴腸導流環一般放射線攝影
+BT10ZZZ	Fluoroscopy of Bladder	膀胱透視攝影
+BT11ZZZ	Fluoroscopy of Right Kidney	右腎透視攝影
+BT12ZZZ	Fluoroscopy of Left Kidney	左腎透視攝影
+BT13ZZZ	Fluoroscopy of Bilateral Kidneys	雙側腎臟透視攝影
+BT14ZZZ	"Fluoroscopy of Kidneys, Ureters and Bladder"	腎臟、輸尿管及膀胱透視攝影
+BT15ZZZ	Fluoroscopy of Urethra	尿道透視攝影
+BT16ZZZ	Fluoroscopy of Right Ureter	右輸尿管透視攝影
+BT17ZZZ	Fluoroscopy of Left Ureter	左輸尿管透視攝影
+BT1BZZZ	Fluoroscopy of Bladder and Urethra	膀胱及尿道透視攝影
+BT1CZZZ	Fluoroscopy of Ileal Diversion Loop	迴腸導流環透視攝影
+BT1DZZZ	"Fluoroscopy of Right Kidney, Ureter and Bladder"	右側腎臟、輸尿管及膀胱透視攝影
+BT1FZZZ	"Fluoroscopy of Left Kidney, Ureter and Bladder"	左側腎臟、輸尿管及膀胱透視攝影
+BT1GZZZ	"Fluoroscopy of Ileal Loop, Ureters and Kidneys"	迴腸迴路、輸尿管及腎臟透視攝影
+BT20ZZZ	Computerized Tomography (CT Scan) of Bladder	膀胱電腦斷層掃描
+BT21ZZZ	Computerized Tomography (CT Scan) of Right Kidney	右腎電腦斷層掃描
+BT22ZZZ	Computerized Tomography (CT Scan) of Left Kidney	左腎電腦斷層掃描
+BT23ZZZ	Computerized Tomography (CT Scan) of Bilateral Kidneys	雙側腎臟電腦斷層掃描
+BT29ZZZ	Computerized Tomography (CT Scan) of Kidney Transplant	腎臟移植電腦斷層掃描
+BT30ZZZ	Magnetic Resonance Imaging (MRI) of Bladder	膀胱磁振造影
+BT31ZZZ	Magnetic Resonance Imaging (MRI) of Right Kidney	右腎磁振造影
+BT32ZZZ	Magnetic Resonance Imaging (MRI) of Left Kidney	左腎磁振造影
+BT33ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Kidneys	雙側腎臟磁振造影
+BT39ZZZ	Magnetic Resonance Imaging (MRI) of Kidney Transplant	腎臟移植磁振造影
+BT40ZZZ	Ultrasonography of Bladder	膀胱超音波
+BT41ZZZ	Ultrasonography of Right Kidney	右腎超音波
+BT42ZZZ	Ultrasonography of Left Kidney	左腎超音波
+BT43ZZZ	Ultrasonography of Bilateral Kidneys	雙側腎臟超音波
+BT45ZZZ	Ultrasonography of Urethra	尿道超音波
+BT46ZZZ	Ultrasonography of Right Ureter	右輸尿管超音波
+BT47ZZZ	Ultrasonography of Left Ureter	左輸尿管超音波
+BT48ZZZ	Ultrasonography of Bilateral Ureters	雙側輸尿管超音波
+BT49ZZZ	Ultrasonography of Kidney Transplant	腎臟移植超音波
+BT4JZZZ	Ultrasonography of Kidneys and Bladder	腎臟及膀胱超音波
+BU10ZZZ	Fluoroscopy of Right Fallopian Tube	右側輸卵管透視攝影
+BU11ZZZ	Fluoroscopy of Left Fallopian Tube	左側輸卵管透視攝影
+BU12ZZZ	Fluoroscopy of Bilateral Fallopian Tubes	雙側輸卵管透視攝影
+BU16ZZZ	Fluoroscopy of Uterus	子宮透視攝影
+BU18ZZZ	Fluoroscopy of Uterus and Fallopian Tubes	子宮及輸卵管透視攝影
+BU19ZZZ	Fluoroscopy of Vagina	陰道透視攝影
+BU33ZZZ	Magnetic Resonance Imaging (MRI) of Right Ovary	右側卵巢磁振造影
+BU34ZZZ	Magnetic Resonance Imaging (MRI) of Left Ovary	左側卵巢磁振造影
+BU35ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Ovaries	雙側卵巢磁振造影
+BU36ZZZ	Magnetic Resonance Imaging (MRI) of Uterus	子宮磁振造影
+BU39ZZZ	Magnetic Resonance Imaging (MRI) of Vagina	陰道磁振造影
+BU3BZZZ	Magnetic Resonance Imaging (MRI) of Pregnant Uterus	受孕子宮磁振造影
+BU3CZZZ	Magnetic Resonance Imaging (MRI) of Uterus and Ovaries	子宮及卵巢磁振造影
+BU40ZZZ	Ultrasonography of Right Fallopian Tube	右側輸卵管超音波
+BU41ZZZ	Ultrasonography of Left Fallopian Tube	左側輸卵管超音波
+BU42ZZZ	Ultrasonography of Bilateral Fallopian Tubes	雙側輸卵管超音波
+BU43ZZZ	Ultrasonography of Right Ovary	右側卵巢超音波
+BU44ZZZ	Ultrasonography of Left Ovary	左側卵巢超音波
+BU45ZZZ	Ultrasonography of Bilateral Ovaries	雙側卵巢超音波
+BU46ZZZ	Ultrasonography of Uterus	子宮超音波
+BU4CZZZ	Ultrasonography of Uterus and Ovaries	子宮及卵巢超音波
+BV10ZZZ	Fluoroscopy of Corpora Cavernosa	海綿體透視攝影
+BV18ZZZ	Fluoroscopy of Vasa Vasorum	營養血管透視攝影
+BV23ZZZ	Computerized Tomography (CT Scan) of Prostate	攝護腺電腦斷層掃描
+BV30ZZZ	Magnetic Resonance Imaging (MRI) of Corpora Cavernosa	海綿體磁振造影
+BV33ZZZ	Magnetic Resonance Imaging (MRI) of Prostate	攝護腺磁振造影
+BV34ZZZ	Magnetic Resonance Imaging (MRI) of Scrotum	陰囊磁振造影
+BV35ZZZ	Magnetic Resonance Imaging (MRI) of Right Testicle	右側睾丸磁振造影
+BV36ZZZ	Magnetic Resonance Imaging (MRI) of Left Testicle	左側睾丸磁振造影
+BV37ZZZ	Magnetic Resonance Imaging (MRI) of Bilateral Testicles	雙側睾丸磁振造影
+BV44ZZZ	Ultrasonography of Scrotum	陰囊超音波
+BV49ZZZ	Ultrasonography of Prostate and Seminal Vesicles	攝護腺及儲精囊超音波
+BV4BZZZ	Ultrasonography of Penis	陰莖超音波
+BW00ZZZ	Plain Radiography of Abdomen	腹部一般放射線攝影
+BW01ZZZ	Plain Radiography of Abdomen and Pelvis	腹部及骨盆一般放射線攝影
+BW03ZZZ	Plain Radiography of Chest	胸部一般放射線攝影
+BW0BZZZ	Plain Radiography of All Long Bones	所有長骨一般放射線攝影
+BW0CZZZ	Plain Radiography of Lower Extremity	下肢一般放射線攝影
+BW0JZZZ	Plain Radiography of Upper Extremity	上肢一般放射線攝影
+BW0KZZZ	Plain Radiography of Whole Body	全身一般放射線攝影
+BW0LZZZ	Plain Radiography of Whole Skeleton	全骨骼一般放射線攝影
+BW0MZZZ	Plain Radiography of Infant Whole Body	嬰兒全身一般放射線攝影
+BW11ZZZ	Fluoroscopy of Abdomen and Pelvis	腹部及骨盆透視攝影
+BW19ZZZ	Fluoroscopy of Head and Neck	頭及頸部透視攝影
+BW1CZZZ	Fluoroscopy of Lower Extremity	下肢透視攝影
+BW1JZZZ	Fluoroscopy of Upper Extremity	上肢透視攝影
+BW20ZZZ	Computerized Tomography (CT Scan) of Abdomen	腹部電腦斷層掃描
+BW21ZZZ	Computerized Tomography (CT Scan) of Abdomen and Pelvis	腹部及骨盆電腦斷層掃描
+BW24ZZZ	Computerized Tomography (CT Scan) of Chest and Abdomen	胸部及腹部電腦斷層掃描
+BW25ZZZ	"Computerized Tomography (CT Scan) of Chest, Abdomen and Pelvis"	胸部、腹部及骨盆電腦斷層掃描
+BW28ZZZ	Computerized Tomography (CT Scan) of Head	頭部電腦斷層掃描
+BW29ZZZ	Computerized Tomography (CT Scan) of Head and Neck	頭及頸部電腦斷層掃描
+BW2FZZZ	Computerized Tomography (CT Scan) of Neck	頸部電腦斷層掃描
+BW2GZZZ	Computerized Tomography (CT Scan) of Pelvic Region	骨盆區電腦斷層掃描
+BW30ZZZ	Magnetic Resonance Imaging (MRI) of Abdomen	腹部磁振造影
+BW38ZZZ	Magnetic Resonance Imaging (MRI) of Head	頭部磁振造影
+BW3FZZZ	Magnetic Resonance Imaging (MRI) of Neck	頸部磁振造影
+BW3GZZZ	Magnetic Resonance Imaging (MRI) of Pelvic Region	骨盆區磁振造影
+BW3HZZZ	Magnetic Resonance Imaging (MRI) of Retroperitoneum	後腹膜磁振造影
+BW3PZZZ	Magnetic Resonance Imaging (MRI) of Brachial Plexus	臂神經叢磁振造影
+BW40ZZZ	Ultrasonography of Abdomen	腹部超音波
+BW41ZZZ	Ultrasonography of Abdomen and Pelvis	腹部及骨盆超音波
+BW4FZZZ	Ultrasonography of Neck	頸部超音波
+BW4GZZZ	Ultrasonography of Pelvic Region	骨盆區超音波
+BY30ZZZ	Magnetic Resonance Imaging (MRI) of Fetal Head	胎頭磁振造影
+BY31ZZZ	Magnetic Resonance Imaging (MRI) of Fetal Heart	胎心磁振造影
+BY32ZZZ	Magnetic Resonance Imaging (MRI) of Fetal Thorax	胎兒胸部磁振造影
+BY33ZZZ	Magnetic Resonance Imaging (MRI) of Fetal Abdomen	胎兒腹部磁振造影
+BY34ZZZ	Magnetic Resonance Imaging (MRI) of Fetal Spine	胎兒脊柱磁振造影
+BY35ZZZ	Magnetic Resonance Imaging (MRI) of Fetal Extremities	胎兒四肢磁振造影
+BY36ZZZ	Magnetic Resonance Imaging (MRI) of Whole Fetus	全胚胎磁振造影
+BY47ZZZ	Ultrasonography of Fetal Umbilical Cord	胎兒臍帶超音波
+BY48ZZZ	Ultrasonography of Placenta	胎盤超音波
+BY49ZZZ	"Ultrasonography of First Trimester, Single Fetus"	單胎妊娠，第一孕期超音波
+BY4BZZZ	"Ultrasonography of First Trimester, Multiple Gestation"	多胎妊娠，第一孕期超音波
+BY4CZZZ	"Ultrasonography of Second Trimester, Single Fetus"	單胎妊娠，第二孕期超音波
+BY4DZZZ	"Ultrasonography of Second Trimester, Multiple Gestation"	多胎妊娠，第二孕期超音波
+BY4FZZZ	"Ultrasonography of Third Trimester, Single Fetus"	單胎妊娠，第三孕期超音波
+BY4GZZZ	"Ultrasonography of Third Trimester, Multiple Gestation"	多胎妊娠，第三孕期超音波
+C0101ZZ	Planar Nuclear Medicine Imaging of Brain using Technetium 99m (Tc-99m)	腦部平面核子醫學影像，使用鎝（鎝-99m）
+C010YZZ	Planar Nuclear Medicine Imaging of Brain using Other Radionuclide	腦部平面核子醫學影像，使用其他放射性核素
+C015DZZ	Planar Nuclear Medicine Imaging of Cerebrospinal Fluid using Indium 111 (In-111)	腦脊液平面核子醫學影像
+C015YZZ	Planar Nuclear Medicine Imaging of Cerebrospinal Fluid using Other Radionuclide	腦脊液平面核子醫學影像，使用其他放射性核素
+C01YYZZ	Planar Nuclear Medicine Imaging of Central Nervous System using Other Radionuclide	中樞神經系統平面核子醫學影像，使用其他放射性核素
+C0201ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Brain using Technetium 99m (Tc-99m)	腦部斷層核子醫學影像，使用鎝（鎝-99m）
+C020FZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Brain using Iodine 123 (I-123)	腦部斷層核子醫學影像
+C020SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Brain using Thallium 201 (Tl-201)	腦部斷層核子醫學影像
+C020YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Brain using Other Radionuclide	腦部斷層核子醫學影像，使用其他放射性核素
+C025DZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Cerebrospinal Fluid using Indium 111 (In-111)	腦脊液斷層核子醫學影像
+C025YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Cerebrospinal Fluid using Other Radionuclide	腦脊液斷層核子醫學影像，使用其他放射性核素
+C02YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Central Nervous System using Other Radionuclide	中樞神經系統斷層核子醫學影像，使用其他放射性核素
+C030BZZ	Positron Emission Tomographic (PET) Imaging of Brain using Carbon 11 (C-11)	腦部正子發射斷層掃描
+C030KZZ	Positron Emission Tomographic (PET) Imaging of Brain using Fluorine 18 (F-18)	腦部正子發射斷層掃描
+C030MZZ	Positron Emission Tomographic (PET) Imaging of Brain using Oxygen 15 (O-15)	腦部正子發射斷層掃描
+C030YZZ	Positron Emission Tomographic (PET) Imaging of Brain using Other Radionuclide	腦部正子發射斷層掃描，使用其他放射性核素
+C03YYZZ	Positron Emission Tomographic (PET) Imaging of Central Nervous System using Other Radionuclide	中樞神經系統正子發射斷層掃描，使用其他放射性核素
+C050VZZ	Nonimaging Nuclear Medicine Probe of Brain using Xenon 133 (Xe-133)	腦部非影像核子醫學探測
+C050YZZ	Nonimaging Nuclear Medicine Probe of Brain using Other Radionuclide	腦部非影像核子醫學探測，使用其他放射性核素
+C05YYZZ	Nonimaging Nuclear Medicine Probe of Central Nervous System using Other Radionuclide	中樞神經系統非影像核子醫學探測，使用其他放射性核素
+C2161ZZ	Planar Nuclear Medicine Imaging of Right and Left Heart using Technetium 99m (Tc-99m)	左心及右心平面核子醫學影像，使用鎝（鎝-99m）
+C216YZZ	Planar Nuclear Medicine Imaging of Right and Left Heart using Other Radionuclide	左心及右心平面核子醫學影像，使用其他放射性核素
+C21G1ZZ	Planar Nuclear Medicine Imaging of Myocardium using Technetium 99m (Tc-99m)	心肌平面核子醫學影像，使用鎝（鎝-99m）
+C21GDZZ	Planar Nuclear Medicine Imaging of Myocardium using Indium 111 (In-111)	心肌平面核子醫學影像
+C21GSZZ	Planar Nuclear Medicine Imaging of Myocardium using Thallium 201 (Tl-201)	心肌平面核子醫學影像
+C21GYZZ	Planar Nuclear Medicine Imaging of Myocardium using Other Radionuclide	心肌平面核子醫學影像，使用其他放射性核素
+C21GZZZ	Planar Nuclear Medicine Imaging of Myocardium	心肌平面核子醫學影像
+C21YYZZ	Planar Nuclear Medicine Imaging of Heart using Other Radionuclide	心臟平面核子醫學影像，使用其他放射性核素
+C2261ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right and Left Heart using Technetium 99m (Tc-99m)	左心及右心斷層核子醫學影像，使用鎝（鎝-99m）
+C226YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right and Left Heart using Other Radionuclide	左心及右心斷層核子醫學影像，使用其他放射性核素
+C22G1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Myocardium using Technetium 99m (Tc-99m)	心肌斷層核子醫學影像，使用鎝（鎝-99m）
+C22GDZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Myocardium using Indium 111 (In-111)	心肌斷層核子醫學影像
+C22GKZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Myocardium using Fluorine 18 (F-18)	心肌斷層核子醫學影像
+C22GSZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Myocardium using Thallium 201 (Tl-201)	心肌斷層核子醫學影像
+C22GYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Myocardium using Other Radionuclide	心肌斷層核子醫學影像，使用其他放射性核素
+C22GZZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Myocardium	心肌斷層核子醫學影像
+C22YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Heart using Other Radionuclide	心臟斷層核子醫學影像，使用其他放射性核素
+C23GKZZ	Positron Emission Tomographic (PET) Imaging of Myocardium using Fluorine 18 (F-18)	心肌正子發射斷層掃描
+C23GMZZ	Positron Emission Tomographic (PET) Imaging of Myocardium using Oxygen 15 (O-15)	心肌正子發射斷層掃描
+C23GQZZ	Positron Emission Tomographic (PET) Imaging of Myocardium using Rubidium 82 (Rb-82)	心肌正子發射斷層掃描
+C23GRZZ	Positron Emission Tomographic (PET) Imaging of Myocardium using Nitrogen 13 (N-13)	心肌正子發射斷層掃描
+C23GYZZ	Positron Emission Tomographic (PET) Imaging of Myocardium using Other Radionuclide	心肌正子發射斷層掃描，使用其他放射性核素
+C23YYZZ	Positron Emission Tomographic (PET) Imaging of Heart using Other Radionuclide	心臟正子發射斷層掃描，使用其他放射性核素
+C2561ZZ	Nonimaging Nuclear Medicine Probe of Right and Left Heart using Technetium 99m (Tc-99m)	左心及右心非影像核子醫學探測，使用鎝（鎝-99m）
+C256YZZ	Nonimaging Nuclear Medicine Probe of Right and Left Heart using Other Radionuclide	左心及右心非影像核子醫學探測，使用其他放射性核素
+C25YYZZ	Nonimaging Nuclear Medicine Probe of Heart using Other Radionuclide	心臟非影像核子醫學探測，使用其他放射性核素
+C51B1ZZ	Planar Nuclear Medicine Imaging of Right Lower Extremity Veins using Technetium 99m (Tc-99m)	右下肢靜脈平面核子醫學影像，使用鎝（鎝-99m）
+C51BYZZ	Planar Nuclear Medicine Imaging of Right Lower Extremity Veins using Other Radionuclide	右下肢靜脈平面核子醫學影像，使用其他放射性核素
+C51C1ZZ	Planar Nuclear Medicine Imaging of Left Lower Extremity Veins using Technetium 99m (Tc-99m)	左下肢靜脈平面核子醫學影像，使用鎝（鎝-99m）
+C51CYZZ	Planar Nuclear Medicine Imaging of Left Lower Extremity Veins using Other Radionuclide	左下肢靜脈平面核子醫學影像，使用其他放射性核素
+C51D1ZZ	Planar Nuclear Medicine Imaging of Bilateral Lower Extremity Veins using Technetium 99m (Tc-99m)	雙側下肢靜脈平面核子醫學影像，使用鎝（鎝-99m）
+C51DYZZ	Planar Nuclear Medicine Imaging of Bilateral Lower Extremity Veins using Other Radionuclide	雙側下肢靜脈平面核子醫學影像，使用其他放射性核素
+C51N1ZZ	Planar Nuclear Medicine Imaging of Right Upper Extremity Veins using Technetium 99m (Tc-99m)	右上肢靜脈平面核子醫學影像，使用鎝（鎝-99m）
+C51NYZZ	Planar Nuclear Medicine Imaging of Right Upper Extremity Veins using Other Radionuclide	右上肢靜脈平面核子醫學影像，使用其他放射性核素
+C51P1ZZ	Planar Nuclear Medicine Imaging of Left Upper Extremity Veins using Technetium 99m (Tc-99m)	左上肢靜脈平面核子醫學影像，使用鎝（鎝-99m）
+C51PYZZ	Planar Nuclear Medicine Imaging of Left Upper Extremity Veins using Other Radionuclide	左上肢靜脈平面核子醫學影像，使用其他放射性核素
+C51Q1ZZ	Planar Nuclear Medicine Imaging of Bilateral Upper Extremity Veins using Technetium 99m (Tc-99m)	雙側上肢靜脈平面核子醫學影像，使用鎝（鎝-99m）
+C51QYZZ	Planar Nuclear Medicine Imaging of Bilateral Upper Extremity Veins using Other Radionuclide	雙側上肢靜脈平面核子醫學影像，使用其他放射性核素
+C51R1ZZ	Planar Nuclear Medicine Imaging of Central Veins using Technetium 99m (Tc-99m)	中央靜脈平面核子醫學影像，使用鎝（鎝-99m）
+C51RYZZ	Planar Nuclear Medicine Imaging of Central Veins using Other Radionuclide	中央靜脈平面核子醫學影像，使用其他放射性核素
+C51YYZZ	Planar Nuclear Medicine Imaging of Veins using Other Radionuclide	靜脈平面核子醫學影像，使用其他放射性核素
+C7101ZZ	Planar Nuclear Medicine Imaging of Bone Marrow using Technetium 99m (Tc-99m)	骨髓平面核子醫學影像，使用鎝（鎝-99m）
+C710DZZ	Planar Nuclear Medicine Imaging of Bone Marrow using Indium 111 (In-111)	骨髓平面核子醫學影像
+C710YZZ	Planar Nuclear Medicine Imaging of Bone Marrow using Other Radionuclide	骨髓平面核子醫學影像，使用其他放射性核素
+C7121ZZ	Planar Nuclear Medicine Imaging of Spleen using Technetium 99m (Tc-99m)	脾臟平面核子醫學影像，使用鎝（鎝-99m）
+C712YZZ	Planar Nuclear Medicine Imaging of Spleen using Other Radionuclide	脾臟平面核子醫學影像，使用其他放射性核素
+C713DZZ	Planar Nuclear Medicine Imaging of Blood using Indium 111 (In-111)	血液平面核子醫學影像
+C713YZZ	Planar Nuclear Medicine Imaging of Blood using Other Radionuclide	血液平面核子醫學影像，使用其他放射性核素
+C7151ZZ	Planar Nuclear Medicine Imaging of Head and Neck Lymphatics using Technetium 99m (Tc-99m)	頭部及頸部淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C715YZZ	Planar Nuclear Medicine Imaging of Head and Neck Lymphatics using Other Radionuclide	頭部及頸部淋巴平面核子醫學影像，使用其他放射性核素
+C71D1ZZ	Planar Nuclear Medicine Imaging of Pelvic Lymphatics using Technetium 99m (Tc-99m)	骨盆腔淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C71DYZZ	Planar Nuclear Medicine Imaging of Pelvic Lymphatics using Other Radionuclide	骨盆腔淋巴平面核子醫學影像，使用其他放射性核素
+C71J1ZZ	Planar Nuclear Medicine Imaging of Head Lymphatics using Technetium 99m (Tc-99m)	頭部淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C71JYZZ	Planar Nuclear Medicine Imaging of Head Lymphatics using Other Radionuclide	頭部淋巴平面核子醫學影像，使用其他放射性核素
+C71K1ZZ	Planar Nuclear Medicine Imaging of Neck Lymphatics using Technetium 99m (Tc-99m)	頸部淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C71KYZZ	Planar Nuclear Medicine Imaging of Neck Lymphatics using Other Radionuclide	頸部淋巴平面核子醫學影像，使用其他放射性核素
+C71L1ZZ	Planar Nuclear Medicine Imaging of Upper Chest Lymphatics using Technetium 99m (Tc-99m)	上胸部淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C71LYZZ	Planar Nuclear Medicine Imaging of Upper Chest Lymphatics using Other Radionuclide	上胸部淋巴平面核子醫學影像，使用其他放射性核素
+C71M1ZZ	Planar Nuclear Medicine Imaging of Trunk Lymphatics using Technetium 99m (Tc-99m)	軀幹淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C71MYZZ	Planar Nuclear Medicine Imaging of Trunk Lymphatics using Other Radionuclide	軀幹淋巴平面核子醫學影像，使用其他放射性核素
+C71N1ZZ	Planar Nuclear Medicine Imaging of Upper Extremity Lymphatics using Technetium 99m (Tc-99m)	上肢淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C71NYZZ	Planar Nuclear Medicine Imaging of Upper Extremity Lymphatics using Other Radionuclide	上肢淋巴平面核子醫學影像，使用其他放射性核素
+C71P1ZZ	Planar Nuclear Medicine Imaging of Lower Extremity Lymphatics using Technetium 99m (Tc-99m)	下肢淋巴平面核子醫學影像，使用鎝（鎝-99m）
+C71PYZZ	Planar Nuclear Medicine Imaging of Lower Extremity Lymphatics using Other Radionuclide	下肢淋巴平面核子醫學影像，使用其他放射性核素
+C71YYZZ	Planar Nuclear Medicine Imaging of Lymphatic and Hematologic System using Other Radionuclide	淋巴及血液系統平面核子醫學影像，使用其他放射性核素
+C7221ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Spleen using Technetium 99m (Tc-99m)	脾臟斷層核子醫學影像，使用鎝（鎝-99m）
+C722YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Spleen using Other Radionuclide	脾臟斷層核子醫學影像，使用其他放射性核素
+C72YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lymphatic and Hematologic System using Other Radionuclide	淋巴及血液系統斷層核子醫學影像，使用其他放射性核素
+C7551ZZ	Nonimaging Nuclear Medicine Probe of Head and Neck Lymphatics using Technetium 99m (Tc-99m)	頭部及頸部淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C755YZZ	Nonimaging Nuclear Medicine Probe of Head and Neck Lymphatics using Other Radionuclide	頭部及頸部淋巴非影像核子醫學探測，使用其他放射性核素
+C75D1ZZ	Nonimaging Nuclear Medicine Probe of Pelvic Lymphatics using Technetium 99m (Tc-99m)	骨盆腔淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C75DYZZ	Nonimaging Nuclear Medicine Probe of Pelvic Lymphatics using Other Radionuclide	骨盆腔淋巴非影像核子醫學探測，使用其他放射性核素
+C75J1ZZ	Nonimaging Nuclear Medicine Probe of Head Lymphatics using Technetium 99m (Tc-99m)	頭部淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C75JYZZ	Nonimaging Nuclear Medicine Probe of Head Lymphatics using Other Radionuclide	頭部淋巴非影像核子醫學探測，使用其他放射性核素
+C75K1ZZ	Nonimaging Nuclear Medicine Probe of Neck Lymphatics using Technetium 99m (Tc-99m)	頸部淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C75KYZZ	Nonimaging Nuclear Medicine Probe of Neck Lymphatics using Other Radionuclide	頸部淋巴非影像核子醫學探測，使用其他放射性核素
+C75L1ZZ	Nonimaging Nuclear Medicine Probe of Upper Chest Lymphatics using Technetium 99m (Tc-99m)	上胸部淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C75LYZZ	Nonimaging Nuclear Medicine Probe of Upper Chest Lymphatics using Other Radionuclide	上胸部淋巴非影像核子醫學探測，使用其他放射性核素
+C75M1ZZ	Nonimaging Nuclear Medicine Probe of Trunk Lymphatics using Technetium 99m (Tc-99m)	軀幹淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C75MYZZ	Nonimaging Nuclear Medicine Probe of Trunk Lymphatics using Other Radionuclide	軀幹淋巴非影像核子醫學探測，使用其他放射性核素
+C75N1ZZ	Nonimaging Nuclear Medicine Probe of Upper Extremity Lymphatics using Technetium 99m (Tc-99m)	上肢淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C75NYZZ	Nonimaging Nuclear Medicine Probe of Upper Extremity Lymphatics using Other Radionuclide	上肢淋巴非影像核子醫學探測，使用其他放射性核素
+C75P1ZZ	Nonimaging Nuclear Medicine Probe of Lower Extremity Lymphatics using Technetium 99m (Tc-99m)	下肢淋巴非影像核子醫學探測，使用鎝（鎝-99m）
+C75PYZZ	Nonimaging Nuclear Medicine Probe of Lower Extremity Lymphatics using Other Radionuclide	下肢淋巴非影像核子醫學探測，使用其他放射性核素
+C75YYZZ	Nonimaging Nuclear Medicine Probe of Lymphatic and Hematologic System using Other Radionuclide	淋巴及血液系統非影像核子醫學探測，使用其他放射性核素
+C7631ZZ	Nonimaging Nuclear Medicine Assay of Blood using Technetium 99m (Tc-99m)	血液非影像核子醫學檢測，使用鎝（鎝-99m）
+C7637ZZ	Nonimaging Nuclear Medicine Assay of Blood using Cobalt 58 (Co-58)	血液非影像核子醫學檢測
+C763CZZ	Nonimaging Nuclear Medicine Assay of Blood using Cobalt 57 (Co-57)	血液非影像核子醫學檢測
+C763DZZ	Nonimaging Nuclear Medicine Assay of Blood using Indium 111 (In-111)	血液非影像核子醫學檢測
+C763HZZ	Nonimaging Nuclear Medicine Assay of Blood using Iodine 125 (I-125)	血液非影像核子醫學檢測
+C763WZZ	Nonimaging Nuclear Medicine Assay of Blood using Chromium (Cr-51)	血液非影像核子醫學檢測
+C763YZZ	Nonimaging Nuclear Medicine Assay of Blood using Other Radionuclide	血液非影像核子醫學檢測，使用其他放射性核素
+C76YYZZ	Nonimaging Nuclear Medicine Assay of Lymphatic and Hematologic System using Other Radionuclide	淋巴及血液系統非影像核子醫學檢測，使用其他放射性核素
+C8191ZZ	Planar Nuclear Medicine Imaging of Bilateral Lacrimal Ducts using Technetium 99m (Tc-99m)	雙側淚管平面核子醫學影像，使用鎝（鎝-99m）
+C819YZZ	Planar Nuclear Medicine Imaging of Bilateral Lacrimal Ducts using Other Radionuclide	雙側淚管平面核子醫學影像，使用其他放射性核素
+C81YYZZ	Planar Nuclear Medicine Imaging of Eye using Other Radionuclide	眼睛平面核子醫學影像，使用其他放射性核素
+C91B1ZZ	Planar Nuclear Medicine Imaging of Bilateral Salivary Glands using Technetium 99m (Tc-99m)	雙側唾液腺平面核子醫學影像，使用鎝（鎝-99m）
+C91BYZZ	Planar Nuclear Medicine Imaging of Bilateral Salivary Glands using Other Radionuclide	雙側唾液腺平面核子醫學影像，使用其他放射性核素
+C91YYZZ	"Planar Nuclear Medicine Imaging of Ear, Nose, Mouth and Throat using Other Radionuclide"	耳、鼻、口腔及咽喉平面核子醫學影像，使用其他放射性核素
+CB121ZZ	Planar Nuclear Medicine Imaging of Lungs and Bronchi using Technetium 99m (Tc-99m)	肺臟及支氣管平面核子醫學影像，使用鎝（鎝-99m）
+CB129ZZ	Planar Nuclear Medicine Imaging of Lungs and Bronchi using Krypton (Kr-81m)	肺臟及支氣管平面核子醫學影像
+CB12TZZ	Planar Nuclear Medicine Imaging of Lungs and Bronchi using Xenon 127 (Xe-127)	肺臟及支氣管平面核子醫學影像
+CB12VZZ	Planar Nuclear Medicine Imaging of Lungs and Bronchi using Xenon 133 (Xe-133)	肺臟及支氣管平面核子醫學影像
+CB12YZZ	Planar Nuclear Medicine Imaging of Lungs and Bronchi using Other Radionuclide	肺臟及支氣管平面核子醫學影像，使用其他放射性核素
+CB1YYZZ	Planar Nuclear Medicine Imaging of Respiratory System using Other Radionuclide	呼吸系統平面核子醫學影像，使用其他放射性核素
+CB221ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lungs and Bronchi using Technetium 99m (Tc-99m)	肺臟及支氣管斷層核子醫學影像，使用鎝（鎝-99m）
+CB229ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lungs and Bronchi using Krypton (Kr-81m)	肺臟及支氣管斷層核子醫學影像
+CB22YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lungs and Bronchi using Other Radionuclide	肺臟及支氣管斷層核子醫學影像，使用其他放射性核素
+CB2YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Respiratory System using Other Radionuclide	呼吸系統斷層核子醫學影像，使用其他放射性核素
+CB32KZZ	Positron Emission Tomographic (PET) Imaging of Lungs and Bronchi using Fluorine 18 (F-18)	肺臟及支氣管正子發射斷層掃描
+CB32YZZ	Positron Emission Tomographic (PET) Imaging of Lungs and Bronchi using Other Radionuclide	肺臟及支氣管正子發射斷層掃描，使用其他放射性核素
+CB3YYZZ	Positron Emission Tomographic (PET) Imaging of Respiratory System using Other Radionuclide	呼吸系統正子發射斷層掃描，使用其他放射性核素
+CD151ZZ	Planar Nuclear Medicine Imaging of Upper Gastrointestinal Tract using Technetium 99m (Tc-99m)	上消化道平面核子醫學影像，使用鎝（鎝-99m）
+CD15DZZ	Planar Nuclear Medicine Imaging of Upper Gastrointestinal Tract using Indium 111 (In-111)	上消化道平面核子醫學影像
+CD15YZZ	Planar Nuclear Medicine Imaging of Upper Gastrointestinal Tract using Other Radionuclide	上消化道平面核子醫學影像，使用其他放射性核素
+CD171ZZ	Planar Nuclear Medicine Imaging of Gastrointestinal Tract using Technetium 99m (Tc-99m)	胃腸道平面核子醫學影像，使用鎝（鎝-99m）
+CD17DZZ	Planar Nuclear Medicine Imaging of Gastrointestinal Tract using Indium 111 (In-111)	胃腸道平面核子醫學影像
+CD17YZZ	Planar Nuclear Medicine Imaging of Gastrointestinal Tract using Other Radionuclide	胃腸道平面核子醫學影像，使用其他放射性核素
+CD1YYZZ	Planar Nuclear Medicine Imaging of Digestive System using Other Radionuclide	消化系統平面核子醫學影像，使用其他放射性核素
+CD271ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Gastrointestinal Tract using Technetium 99m (Tc-99m)	胃腸道斷層核子醫學影像，使用鎝（鎝-99m）
+CD27DZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Gastrointestinal Tract using Indium 111 (In-111)	胃腸道斷層核子醫學影像
+CD27YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Gastrointestinal Tract using Other Radionuclide	胃腸道斷層核子醫學影像，使用其他放射性核素
+CD2YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Digestive System using Other Radionuclide	消化系統斷層核子醫學影像，使用其他放射性核素
+CF141ZZ	Planar Nuclear Medicine Imaging of Gallbladder using Technetium 99m (Tc-99m)	膽囊平面核子醫學影像，使用鎝（鎝-99m）
+CF14YZZ	Planar Nuclear Medicine Imaging of Gallbladder using Other Radionuclide	膽囊平面核子醫學影像，使用其他放射性核素
+CF151ZZ	Planar Nuclear Medicine Imaging of Liver using Technetium 99m (Tc-99m)	肝臟平面核子醫學影像，使用鎝（鎝-99m）
+CF15YZZ	Planar Nuclear Medicine Imaging of Liver using Other Radionuclide	肝臟平面核子醫學影像，使用其他放射性核素
+CF161ZZ	Planar Nuclear Medicine Imaging of Liver and Spleen using Technetium 99m (Tc-99m)	肝臟及脾臟平面核子醫學影像，使用鎝（鎝-99m）
+CF16YZZ	Planar Nuclear Medicine Imaging of Liver and Spleen using Other Radionuclide	肝臟及脾臟平面核子醫學影像，使用其他放射性核素
+CF1C1ZZ	"Planar Nuclear Medicine Imaging of Hepatobiliary System, All using Technetium 99m (Tc-99m)"	所有肝膽系統平面核子醫學影像，使用鎝（鎝-99m）
+CF1CYZZ	"Planar Nuclear Medicine Imaging of Hepatobiliary System, All using Other Radionuclide"	所有肝膽系統平面核子醫學影像，使用其他放射性核素
+CF1YYZZ	Planar Nuclear Medicine Imaging of Hepatobiliary System and Pancreas using Other Radionuclide	肝膽系統及胰臟平面核子醫學影像，使用其他放射性核素
+CF241ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Gallbladder using Technetium 99m (Tc-99m)	膽囊斷層核子醫學影像，使用鎝（鎝-99m）
+CF24YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Gallbladder using Other Radionuclide	膽囊斷層核子醫學影像，使用其他放射性核素
+CF251ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Liver using Technetium 99m (Tc-99m)	肝臟斷層核子醫學影像，使用鎝（鎝-99m）
+CF25YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Liver using Other Radionuclide	肝臟斷層核子醫學影像，使用其他放射性核素
+CF261ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Liver and Spleen using Technetium 99m (Tc-99m)	肝臟及脾臟斷層核子醫學影像，使用鎝（鎝-99m）
+CF26YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Liver and Spleen using Other Radionuclide	肝臟及脾臟斷層核子醫學影像，使用其他放射性核素
+CF2YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Hepatobiliary System and Pancreas using Other Radionuclide	肝膽系統及胰臟斷層核子醫學影像，使用其他放射性核素
+CG111ZZ	Planar Nuclear Medicine Imaging of Parathyroid Glands using Technetium 99m (Tc-99m)	副甲狀腺平面核子醫學影像，使用鎝（鎝-99m）
+CG11SZZ	Planar Nuclear Medicine Imaging of Parathyroid Glands using Thallium 201 (Tl-201)	副甲狀腺平面核子醫學影像
+CG11YZZ	Planar Nuclear Medicine Imaging of Parathyroid Glands using Other Radionuclide	副甲狀腺平面核子醫學影像，使用其他放射性核素
+CG121ZZ	Planar Nuclear Medicine Imaging of Thyroid Gland using Technetium 99m (Tc-99m)	甲狀腺平面核子醫學影像，使用鎝（鎝-99m）
+CG12FZZ	Planar Nuclear Medicine Imaging of Thyroid Gland using Iodine 123 (I-123)	甲狀腺平面核子醫學影像
+CG12GZZ	Planar Nuclear Medicine Imaging of Thyroid Gland using Iodine 131 (I-131)	甲狀腺平面核子醫學影像
+CG12YZZ	Planar Nuclear Medicine Imaging of Thyroid Gland using Other Radionuclide	甲狀腺平面核子醫學影像，使用其他放射性核素
+CG14GZZ	Planar Nuclear Medicine Imaging of Bilateral Adrenal Glands using Iodine 131 (I-131)	雙側腎上腺平面核子醫學影像
+CG14YZZ	Planar Nuclear Medicine Imaging of Bilateral Adrenal Glands using Other Radionuclide	雙側腎上腺平面核子醫學影像，使用其他放射性核素
+CG1YYZZ	Planar Nuclear Medicine Imaging of Endocrine System using Other Radionuclide	內分泌系統平面核子醫學影像，使用其他放射性核素
+CG211ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Parathyroid Glands using Technetium 99m (Tc-99m)	副甲狀腺斷層核子醫學影像，使用鎝（鎝-99m）
+CG21SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Parathyroid Glands using Thallium 201 (Tl-201)	副甲狀腺斷層核子醫學影像
+CG21YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Parathyroid Glands using Other Radionuclide	副甲狀腺斷層核子醫學影像，使用其他放射性核素
+CG2YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Endocrine System using Other Radionuclide	內分泌系統斷層核子醫學影像，使用其他放射性核素
+CG421ZZ	Nonimaging Nuclear Medicine Uptake of Thyroid Gland using Technetium 99m (Tc-99m)	甲狀腺非影像核子醫學吸收，使用鎝（鎝-99m）
+CG42FZZ	Nonimaging Nuclear Medicine Uptake of Thyroid Gland using Iodine 123 (I-123)	甲狀腺非影像核子醫學吸收
+CG42GZZ	Nonimaging Nuclear Medicine Uptake of Thyroid Gland using Iodine 131 (I-131)	甲狀腺非影像核子醫學吸收
+CG42YZZ	Nonimaging Nuclear Medicine Uptake of Thyroid Gland using Other Radionuclide	甲狀腺非影像核子醫學吸收，使用其他放射性核素
+CG4YYZZ	Nonimaging Nuclear Medicine Uptake of Endocrine System using Other Radionuclide	內分泌系統非影像核子醫學吸收，使用其他放射性核素
+CH101ZZ	Planar Nuclear Medicine Imaging of Right Breast using Technetium 99m (Tc-99m)	右側乳房平面核子醫學影像，使用鎝（鎝-99m）
+CH10SZZ	Planar Nuclear Medicine Imaging of Right Breast using Thallium 201 (Tl-201)	右側乳房平面核子醫學影像
+CH10YZZ	Planar Nuclear Medicine Imaging of Right Breast using Other Radionuclide	右側乳房平面核子醫學影像，使用其他放射性核素
+CH111ZZ	Planar Nuclear Medicine Imaging of Left Breast using Technetium 99m (Tc-99m)	左側乳房平面核子醫學影像，使用鎝（鎝-99m）
+CH11SZZ	Planar Nuclear Medicine Imaging of Left Breast using Thallium 201 (Tl-201)	左側乳房平面核子醫學影像
+CH11YZZ	Planar Nuclear Medicine Imaging of Left Breast using Other Radionuclide	左側乳房平面核子醫學影像，使用其他放射性核素
+CH121ZZ	Planar Nuclear Medicine Imaging of Bilateral Breasts using Technetium 99m (Tc-99m)	雙側乳房平面核子醫學影像，使用鎝（鎝-99m）
+CH12SZZ	Planar Nuclear Medicine Imaging of Bilateral Breasts using Thallium 201 (Tl-201)	雙側乳房平面核子醫學影像
+CH12YZZ	Planar Nuclear Medicine Imaging of Bilateral Breasts using Other Radionuclide	雙側乳房平面核子醫學影像，使用其他放射性核素
+CH1YYZZ	"Planar Nuclear Medicine Imaging of Skin, Subcutaneous Tissue and Breast using Other Radionuclide"	皮膚、皮下組織及乳房平面核子醫學影像，使用其他放射性核素
+CH201ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right Breast using Technetium 99m (Tc-99m)	右側乳房斷層核子醫學影像，使用鎝（鎝-99m）
+CH20SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right Breast using Thallium 201 (Tl-201)	右側乳房斷層核子醫學影像
+CH20YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right Breast using Other Radionuclide	右側乳房斷層核子醫學影像，使用其他放射性核素
+CH211ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Left Breast using Technetium 99m (Tc-99m)	左側乳房斷層核子醫學影像，使用鎝（鎝-99m）
+CH21SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Left Breast using Thallium 201 (Tl-201)	左側乳房斷層核子醫學影像
+CH21YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Left Breast using Other Radionuclide	左側乳房斷層核子醫學影像，使用其他放射性核素
+CH221ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Bilateral Breasts using Technetium 99m (Tc-99m)	雙側乳房斷層核子醫學影像，使用鎝（鎝-99m）
+CH22SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Bilateral Breasts using Thallium 201 (Tl-201)	雙側乳房斷層核子醫學影像
+CH22YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Bilateral Breasts using Other Radionuclide	雙側乳房斷層核子醫學影像，使用其他放射性核素
+CH2YYZZ	"Tomographic (Tomo) Nuclear Medicine Imaging of Skin, Subcutaneous Tissue and Breast using Other Radionuclide"	皮膚、皮下組織及乳房斷層核子醫學影像，使用其他放射性核素
+CP111ZZ	Planar Nuclear Medicine Imaging of Skull using Technetium 99m (Tc-99m)	顱骨平面核子醫學影像，使用鎝（鎝-99m）
+CP11YZZ	Planar Nuclear Medicine Imaging of Skull using Other Radionuclide	顱骨平面核子醫學影像，使用其他放射性核素
+CP141ZZ	Planar Nuclear Medicine Imaging of Thorax using Technetium 99m (Tc-99m)	胸部平面核子醫學影像，使用鎝（鎝-99m）
+CP14YZZ	Planar Nuclear Medicine Imaging of Thorax using Other Radionuclide	胸部平面核子醫學影像，使用其他放射性核素
+CP151ZZ	Planar Nuclear Medicine Imaging of Spine using Technetium 99m (Tc-99m)	脊柱平面核子醫學影像，使用鎝（鎝-99m）
+CP15YZZ	Planar Nuclear Medicine Imaging of Spine using Other Radionuclide	脊柱平面核子醫學影像，使用其他放射性核素
+CP161ZZ	Planar Nuclear Medicine Imaging of Pelvis using Technetium 99m (Tc-99m)	骨盆平面核子醫學影像，使用鎝（鎝-99m）
+CP16YZZ	Planar Nuclear Medicine Imaging of Pelvis using Other Radionuclide	骨盆平面核子醫學影像，使用其他放射性核素
+CP171ZZ	Planar Nuclear Medicine Imaging of Spine and Pelvis using Technetium 99m (Tc-99m)	脊柱及骨盆平面核子醫學影像，使用鎝（鎝-99m）
+CP17YZZ	Planar Nuclear Medicine Imaging of Spine and Pelvis using Other Radionuclide	脊柱及骨盆平面核子醫學影像，使用其他放射性核素
+CP181ZZ	Planar Nuclear Medicine Imaging of Right Upper Extremity using Technetium 99m (Tc-99m)	右上肢平面核子醫學影像，使用鎝（鎝-99m）
+CP18YZZ	Planar Nuclear Medicine Imaging of Right Upper Extremity using Other Radionuclide	右上肢平面核子醫學影像，使用其他放射性核素
+CP191ZZ	Planar Nuclear Medicine Imaging of Left Upper Extremity using Technetium 99m (Tc-99m)	左上肢平面核子醫學影像，使用鎝（鎝-99m）
+CP19YZZ	Planar Nuclear Medicine Imaging of Left Upper Extremity using Other Radionuclide	左上肢平面核子醫學影像，使用其他放射性核素
+CP1B1ZZ	Planar Nuclear Medicine Imaging of Bilateral Upper Extremities using Technetium 99m (Tc-99m)	雙側上肢平面核子醫學影像，使用鎝（鎝-99m）
+CP1BYZZ	Planar Nuclear Medicine Imaging of Bilateral Upper Extremities using Other Radionuclide	雙側上肢平面核子醫學影像，使用其他放射性核素
+CP1C1ZZ	Planar Nuclear Medicine Imaging of Right Lower Extremity using Technetium 99m (Tc-99m)	右下肢平面核子醫學影像，使用鎝（鎝-99m）
+CP1CYZZ	Planar Nuclear Medicine Imaging of Right Lower Extremity using Other Radionuclide	右下肢平面核子醫學影像，使用其他放射性核素
+CP1D1ZZ	Planar Nuclear Medicine Imaging of Left Lower Extremity using Technetium 99m (Tc-99m)	左下肢平面核子醫學影像，使用鎝（鎝-99m）
+CP1DYZZ	Planar Nuclear Medicine Imaging of Left Lower Extremity using Other Radionuclide	左下肢平面核子醫學影像，使用其他放射性核素
+CP1F1ZZ	Planar Nuclear Medicine Imaging of Bilateral Lower Extremities using Technetium 99m (Tc-99m)	雙側下肢平面核子醫學影像，使用鎝（鎝-99m）
+CP1FYZZ	Planar Nuclear Medicine Imaging of Bilateral Lower Extremities using Other Radionuclide	雙側下肢平面核子醫學影像，使用其他放射性核素
+CP1YYZZ	"Planar Nuclear Medicine Imaging of Musculoskeletal System, Other using Other Radionuclide"	其他肌肉骨骼系統平面核子醫學影像，使用其他放射性核素
+CP1Z1ZZ	"Planar Nuclear Medicine Imaging of Musculoskeletal System, All using Technetium 99m (Tc-99m)"	所有肌肉骨骼系統平面核子醫學影像，使用鎝（鎝-99m）
+CP1ZYZZ	"Planar Nuclear Medicine Imaging of Musculoskeletal System, All using Other Radionuclide"	所有肌肉骨骼系統平面核子醫學影像，使用其他放射性核素
+CP211ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Skull using Technetium 99m (Tc-99m)	顱骨斷層核子醫學影像，使用鎝（鎝-99m）
+CP21YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Skull using Other Radionuclide	顱骨斷層核子醫學影像，使用其他放射性核素
+CP221ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Cervical Spine using Technetium 99m (Tc-99m)	頸椎斷層核子醫學影像，使用鎝（鎝-99m）
+CP22YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Cervical Spine using Other Radionuclide	頸椎斷層核子醫學影像，使用其他放射性核素
+CP231ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Skull and Cervical Spine using Technetium 99m (Tc-99m)	顱骨及頸椎斷層核子醫學影像，使用鎝（鎝-99m）
+CP23YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Skull and Cervical Spine using Other Radionuclide	顱骨及頸椎斷層核子醫學影像，使用其他放射性核素
+CP241ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Thorax using Technetium 99m (Tc-99m)	胸部斷層核子醫學影像，使用鎝（鎝-99m）
+CP24YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Thorax using Other Radionuclide	胸部斷層核子醫學影像，使用其他放射性核素
+CP261ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvis using Technetium 99m (Tc-99m)	骨盆斷層核子醫學影像，使用鎝（鎝-99m）
+CP26YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvis using Other Radionuclide	骨盆斷層核子醫學影像，使用其他放射性核素
+CP271ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Spine and Pelvis using Technetium 99m (Tc-99m)	脊柱及骨盆斷層核子醫學影像，使用鎝（鎝-99m）
+CP27YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Spine and Pelvis using Other Radionuclide	脊柱及骨盆斷層核子醫學影像，使用其他放射性核素
+CP281ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right Upper Extremity using Technetium 99m (Tc-99m)	右上肢斷層核子醫學影像，使用鎝（鎝-99m）
+CP28YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right Upper Extremity using Other Radionuclide	右上肢斷層核子醫學影像，使用其他放射性核素
+CP291ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Left Upper Extremity using Technetium 99m (Tc-99m)	左上肢斷層核子醫學影像，使用鎝（鎝-99m）
+CP29YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Left Upper Extremity using Other Radionuclide	左上肢斷層核子醫學影像，使用其他放射性核素
+CP2B1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Bilateral Upper Extremities using Technetium 99m (Tc-99m)	雙側上肢斷層核子醫學影像，使用鎝（鎝-99m）
+CP2BYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Bilateral Upper Extremities using Other Radionuclide	雙側上肢斷層核子醫學影像，使用其他放射性核素
+CP2C1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right Lower Extremity using Technetium 99m (Tc-99m)	右下肢斷層核子醫學影像，使用鎝（鎝-99m）
+CP2CYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Right Lower Extremity using Other Radionuclide	右下肢斷層核子醫學影像，使用其他放射性核素
+CP2D1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Left Lower Extremity using Technetium 99m (Tc-99m)	左下肢斷層核子醫學影像，使用鎝（鎝-99m）
+CP2DYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Left Lower Extremity using Other Radionuclide	左下肢斷層核子醫學影像，使用其他放射性核素
+CP2F1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Bilateral Lower Extremities using Technetium 99m (Tc-99m)	雙側下肢斷層核子醫學影像，使用鎝（鎝-99m）
+CP2FYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Bilateral Lower Extremities using Other Radionuclide	雙側下肢斷層核子醫學影像，使用其他放射性核素
+CP2G1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Thoracic Spine using Technetium 99m (Tc-99m)	胸椎斷層核子醫學影像，使用鎝（鎝-99m）
+CP2GYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Thoracic Spine using Other Radionuclide	胸椎斷層核子醫學影像，使用其他放射性核素
+CP2H1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lumbar Spine using Technetium 99m (Tc-99m)	腰椎斷層核子醫學影像，使用鎝（鎝-99m）
+CP2HYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lumbar Spine using Other Radionuclide	腰椎斷層核子醫學影像，使用其他放射性核素
+CP2J1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Thoracolumbar Spine using Technetium 99m (Tc-99m)	胸腰椎脊髓斷層核子醫學影像，使用鎝（鎝-99m）
+CP2JYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Thoracolumbar Spine using Other Radionuclide	胸腰椎脊髓斷層核子醫學影像，使用其他放射性核素
+CP2YYZZ	"Tomographic (Tomo) Nuclear Medicine Imaging of Musculoskeletal System, Other using Other Radionuclide"	其他肌肉骨骼系統斷層核子醫學影像，使用其他放射性核素
+CP55ZZZ	Nonimaging Nuclear Medicine Probe of Spine	脊柱非影像核子醫學探測
+CP5NZZZ	Nonimaging Nuclear Medicine Probe of Upper Extremities	上肢非影像核子醫學探測
+CP5PZZZ	Nonimaging Nuclear Medicine Probe of Lower Extremities	下肢非影像核子醫學探測
+CP5YYZZ	"Nonimaging Nuclear Medicine Probe of Musculoskeletal System, Other using Other Radionuclide"	其他肌肉骨骼系統非影像核子醫學探測，使用其他放射性核素
+CT131ZZ	"Planar Nuclear Medicine Imaging of Kidneys, Ureters and Bladder using Technetium 99m (Tc-99m)"	腎臟、輸尿管及膀胱平面核子醫學影像，使用鎝（鎝-99m）
+CT13FZZ	"Planar Nuclear Medicine Imaging of Kidneys, Ureters and Bladder using Iodine 123 (I-123)"	腎臟、輸尿管及膀胱平面核子醫學影像
+CT13GZZ	"Planar Nuclear Medicine Imaging of Kidneys, Ureters and Bladder using Iodine 131 (I-131)"	腎臟、輸尿管及膀胱平面核子醫學影像
+CT13YZZ	"Planar Nuclear Medicine Imaging of Kidneys, Ureters and Bladder using Other Radionuclide"	腎臟、輸尿管及膀胱平面核子醫學影像，使用其他放射性核素
+CT1H1ZZ	Planar Nuclear Medicine Imaging of Bladder and Ureters using Technetium 99m (Tc-99m)	膀胱及輸尿管平面核子醫學影像，使用鎝（鎝-99m）
+CT1HYZZ	Planar Nuclear Medicine Imaging of Bladder and Ureters using Other Radionuclide	膀胱及輸尿管平面核子醫學影像，使用其他放射性核素
+CT1YYZZ	Planar Nuclear Medicine Imaging of Urinary System using Other Radionuclide	泌尿系統平面核子醫學影像，使用其他放射性核素
+CT231ZZ	"Tomographic (Tomo) Nuclear Medicine Imaging of Kidneys, Ureters and Bladder using Technetium 99m (Tc-99m)"	腎臟、輸尿管及膀胱斷層核子醫學影像，使用鎝（鎝-99m）
+CT23YZZ	"Tomographic (Tomo) Nuclear Medicine Imaging of Kidneys, Ureters and Bladder using Other Radionuclide"	腎臟、輸尿管及膀胱斷層核子醫學影像，使用其他放射性核素
+CT2YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Urinary System using Other Radionuclide	泌尿系統斷層核子醫學影像，使用其他放射性核素
+CT631ZZ	"Nonimaging Nuclear Medicine Assay of Kidneys, Ureters and Bladder using Technetium 99m (Tc-99m)"	腎臟、輸尿管及膀胱非影像核子醫學檢測，使用鎝（鎝-99m）
+CT63FZZ	"Nonimaging Nuclear Medicine Assay of Kidneys, Ureters and Bladder using Iodine 123 (I-123)"	腎臟、輸尿管及膀胱非影像核子醫學檢測
+CT63GZZ	"Nonimaging Nuclear Medicine Assay of Kidneys, Ureters and Bladder using Iodine 131 (I-131)"	腎臟、輸尿管及膀胱非影像核子醫學檢測
+CT63HZZ	"Nonimaging Nuclear Medicine Assay of Kidneys, Ureters and Bladder using Iodine 125 (I-125)"	腎臟、輸尿管及膀胱非影像核子醫學檢測
+CT63YZZ	"Nonimaging Nuclear Medicine Assay of Kidneys, Ureters and Bladder using Other Radionuclide"	腎臟、輸尿管及膀胱非影像核子醫學檢測，使用其他放射性核素
+CT6YYZZ	Nonimaging Nuclear Medicine Assay of Urinary System using Other Radionuclide	泌尿系統非影像核子醫學檢測，使用其他放射性核素
+CV191ZZ	Planar Nuclear Medicine Imaging of Bilateral Testicles using Technetium 99m (Tc-99m)	雙側睾丸平面核子醫學影像，使用鎝（鎝-99m）
+CV19YZZ	Planar Nuclear Medicine Imaging of Bilateral Testicles using Other Radionuclide	雙側睾丸平面核子醫學影像，使用其他放射性核素
+CV1YYZZ	Planar Nuclear Medicine Imaging of Male Reproductive System using Other Radionuclide	男性生殖系統平面核子醫學影像，使用其他放射性核素
+CW101ZZ	Planar Nuclear Medicine Imaging of Abdomen using Technetium 99m (Tc-99m)	腹部平面核子醫學影像，使用鎝（鎝-99m）
+CW10DZZ	Planar Nuclear Medicine Imaging of Abdomen using Indium 111 (In-111)	腹部平面核子醫學影像
+CW10FZZ	Planar Nuclear Medicine Imaging of Abdomen using Iodine 123 (I-123)	腹部平面核子醫學影像
+CW10GZZ	Planar Nuclear Medicine Imaging of Abdomen using Iodine 131 (I-131)	腹部平面核子醫學影像
+CW10LZZ	Planar Nuclear Medicine Imaging of Abdomen using Gallium 67 (Ga-67)	腹部平面核子醫學影像
+CW10SZZ	Planar Nuclear Medicine Imaging of Abdomen using Thallium 201 (Tl-201)	腹部平面核子醫學影像
+CW10YZZ	Planar Nuclear Medicine Imaging of Abdomen using Other Radionuclide	腹部平面核子醫學影像，使用其他放射性核素
+CW111ZZ	Planar Nuclear Medicine Imaging of Abdomen and Pelvis using Technetium 99m (Tc-99m)	腹部及骨盆平面核子醫學影像，使用鎝（鎝-99m）
+CW11DZZ	Planar Nuclear Medicine Imaging of Abdomen and Pelvis using Indium 111 (In-111)	腹部及骨盆平面核子醫學影像
+CW11FZZ	Planar Nuclear Medicine Imaging of Abdomen and Pelvis using Iodine 123 (I-123)	腹部及骨盆平面核子醫學影像
+CW11GZZ	Planar Nuclear Medicine Imaging of Abdomen and Pelvis using Iodine 131 (I-131)	腹部及骨盆平面核子醫學影像
+CW11LZZ	Planar Nuclear Medicine Imaging of Abdomen and Pelvis using Gallium 67 (Ga-67)	腹部及骨盆平面核子醫學影像
+CW11SZZ	Planar Nuclear Medicine Imaging of Abdomen and Pelvis using Thallium 201 (Tl-201)	腹部及骨盆平面核子醫學影像
+CW11YZZ	Planar Nuclear Medicine Imaging of Abdomen and Pelvis using Other Radionuclide	腹部及骨盆平面核子醫學影像，使用其他放射性核素
+CW131ZZ	Planar Nuclear Medicine Imaging of Chest using Technetium 99m (Tc-99m)	胸部平面核子醫學影像，使用鎝（鎝-99m）
+CW13DZZ	Planar Nuclear Medicine Imaging of Chest using Indium 111 (In-111)	胸部平面核子醫學影像
+CW13FZZ	Planar Nuclear Medicine Imaging of Chest using Iodine 123 (I-123)	胸部平面核子醫學影像
+CW13GZZ	Planar Nuclear Medicine Imaging of Chest using Iodine 131 (I-131)	胸部平面核子醫學影像
+CW13KZZ	Planar Nuclear Medicine Imaging of Chest using Fluorine 18 (F-18)	胸部平面核子醫學影像
+CW13LZZ	Planar Nuclear Medicine Imaging of Chest using Gallium 67 (Ga-67)	胸部平面核子醫學影像
+CW13SZZ	Planar Nuclear Medicine Imaging of Chest using Thallium 201 (Tl-201)	胸部平面核子醫學影像
+CW13YZZ	Planar Nuclear Medicine Imaging of Chest using Other Radionuclide	胸部平面核子醫學影像，使用其他放射性核素
+CW141ZZ	Planar Nuclear Medicine Imaging of Chest and Abdomen using Technetium 99m (Tc-99m)	胸部及腹部平面核子醫學影像，使用鎝（鎝-99m）
+CW14DZZ	Planar Nuclear Medicine Imaging of Chest and Abdomen using Indium 111 (In-111)	胸部及腹部平面核子醫學影像
+CW14FZZ	Planar Nuclear Medicine Imaging of Chest and Abdomen using Iodine 123 (I-123)	胸部及腹部平面核子醫學影像
+CW14GZZ	Planar Nuclear Medicine Imaging of Chest and Abdomen using Iodine 131 (I-131)	胸部及腹部平面核子醫學影像
+CW14LZZ	Planar Nuclear Medicine Imaging of Chest and Abdomen using Gallium 67 (Ga-67)	胸部及腹部平面核子醫學影像
+CW14SZZ	Planar Nuclear Medicine Imaging of Chest and Abdomen using Thallium 201 (Tl-201)	胸部及腹部平面核子醫學影像
+CW14YZZ	Planar Nuclear Medicine Imaging of Chest and Abdomen using Other Radionuclide	胸部及腹部平面核子醫學影像，使用其他放射性核素
+CW161ZZ	Planar Nuclear Medicine Imaging of Chest and Neck using Technetium 99m (Tc-99m)	胸部及頸部平面核子醫學影像，使用鎝（鎝-99m）
+CW16DZZ	Planar Nuclear Medicine Imaging of Chest and Neck using Indium 111 (In-111)	胸部及頸部平面核子醫學影像
+CW16FZZ	Planar Nuclear Medicine Imaging of Chest and Neck using Iodine 123 (I-123)	胸部及頸部平面核子醫學影像
+CW16GZZ	Planar Nuclear Medicine Imaging of Chest and Neck using Iodine 131 (I-131)	胸部及頸部平面核子醫學影像
+CW16LZZ	Planar Nuclear Medicine Imaging of Chest and Neck using Gallium 67 (Ga-67)	胸部及頸部平面核子醫學影像
+CW16SZZ	Planar Nuclear Medicine Imaging of Chest and Neck using Thallium 201 (Tl-201)	胸部及頸部平面核子醫學影像
+CW16YZZ	Planar Nuclear Medicine Imaging of Chest and Neck using Other Radionuclide	胸部及頸部平面核子醫學影像，使用其他放射性核素
+CW1B1ZZ	Planar Nuclear Medicine Imaging of Head and Neck using Technetium 99m (Tc-99m)	頭及頸部平面核子醫學影像，使用鎝（鎝-99m）
+CW1BDZZ	Planar Nuclear Medicine Imaging of Head and Neck using Indium 111 (In-111)	頭及頸部平面核子醫學影像
+CW1BFZZ	Planar Nuclear Medicine Imaging of Head and Neck using Iodine 123 (I-123)	頭及頸部平面核子醫學影像
+CW1BGZZ	Planar Nuclear Medicine Imaging of Head and Neck using Iodine 131 (I-131)	頭及頸部平面核子醫學影像
+CW1BLZZ	Planar Nuclear Medicine Imaging of Head and Neck using Gallium 67 (Ga-67)	頭及頸部平面核子醫學影像
+CW1BSZZ	Planar Nuclear Medicine Imaging of Head and Neck using Thallium 201 (Tl-201)	頭及頸部平面核子醫學影像
+CW1BYZZ	Planar Nuclear Medicine Imaging of Head and Neck using Other Radionuclide	頭及頸部平面核子醫學影像，使用其他放射性核素
+CW1D1ZZ	Planar Nuclear Medicine Imaging of Lower Extremity using Technetium 99m (Tc-99m)	下肢平面核子醫學影像，使用鎝（鎝-99m）
+CW1DDZZ	Planar Nuclear Medicine Imaging of Lower Extremity using Indium 111 (In-111)	下肢平面核子醫學影像
+CW1DFZZ	Planar Nuclear Medicine Imaging of Lower Extremity using Iodine 123 (I-123)	下肢平面核子醫學影像
+CW1DGZZ	Planar Nuclear Medicine Imaging of Lower Extremity using Iodine 131 (I-131)	下肢平面核子醫學影像
+CW1DLZZ	Planar Nuclear Medicine Imaging of Lower Extremity using Gallium 67 (Ga-67)	下肢平面核子醫學影像
+CW1DSZZ	Planar Nuclear Medicine Imaging of Lower Extremity using Thallium 201 (Tl-201)	下肢平面核子醫學影像
+CW1DYZZ	Planar Nuclear Medicine Imaging of Lower Extremity using Other Radionuclide	下肢平面核子醫學影像，使用其他放射性核素
+CW1J1ZZ	Planar Nuclear Medicine Imaging of Pelvic Region using Technetium 99m (Tc-99m)	骨盆區平面核子醫學影像，使用鎝（鎝-99m）
+CW1JDZZ	Planar Nuclear Medicine Imaging of Pelvic Region using Indium 111 (In-111)	骨盆區平面核子醫學影像
+CW1JFZZ	Planar Nuclear Medicine Imaging of Pelvic Region using Iodine 123 (I-123)	骨盆區平面核子醫學影像
+CW1JGZZ	Planar Nuclear Medicine Imaging of Pelvic Region using Iodine 131 (I-131)	骨盆區平面核子醫學影像
+CW1JLZZ	Planar Nuclear Medicine Imaging of Pelvic Region using Gallium 67 (Ga-67)	骨盆區平面核子醫學影像
+CW1JSZZ	Planar Nuclear Medicine Imaging of Pelvic Region using Thallium 201 (Tl-201)	骨盆區平面核子醫學影像
+CW1JYZZ	Planar Nuclear Medicine Imaging of Pelvic Region using Other Radionuclide	骨盆區平面核子醫學影像，使用其他放射性核素
+CW1M1ZZ	Planar Nuclear Medicine Imaging of Upper Extremity using Technetium 99m (Tc-99m)	上肢平面核子醫學影像，使用鎝（鎝-99m）
+CW1MDZZ	Planar Nuclear Medicine Imaging of Upper Extremity using Indium 111 (In-111)	上肢平面核子醫學影像
+CW1MFZZ	Planar Nuclear Medicine Imaging of Upper Extremity using Iodine 123 (I-123)	上肢平面核子醫學影像
+CW1MGZZ	Planar Nuclear Medicine Imaging of Upper Extremity using Iodine 131 (I-131)	上肢平面核子醫學影像
+CW1MLZZ	Planar Nuclear Medicine Imaging of Upper Extremity using Gallium 67 (Ga-67)	上肢平面核子醫學影像
+CW1MSZZ	Planar Nuclear Medicine Imaging of Upper Extremity using Thallium 201 (Tl-201)	上肢平面核子醫學影像
+CW1MYZZ	Planar Nuclear Medicine Imaging of Upper Extremity using Other Radionuclide	上肢平面核子醫學影像，使用其他放射性核素
+CW1N1ZZ	Planar Nuclear Medicine Imaging of Whole Body using Technetium 99m (Tc-99m)	全身平面核子醫學影像，使用鎝（鎝-99m）
+CW1NDZZ	Planar Nuclear Medicine Imaging of Whole Body using Indium 111 (In-111)	全身平面核子醫學影像
+CW1NFZZ	Planar Nuclear Medicine Imaging of Whole Body using Iodine 123 (I-123)	全身平面核子醫學影像
+CW1NGZZ	Planar Nuclear Medicine Imaging of Whole Body using Iodine 131 (I-131)	全身平面核子醫學影像
+CW1NLZZ	Planar Nuclear Medicine Imaging of Whole Body using Gallium 67 (Ga-67)	全身平面核子醫學影像
+CW1NSZZ	Planar Nuclear Medicine Imaging of Whole Body using Thallium 201 (Tl-201)	全身平面核子醫學影像
+CW1NYZZ	Planar Nuclear Medicine Imaging of Whole Body using Other Radionuclide	全身平面核子醫學影像，使用其他放射性核素
+CW1YYZZ	Planar Nuclear Medicine Imaging of Multiple Anatomical Regions using Other Radionuclide	多處解剖區域平面核子醫學影像，使用其他放射性核素
+CW1ZZZZ	Planar Nuclear Medicine Imaging of Other Anatomical Region	其他解剖區域平面核子醫學影像
+CW201ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Technetium 99m (Tc-99m)	腹部斷層核子醫學影像，使用鎝（鎝-99m）
+CW20DZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Indium 111 (In-111)	腹部斷層核子醫學影像
+CW20FZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Iodine 123 (I-123)	腹部斷層核子醫學影像
+CW20GZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Iodine 131 (I-131)	腹部斷層核子醫學影像
+CW20KZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Fluorine 18 (F-18)	腹部斷層核子醫學影像
+CW20LZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Gallium 67 (Ga-67)	腹部斷層核子醫學影像
+CW20SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Thallium 201 (Tl-201)	腹部斷層核子醫學影像
+CW20YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen using Other Radionuclide	腹部斷層核子醫學影像，使用其他放射性核素
+CW211ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Technetium 99m (Tc-99m)	腹部及骨盆斷層核子醫學影像，使用鎝（鎝-99m）
+CW21DZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Indium 111 (In-111)	腹部及骨盆斷層核子醫學影像
+CW21FZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Iodine 123 (I-123)	腹部及骨盆斷層核子醫學影像
+CW21GZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Iodine 131 (I-131)	腹部及骨盆斷層核子醫學影像
+CW21KZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Fluorine 18 (F-18)	腹部及骨盆斷層核子醫學影像
+CW21LZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Gallium 67 (Ga-67)	腹部及骨盆斷層核子醫學影像
+CW21SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Thallium 201 (Tl-201)	腹部及骨盆斷層核子醫學影像
+CW21YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Abdomen and Pelvis using Other Radionuclide	腹部及骨盆斷層核子醫學影像，使用其他放射性核素
+CW231ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Technetium 99m (Tc-99m)	胸部斷層核子醫學影像，使用鎝（鎝-99m）
+CW23DZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Indium 111 (In-111)	胸部斷層核子醫學影像
+CW23FZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Iodine 123 (I-123)	胸部斷層核子醫學影像
+CW23GZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Iodine 131 (I-131)	胸部斷層核子醫學影像
+CW23KZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Fluorine 18 (F-18)	胸部斷層核子醫學影像
+CW23LZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Gallium 67 (Ga-67)	胸部斷層核子醫學影像
+CW23SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Thallium 201 (Tl-201)	胸部斷層核子醫學影像
+CW23YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest using Other Radionuclide	胸部斷層核子醫學影像，使用其他放射性核素
+CW241ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Technetium 99m (Tc-99m)	胸部及腹部斷層核子醫學影像，使用鎝（鎝-99m）
+CW24DZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Indium 111 (In-111)	胸部及腹部斷層核子醫學影像
+CW24FZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Iodine 123 (I-123)	胸部及腹部斷層核子醫學影像
+CW24GZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Iodine 131 (I-131)	胸部及腹部斷層核子醫學影像
+CW24KZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Fluorine 18 (F-18)	胸部及腹部斷層核子醫學影像
+CW24LZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Gallium 67 (Ga-67)	胸部及腹部斷層核子醫學影像
+CW24SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Thallium 201 (Tl-201)	胸部及腹部斷層核子醫學影像
+CW24YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Abdomen using Other Radionuclide	胸部及腹部斷層核子醫學影像，使用其他放射性核素
+CW261ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Technetium 99m (Tc-99m)	胸部及頸部斷層核子醫學影像，使用鎝（鎝-99m）
+CW26DZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Indium 111 (In-111)	胸部及頸部斷層核子醫學影像
+CW26FZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Iodine 123 (I-123)	胸部及頸部斷層核子醫學影像
+CW26GZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Iodine 131 (I-131)	胸部及頸部斷層核子醫學影像
+CW26KZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Fluorine 18 (F-18)	胸部及頸部斷層核子醫學影像
+CW26LZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Gallium 67 (Ga-67)	胸部及頸部斷層核子醫學影像
+CW26SZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Thallium 201 (Tl-201)	胸部及頸部斷層核子醫學影像
+CW26YZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Chest and Neck using Other Radionuclide	胸部及頸部斷層核子醫學影像，使用其他放射性核素
+CW2B1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Technetium 99m (Tc-99m)	頭及頸部斷層核子醫學影像，使用鎝（鎝-99m）
+CW2BDZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Indium 111 (In-111)	頭及頸部斷層核子醫學影像
+CW2BFZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Iodine 123 (I-123)	頭及頸部斷層核子醫學影像
+CW2BGZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Iodine 131 (I-131)	頭及頸部斷層核子醫學影像
+CW2BKZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Fluorine 18 (F-18)	頭及頸部斷層核子醫學影像
+CW2BLZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Gallium 67 (Ga-67)	頭及頸部斷層核子醫學影像
+CW2BSZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Thallium 201 (Tl-201)	頭及頸部斷層核子醫學影像
+CW2BYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Head and Neck using Other Radionuclide	頭及頸部斷層核子醫學影像，使用其他放射性核素
+CW2D1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Technetium 99m (Tc-99m)	下肢斷層核子醫學影像，使用鎝（鎝-99m）
+CW2DDZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Indium 111 (In-111)	下肢斷層核子醫學影像
+CW2DFZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Iodine 123 (I-123)	下肢斷層核子醫學影像
+CW2DGZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Iodine 131 (I-131)	下肢斷層核子醫學影像
+CW2DKZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Fluorine 18 (F-18)	下肢斷層核子醫學影像
+CW2DLZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Gallium 67 (Ga-67)	下肢斷層核子醫學影像
+CW2DSZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Thallium 201 (Tl-201)	下肢斷層核子醫學影像
+CW2DYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Lower Extremity using Other Radionuclide	下肢斷層核子醫學影像，使用其他放射性核素
+CW2J1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Technetium 99m (Tc-99m)	骨盆區斷層核子醫學影像，使用鎝（鎝-99m）
+CW2JDZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Indium 111 (In-111)	骨盆區斷層核子醫學影像
+CW2JFZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Iodine 123 (I-123)	骨盆區斷層核子醫學影像
+CW2JGZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Iodine 131 (I-131)	骨盆區斷層核子醫學影像
+CW2JKZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Fluorine 18 (F-18)	骨盆區斷層核子醫學影像
+CW2JLZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Gallium 67 (Ga-67)	骨盆區斷層核子醫學影像
+CW2JSZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Thallium 201 (Tl-201)	骨盆區斷層核子醫學影像
+CW2JYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Pelvic Region using Other Radionuclide	骨盆區斷層核子醫學影像，使用其他放射性核素
+CW2M1ZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Technetium 99m (Tc-99m)	上肢斷層核子醫學影像，使用鎝（鎝-99m）
+CW2MDZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Indium 111 (In-111)	上肢斷層核子醫學影像
+CW2MFZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Iodine 123 (I-123)	上肢斷層核子醫學影像
+CW2MGZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Iodine 131 (I-131)	上肢斷層核子醫學影像
+CW2MKZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Fluorine 18 (F-18)	上肢斷層核子醫學影像
+CW2MLZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Gallium 67 (Ga-67)	上肢斷層核子醫學影像
+CW2MSZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Thallium 201 (Tl-201)	上肢斷層核子醫學影像
+CW2MYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Upper Extremity using Other Radionuclide	上肢斷層核子醫學影像，使用其他放射性核素
+CW2YYZZ	Tomographic (Tomo) Nuclear Medicine Imaging of Multiple Anatomical Regions using Other Radionuclide	多處解剖區域斷層核子醫學影像，使用其他放射性核素
+CW3NYZZ	Positron Emission Tomographic (PET) Imaging of Whole Body using Other Radionuclide	全身正子發射斷層掃描，使用其他放射性核素
+CW501ZZ	Nonimaging Nuclear Medicine Probe of Abdomen using Technetium 99m (Tc-99m)	腹部非影像核子醫學探測，使用鎝（鎝-99m）
+CW50DZZ	Nonimaging Nuclear Medicine Probe of Abdomen using Indium 111 (In-111)	腹部非影像核子醫學探測
+CW50YZZ	Nonimaging Nuclear Medicine Probe of Abdomen using Other Radionuclide	腹部非影像核子醫學探測，使用其他放射性核素
+CW511ZZ	Nonimaging Nuclear Medicine Probe of Abdomen and Pelvis using Technetium 99m (Tc-99m)	腹部及骨盆非影像核子醫學探測，使用鎝（鎝-99m）
+CW51DZZ	Nonimaging Nuclear Medicine Probe of Abdomen and Pelvis using Indium 111 (In-111)	腹部及骨盆非影像核子醫學探測
+CW51YZZ	Nonimaging Nuclear Medicine Probe of Abdomen and Pelvis using Other Radionuclide	腹部及骨盆非影像核子醫學探測，使用其他放射性核素
+CW531ZZ	Nonimaging Nuclear Medicine Probe of Chest using Technetium 99m (Tc-99m)	胸部非影像核子醫學探測，使用鎝（鎝-99m）
+CW53DZZ	Nonimaging Nuclear Medicine Probe of Chest using Indium 111 (In-111)	胸部非影像核子醫學探測
+CW53YZZ	Nonimaging Nuclear Medicine Probe of Chest using Other Radionuclide	胸部非影像核子醫學探測，使用其他放射性核素
+CW541ZZ	Nonimaging Nuclear Medicine Probe of Chest and Abdomen using Technetium 99m (Tc-99m)	胸部及腹部非影像核子醫學探測，使用鎝（鎝-99m）
+CW54DZZ	Nonimaging Nuclear Medicine Probe of Chest and Abdomen using Indium 111 (In-111)	胸部及腹部非影像核子醫學探測
+CW54YZZ	Nonimaging Nuclear Medicine Probe of Chest and Abdomen using Other Radionuclide	胸部及腹部非影像核子醫學探測，使用其他放射性核素
+CW561ZZ	Nonimaging Nuclear Medicine Probe of Chest and Neck using Technetium 99m (Tc-99m)	胸部及頸部非影像核子醫學探測，使用鎝（鎝-99m）
+CW56DZZ	Nonimaging Nuclear Medicine Probe of Chest and Neck using Indium 111 (In-111)	胸部及頸部非影像核子醫學探測
+CW56YZZ	Nonimaging Nuclear Medicine Probe of Chest and Neck using Other Radionuclide	胸部及頸部非影像核子醫學探測，使用其他放射性核素
+CW5B1ZZ	Nonimaging Nuclear Medicine Probe of Head and Neck using Technetium 99m (Tc-99m)	頭及頸部非影像核子醫學探測，使用鎝（鎝-99m）
+CW5BDZZ	Nonimaging Nuclear Medicine Probe of Head and Neck using Indium 111 (In-111)	頭及頸部非影像核子醫學探測
+CW5BYZZ	Nonimaging Nuclear Medicine Probe of Head and Neck using Other Radionuclide	頭及頸部非影像核子醫學探測，使用其他放射性核素
+CW5D1ZZ	Nonimaging Nuclear Medicine Probe of Lower Extremity using Technetium 99m (Tc-99m)	下肢非影像核子醫學探測，使用鎝（鎝-99m）
+CW5DDZZ	Nonimaging Nuclear Medicine Probe of Lower Extremity using Indium 111 (In-111)	下肢非影像核子醫學探測
+CW5DYZZ	Nonimaging Nuclear Medicine Probe of Lower Extremity using Other Radionuclide	下肢非影像核子醫學探測，使用其他放射性核素
+CW5J1ZZ	Nonimaging Nuclear Medicine Probe of Pelvic Region using Technetium 99m (Tc-99m)	骨盆區非影像核子醫學探測，使用鎝（鎝-99m）
+CW5JDZZ	Nonimaging Nuclear Medicine Probe of Pelvic Region using Indium 111 (In-111)	骨盆區非影像核子醫學探測
+CW5JYZZ	Nonimaging Nuclear Medicine Probe of Pelvic Region using Other Radionuclide	骨盆區非影像核子醫學探測，使用其他放射性核素
+CW5M1ZZ	Nonimaging Nuclear Medicine Probe of Upper Extremity using Technetium 99m (Tc-99m)	上肢非影像核子醫學探測，使用鎝（鎝-99m）
+CW5MDZZ	Nonimaging Nuclear Medicine Probe of Upper Extremity using Indium 111 (In-111)	上肢非影像核子醫學探測
+CW5MYZZ	Nonimaging Nuclear Medicine Probe of Upper Extremity using Other Radionuclide	上肢非影像核子醫學探測，使用其他放射性核素
+CW70NZZ	Systemic Nuclear Medicine Therapy of Abdomen using Phosphorus 32 (P-32)	腹部系統性核子醫學治療
+CW70YZZ	Systemic Nuclear Medicine Therapy of Abdomen using Other Radionuclide	腹部系統性核子醫學治療，使用其他放射性核素
+CW73NZZ	Systemic Nuclear Medicine Therapy of Chest using Phosphorus 32 (P-32)	胸部系統性核子醫學治療
+CW73YZZ	Systemic Nuclear Medicine Therapy of Chest using Other Radionuclide	胸部系統性核子醫學治療，使用其他放射性核素
+CW7GGZZ	Systemic Nuclear Medicine Therapy of Thyroid using Iodine 131 (I-131)	甲狀腺系統性核子醫學治療
+CW7GYZZ	Systemic Nuclear Medicine Therapy of Thyroid using Other Radionuclide	甲狀腺系統性核子醫學治療，使用其他放射性核素
+CW7N8ZZ	Systemic Nuclear Medicine Therapy of Whole Body using Samarium 153 (Sm-153)	全身系統性核子醫學治療
+CW7NGZZ	Systemic Nuclear Medicine Therapy of Whole Body using Iodine 131 (I-131)	全身系統性核子醫學治療
+CW7NNZZ	Systemic Nuclear Medicine Therapy of Whole Body using Phosphorus 32 (P-32)	全身系統性核子醫學治療
+CW7NPZZ	Systemic Nuclear Medicine Therapy of Whole Body using Strontium 89 (Sr-89)	全身系統性核子醫學治療
+CW7NYZZ	Systemic Nuclear Medicine Therapy of Whole Body using Other Radionuclide	全身系統性核子醫學治療，使用其他放射性核素
+CW7YYZZ	Systemic Nuclear Medicine Therapy of Multiple Anatomical Regions using Other Radionuclide	多處解剖區域系統性核子醫學治療，使用其他放射性核素
+LOINC		
+18748-4	Diagnostic imaging study	外院報告
