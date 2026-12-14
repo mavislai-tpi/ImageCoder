@@ -1,0 +1,16 @@
+# Only the build inputs are sent to Docker. Local data and credentials stay out.
+**
+!package.json
+!package-lock.json
+!index.html
+!vite.config.js
+!src/
+!src/**
+!public/
+!public/**
+!deploy/
+!deploy/nginx.conf
+**/.DS_Store
+**/*.local
+**/.env
+**/.env.*

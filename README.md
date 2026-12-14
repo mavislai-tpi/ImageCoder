@@ -126,3 +126,6 @@ The No Imaging Reports indicator means no imaging reports were available to the 
 ## License
 
 The project license is pending company confirmation. Add the company-approved LICENSE file before release and update this section to match.
+## Nginx / Docker deployment
+
+See [Docker deployment instructions](docs/DOCKER.md) for docker run, Docker Compose, SMART callback settings and offline image export. The container serves static files; live AI proxy integration remains pending.
