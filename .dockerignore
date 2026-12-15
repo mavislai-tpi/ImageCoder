@@ -10,6 +10,7 @@
 !public/**
 !deploy/
 !deploy/nginx.conf
+!deploy/40-imagecoder-config.sh
 **/.DS_Store
 **/*.local
 **/.env

@@ -5,4 +5,8 @@ services:
       context: .
     ports:
       - "127.0.0.1:18081:80"
+    # Public defaults only; URL parameters override these values.
+    environment:
+      FHIR_CLIENT_ID: ""
+      FHIR_SERVER_URL: ""
     restart: unless-stopped

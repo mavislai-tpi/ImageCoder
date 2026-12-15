@@ -9,6 +9,9 @@ COPY public ./public
 RUN npm run build
 
 FROM nginx:stable-alpine AS runtime
+RUN apk add --no-cache jq
+COPY deploy/40-imagecoder-config.sh /docker-entrypoint.d/40-imagecoder-config.sh
+RUN chmod +x /docker-entrypoint.d/40-imagecoder-config.sh
 COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 80

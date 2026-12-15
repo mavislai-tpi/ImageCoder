@@ -1,19 +1,33 @@
 import React, { useEffect, useState } from 'react';
 import FHIR from 'fhirclient';
+import { resolveLaunchConfig } from '../launchConfig';
 
 const Launch = () => {
     const [mode, setMode] = useState('');
     const [error, setError] = useState('');
+    const [errorTitle, setErrorTitle] = useState('Missing client_id');
 
     useEffect(() => {
-        const urlParams = new URLSearchParams(window.location.search);
-        const isEHRLaunch = urlParams.has('launch');
-
-        // // Read the registered client ID from the launch URL.
-        const clientId = urlParams.get('client_id')?.trim();
+        const { clientId, iss, isEHRLaunch } = resolveLaunchConfig(
+            window.location.search, window.APP_CONFIG
+        );
 
         if (!clientId) {
-            setError('Add the registered client ID to the application launch URL.');
+            setError('Set FHIR_CLIENT_ID in Docker Compose or add client_id to the application launch URL.');
+            return;
+        }
+
+        if (!iss) {
+            setErrorTitle('Missing FHIR server URL');
+            setError('Launch from your EHR system, or configure FHIR_SERVER_URL for standalone launch.');
+            return;
+        }
+        try {
+            const serverUrl = new URL(iss);
+            if (!['http:', 'https:'].includes(serverUrl.protocol)) throw new Error('Invalid protocol');
+        } catch {
+            setErrorTitle('Invalid FHIR server URL');
+            setError('Use a full HTTP or HTTPS FHIR base URL.');
             return;
         }
 
@@ -24,6 +38,7 @@ const Launch = () => {
         const timer = setTimeout(() => {
             FHIR.oauth2.authorize({
                 clientId: clientId,
+                iss: iss,
                 scope: isEHRLaunch
                     ? 'launch openid fhirUser patient/*.read'  // EHR Launch 需要 launch scope
                     : 'openid fhirUser patient/*.read',         // Standalone Launch 不需要 launch scope
@@ -44,7 +59,7 @@ const Launch = () => {
 
             <div className="launch-status-box">
                 {error ? (
-                    <div className="launch-error" role="alert"><strong>Missing client_id</strong><span>{error}</span></div>
+                    <div className="launch-error" role="alert"><strong>{errorTitle}</strong><span>{error}</span></div>
                 ) : (
                     <>
                         <div className="launch-loading-bar"></div>

@@ -15,7 +15,7 @@ docker logs --tail 30 imagecoder-local
 
 開啟 http://localhost:18081/ 。尚未從 Launcher 授權時，首頁顯示 EHR Connection Required 是預期行為。
 
-http://localhost:18081/launch/ 應顯示 Missing client_id；教學在 http://localhost:18081/dify-info.html 。
+未設定 CLIENT_ID 時，http://localhost:18081/launch/ 應顯示 Missing client_id；教學在 http://localhost:18081/dify-info.html 。
 
 ## EHR Launch 註冊
 
@@ -71,3 +71,46 @@ docker compose up -d --no-build
 萬芳的 digiRunner／Dify 網址與認證確認後，再設定固定 Nginx upstream 和對應前端路徑，驗證換 AI Token、分析與回應格式。這與 EHR 的 SMART Token 是不同流程。
 
 Nginx access log 不記錄 query string，以免 SMART 授權碼寫入一般存取日誌。
+
+## 容器啟動時注入環境設定
+
+第一次採用此功能時需要重新 build Image、重新匯出 tar。後續只換公開設定不需要重新 build。
+
+在 compose.yaml 的 environment 填入目標環境的值：
+
+~~~yaml
+environment:
+  FHIR_CLIENT_ID: "YOUR_REGISTERED_PUBLIC_CLIENT_ID"
+  FHIR_SERVER_URL: "https://fhir.example.org/r4"
+~~~
+
+兩個預設值是空字串，不是實際院方設定。FHIR_SERVER_URL 是瀏覽器能連到的 FHIR Base URL，不是登入網址，也不是僅容器能解析的服務名稱。
+
+Nginx 官方 entrypoint 在啟動時執行 deploy/40-imagecoder-config.sh，使用 jq 將這兩個字串安全序列化到 /usr/share/nginx/html/config.js。這支自訂腳本掛在 /docker-entrypoint.d/，保留官方啟動流程。config.js 使用 no-store，避免拿到前一個部署的設定。
+
+Launch.jsx 優先讀 URL 的 client_id、iss（或 fhirServiceUrl），沒有值時讀 window.APP_CONFIG。EHR Launch 的 launch 仍由 Launcher 提供；環境設定不會生成病人 context、Token 或取代授權。直接開首頁也不會自動登入。
+
+沒有 launch 參數時走現有 standalone 分支；此分支端對端尚未驗證，設定 FHIR_SERVER_URL 不保證自動取得病人 context。
+
+不支援注入 CLIENT_SECRET。此 APP 使用 Public SMART client，config.js 可公開下載，不能存放保密密碼。AI API 的 client credentials 是另一組設定。
+
+### 驗證與更換設定
+
+~~~sh
+docker compose up -d --build
+docker compose exec -T imagecoder cat /usr/share/nginx/html/config.js
+~~~
+
+瀏覽器開啟 http://localhost:18081/config.js ，確認 CLIENT_ID 與 FHIR_SERVER_URL 符合設定。/launch/ 應能讀取預設 ID；EHR 模式請從 Launcher 啟動並驗證授權，不要把顯示設定成功當成 EHR 已連線。
+
+只改 environment 後執行：
+
+~~~sh
+docker compose up -d --no-build
+~~~
+
+Compose 會依環境設定變更重建容器並產生新 config.js。只執行 docker compose restart 不會載入改過的 Compose 環境變數。需要強制重建容器時可加 --force-recreate。
+
+使用 docker run 時，以 -e FHIR_CLIENT_ID=YOUR_ID -e FHIR_SERVER_URL=https://fhir.example.org/r4 傳入同樣設定。
+
+Pages、Vercel 與本機非 Docker 執行時，public/config.js 保持空物件，沿用 URL 提供啟動參數。所有靜態入口使用建置的 BASE_URL 載入同一份 config.js。
