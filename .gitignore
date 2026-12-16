@@ -31,3 +31,6 @@ dist-ssr
 *.tar
 *.tar.gz
 *.tgz
+
+# Generated delivery packages
+/releases/

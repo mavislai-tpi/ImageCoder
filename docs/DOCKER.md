@@ -114,3 +114,11 @@ Compose 會依環境設定變更重建容器並產生新 config.js。只執行 d
 使用 docker run 時，以 -e FHIR_CLIENT_ID=YOUR_ID -e FHIR_SERVER_URL=https://fhir.example.org/r4 傳入同樣設定。
 
 Pages、Vercel 與本機非 Docker 執行時，public/config.js 保持空物件，沿用 URL 提供啟動參數。所有靜態入口使用建置的 BASE_URL 載入同一份 config.js。
+
+## Windows 一鍵交付打包
+
+啟動 Docker Desktop 後，雙擊專案根目錄的 package-docker.bat。腳本自動建置、檢查 Nginx 設定、匯出 Image，並在 releases/ImageCoder_Docker_YYYYMMDD-HHmmss/ 產生 imagecoder-local.tar、交付版 compose.yaml 與 ImageCoder_Docker_Start_Guide.txt。
+
+交付版 Compose 不含 build 區塊，接收端 docker load 後可直接 docker compose up -d，不需要原始碼。原始碼目錄的 Compose 仍保留 build 供開發。交付包保留 Client ID 設定欄位；請部署人員確認實際值。
+
+只有成功完成的資料夾可以交付；.building 表示未完成。每次建立新的時間戳資料夾，不覆蓋既有交付包。releases 已加入 Git 忽略規則。打包腳本不會 commit、push 或啟動客戶服務。
